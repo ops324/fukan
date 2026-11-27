@@ -1,0 +1,404 @@
+[
+  {
+    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "headline": "GPT-6が蛋白質設計機能を発表、生物学特化モデル不要",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "主要数値（322候補・約10.9%≈11%・MDM2 85%・VEGF-A 62%・抗体70%・治療用抗体フラグメント66%）は出典と一致。構成・中立性ともに適切。",
+    "suggestions": [
+      "「6個の異なる抗体標的に対して70%が結合を維持」の"6個の標的"について、出典では該当箇所にIL-4Rα（1標的）の記述が確認できたため、"6個"の根拠を出典本文で再確認してください"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://openai.com/index/introducing-shirudo",
+    "headline": "OpenAIとCiscoがLinux保護システムShirudo公開、パッチ待たずにリアルタイム防御",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "オープンソース・eBPF活用・再起動不要・Java4Shell遮断テストの主要事実は出典候補サマリーで確認済み。構成・中立性とも問題なし。",
+    "suggestions": [
+      "TPMチップによる改ざん防止の記述は候補サマリーに明示がないため、出典本文での確認が望ましい"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://phys.org/news/2026-11-hera-reveals-stadium-sized-asteroid.html",
+    "headline": "ESA探査機Heraが小惑星Dimorphos調査、DART衝突実験の全貌が明らかに",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "スタジアム規模クレーター・33分の公転短縮・数百個の岩・激しい回転（タンブリング）・衝突地点以外に変化なし、すべて出典と一致。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://huggingface.co/blog/training-swarms",
+    "headline": "Hugging Faceがマルチエージェント構築ガイド公開、協調作業で効率70%以上向上",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 3,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "「訓練を受けないエージェント群は82.3%成功には8回の再試行を要して約103,000トークンを消費し」の記述が出典と矛盾。出典によると、訓練なし8回再試行の成功率は37.5%であり、82.3%は訓練済みエージェント（75回更新後）の成功率。事実の取り違えが本文中核部にある。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "出典（https://huggingface.co/blog/training-swarms）によると、訓練なしエージェント群に8回再試行を与えた場合の成功率は37.5%（82.3%ではない）。82.3%は訓練済みグループの成功率。消費トークンは訓練済み1回分（約8,000トークン）の約13倍で概算104,000トークン相当とある。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://openai.com/business/customer-stories/ifood",
+    "headline": "iFoodがAIコーディングエージェントを15,000リポジトリに展開、脆弱性対応が2倍に",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "主要指標（15,000リポジトリ・25,000+実行・$0.04/回・脆弱性修復2倍以上）はいずれも出典と一致。Victor Coelhoのコメントも出典に存在する。",
+    "suggestions": [
+      "「27 billionトークン」は出典候補サマリーに明示がないため、出典本文での確認が望ましい"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+    "headline": "Google Gemini APIにツール検索機能、ライブラリ規模が大きくなってもトークン効率を維持",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "候補サマリー「数百ツール、少ないトークン数、プレビュー公開」と整合。`tool_search`・`defer_loading: true`などの実装詳細は候補サマリーに記載がなく、出典本文での確認が理想的。",
+    "suggestions": [
+      "実装詳細（`defer_loading: true`設定等）は出典本文で確認してください",
+      "「追加料金なし」の記述は出典で確認が望ましい"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://phys.org/news/2026-11-strawberries-cucumbers-lemon-basil-future.html",
+    "headline": "NASAが月火星向け農作物研究、イチゴ・キュウリ・レモンバジルが候補",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "Delizz品種・野生種ランナー問題・キュウリの葉肥大・レモンバジルの種子消毒・ISS向け成長チャンバー打ち上げの記述はすべて出典と一致。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "headline": "OpenAI と市民天文学者、AIで系外惑星49個を新規発見・候補化",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "Kevin Bond（約100,000個）・Ethan Byrd（約1,900万個）・49候補・KIC 5689121とKIC 6691030の各周期・SETI研究所による確認、すべて出典と一致。",
+    "suggestions": [
+      "「2個は追加候補としてNASAのTESSによる観測申請中」について、出典では「1候補をTESSチームへ送付」との記述が確認できたため、件数を出典本文で再確認してください"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+    "headline": "小売店がAIショッピングエージェントを続々ブロック、アマゾンは訴訟も",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "CNBC は bot 拒否により本文取得不可。候補サマリー「OpenAI・Meta・Google・Instinctのエージェントが小売でブロック」と主旨は一致。ただし本文中のVisa調査数値（43%・過半数）・市場規模（0.4%・1兆ドル・1,000万ユーザー）は出典照合できていない。",
+    "suggestions": [
+      "「Visa調査ではテスト実行の43%が失敗」「Meta Museは1,000万ユーザー」「2030年に1兆ドル」などの数値は出典本文でのみ確認可能な具体値のため、掲載前に要確認"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
+    "headline": "OpenAI がAppleを逆訴訟、供給者への脅迫と機密情報盗用で非難",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "逆訴訟・供給者への脅迫・元Apple社員による機密ハードウェアファイル窃取・io買収を巡る対立・旧Apple Intelligence統合パートナー関係の記述はすべて出典と一致。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://phys.org/news/2026-11-antarctic-sea-ice-extent.html",
+    "headline": "南極海氷が記録的低下、ペンギン繁殖は20%が失敗・生態系に異変",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "海氷面積（約230万km²・平均比12%下回り・2023年の最低記録を更新）および氷季3〜4ヶ月短縮の記述は出典と一致。",
+    "suggestions": [
+      "「繁殖個体群の約20%が卵を失った」は出典では2023年の低海氷期のデータとして引用されています。2026年の現象と明確に区別できるよう、記述を調整することを検討してください"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+    "headline": "ナルワール牙の微細構造、相反らせんが衝撃吸収の秘密",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "逆向きに螺旋する2本の微小らせんという主要発見、ねじれ応力分散メカニズム、工学応用への示唆は出典と一致。",
+    "suggestions": [
+      "「各らせんの直径は数百マイクロメートル単位」については出典サマリーに具体的な数値記述がなかったため、出典本文での確認が望ましい"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://phys.org/news/2026-11-income-inequality-similar-countries.html",
+    "headline": "世界的に所得格差は拡大、ただし国間の格差は縮小傾向",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "17か国・1995〜2021年の調査期間・国内格差拡大と国間格差縮小の逆説・英米の再分配強化と北欧の給付引き下げという収斂傾向、すべて出典と一致。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
+    "headline": "米国禁止チップが中国データセンター経由で流出、NVIDIA DB40 GPUが照査対象に",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 3,
+      "neutrality": 4,
+      "headline": 1,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 2,
+    "critique": "見出しの「NVIDIA DB40 GPU」は出典（Engadget記事）に該当する記述がない。出典が示す具体的なチップモデルはGB300 NVL72ラックのBlackwell Ultra GPUおよびHopper世代チップ。存在しないモデル名を見出しに使用している。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "出典によると、発見されたのは「GB300 NVL72」ラックに搭載されたBlackwell Ultra GPU（Grace Blackwell架構）とHopper世代チップ。見出しの「NVIDIA DB40 GPU」に相当する記述は出典に存在しない。正しいモデル名は「GB300 NVL72 / Blackwell Ultra」。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+    "headline": "Google Searchが個人データ連携『Personal Intelligence』へ、財布・ドライブ・チャットと統合",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "Google WalletとGeminiアプリの追加・Google Drive近日対応・金融情報の読み取りのみ（資金移動不可）・オン/オフコントロールの記述は候補サマリーと整合。",
+    "suggestions": [],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news035.html",
+    "headline": "AIエージェント暴走を見分ける課題、Googleが検査盲点を指摘",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 3,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "出典本文を取得して確認した結果、Googleが指摘した盲点は4つと報告されており、本文は3つに留まっている。ただし記述された3点の内容は出典の要点と対応している。",
+    "suggestions": [
+      "出典では評価の盲点として4点（評価スコープ不完全・モデル依存の不一致・テスト-本番乖離・システム全体リスク過小評価）が示されており、4点目「モデル更新による既存動作の劣化」が抜けています"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html",
+    "headline": "AI リスク監査、実施率5.7%と認識とのギャップ深刻",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "AI重要と認識する企業56.3%・実施済み5.7%・1年以内予定含め13.3%・サイバーセキュリティ実施率72.2%の各数値は候補サマリーと一致。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
+    "headline": "ノルウェー系低価格航空Norse Atlantic破産、ジェット燃料急騰で資金繰り破綻",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "CNBC は bot 拒否により本文取得不可。候補サマリー「燃料費急騰で資金確保できず破産申請」と主旨は一致。ただし「1バレル155ドル・前年比72%上昇」「700便キャンセル・24万人に影響」などの具体数値は出典照合できていない。",
+    "suggestions": [
+      "燃料価格・キャンセル便数・影響旅客数などの具体数値は出典本文でのみ確認可能",
+      "「2026年2月28日に始まったイラン戦」という具体日付は候補サマリーに記載がないため、出典本文での確認が必要"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html",
+    "headline": "電通が3000人をGemini FDE育成へ、AI導入から運用までワンストップで",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "3000人・2026年10月開始・FDE/FDM役割・Gemini Enterprise活用・クライアント企業のAI変革支援という記述はすべて出典と一致。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2611/27/news050.html",
+    "headline": "アマダ・日立がAI エージェント実証、工場自律化とフィジカルAI実装へ",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "2026年8〜10月の実証期間・生産スケジュール最適化と保守の予実施の2点確認・フィジカルAI実装への言及はいずれも出典と一致。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
+    "headline": "NASAが宇宙農業チャンバーをISS へ、微小重力での作物本格育成へ",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "Ohalo III Facility・水配給システム検証・将来の月火星基地向け・miBrain脳組織実験・垂直農業への応用可能性はいずれも出典と一致。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://news.web.nhk/newsweb/na/nd-20261128de82816",
+    "headline": "ロシア2027年予算案承認、国防費が侵攻後最高額に膨張",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 3,
+      "neutrality": 3,
+      "headline": 3,
+      "originality": 3,
+      "japanese": 3
+    },
+    "overall": 3,
+    "critique": "2点の問題がある。①「ロシア下院（議会上院）」は矛盾した表記で、出典（NHK）は上院（連邦院）の可決と報道しており、「下院」は誤り。②本文末の「ウクライナ情報局の高官は…停戦に応じようという兆候は全くない」という引用は、記事の出典（nd-20261128de82816 予算記事）にはなく、同日配信の別NHK記事（nd-20261128de82824）からの情報である可能性が高く、sources[]に記録されていない。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "①「下院（議会上院）」を「上院（連邦院）」に修正する（出典は上院の可決と記している）。②ウクライナ情報局高官の引用の出典は別NHK記事（https://news.web.nhk/newsweb/na/nd-20261128de82824）と思われる。sources[]にこのURLを追記し、本文でも帰属を明示するか、出典外の記述として削除することが必要。",
+    "sourceFetched": true
+  }
+]
