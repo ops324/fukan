@@ -1,5 +1,504 @@
 [
   {
+    "slug": "20261129-25",
+    "headline": "NVIDIAがNemotron Parse 3.5を高速化、DFlash2で最大7.6倍に",
+    "lead": "NVIDIA はドキュメント解析モデルの高速推論とファインチューニング手法を提供、DFlash2で最大7.6倍の高速化を実現。",
+    "body_markdown": "NVIDIA は Hugging Face ブログで、ドキュメント解析モデル Nemotron 3.5 Parse の改善を発表した。合成データセットのオープン公開に加え、推論高速化技術と強化学習によるファインチューニング手法を提示した。\n\n公開されたデータセットは、合成チャート998万例、合成テーブル100万例、OCR合成多言語790万例から構成される。これらを用いたファインチューニングにより、ループフラグ出力を126ページから29ページへと77%削減。テーブル精度は5.18ポイント、チャート精度は4.15ポイント向上した。\n\n推論速度は、DFlash2を活用した投機復号化により並行度1時で7.62倍、並行度512時でも1.52倍の向上を達成。H200での処理は13.48ページ/秒から20.44ページ/秒へと改善され、Parse 2.0比で4.53〜6.86倍の高速化を実現した。\n\nファインチューニングには GRPO 強化学習を用いており、歯科フォーム適応例では SFT 後の95.85%成功率から RLVR 後は96.58%へと上昇。企業がドキュメント処理タスクに合わせたカスタマイズが容易になるほか、オンデバイス推論も現実的になる。",
+    "tags": [
+      "AI",
+      "NVIDIA",
+      "ドキュメント解析",
+      "推論高速化",
+      "ファインチューニング"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+    "importance": 4,
+    "image_query": "document analysis AI technology",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6365c3f398da81987e2753f2/zArpuP9uLsLz9luMW0K2g.png",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:03.941Z",
+    "publishedAt": "2026-11-26T05:05:36.000Z"
+  },
+  {
+    "slug": "20261129-26",
+    "headline": "OpenAI Dots がビジネスオーナーの時間を「数日から数時間」に短縮",
+    "lead": "マーケティング会社の CEO が AI エージェント Dots で提案書作成の手作業を大幅削減し、戦略業務に集中可能に。",
+    "body_markdown": "OpenAI がマーケティング会社 Intentful の CEO Marina Petrova を顧客事例に紹介した。Petrova は AI エージェント Dots（個人用カスタマイズ版）により、ビジネスプロセスの自動化を実現している。\n\nIntentful は旅行・観光企業向けにインタラクティブな AI マーケティングツールを提供する中小企業。従来、新規提案では3つのステップが必要だった。まず見込み客の Website を 300 サイト以上調査、次にそれらから競合分析と可能性を抽出、最後に提案書にまとめるという作業だ。\n\nDots の導入により、このプロセス全体は「数日から数時間」へ短縮された。Dots は Gmail、Slack、HubSpot、Google Drive、Asana と連携し、メール管理、CRM 確認、タスク割当を自動化する。Petrova は「Dots によって新しい超能力を得た」「戦略的な業務に集中できるようになった」とコメントしている。\n\nツールの活用では、3000ページ以下のサイトマップを持つ企業を対象に効率的に処理。北米の SMB 向けサービス企業の生産性向上事例として、AI エージェントの実務レベルでの貢献を示唆している。",
+    "tags": [
+      "AI",
+      "OpenAI",
+      "ChatGPT",
+      "業務効率化",
+      "エージェント"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/intentful-dots",
+    "importance": 4,
+    "image_query": "business productivity AI automation",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:04.130Z",
+    "publishedAt": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-27",
+    "headline": "営業チーム向け Clay が GPT-6 Sol で市場開拓を自動化",
+    "lead": "OpenAI のエージェント型モデルを活用して営業代表の見込み客データ研究を高速化し、市場開拓戦略を構築。",
+    "body_markdown": "OpenAI がスタートアップ Clay の事例を公開した。Clay は営業チーム向けの自己学習型収益エンジンで、見込み客データの研究と市場開拓戦略の構築を支援する。OpenAI API、Codex、ChatGPT プラグインを統合することで、営業担当者のワークフロー高速化を実現した。\n\nClay の利用には3つのアプローチがある。第一に Codex と ChatGPT プラグインを通じて、営業担当者は既に使用中のツール内で顧客データにアクセス可能になる。第二に、タスクに応じてモデルを使い分ける。GPT-6 Sol は市場開拓に最適とされ、GPT-6 Astra は複雑な推論タスク、GPT-6 Luna はコスト効率を重視する用途に配置された。\n\n第三に、ワークフロー全体が自己改善する設計を導入。GPT-6 Astra が営業プロセスを自動化し、ユーザーが手作業で介入する部分を最小化する。Jeff Barg（Head of AI）によると、AI の成功は「営業代表がより多くの顧客背景を理解できる」ことにあり、既存ツール内での情報活用が鍵となる。\n\nClay の例は、単なる API 利用ではなく、エージェント型モデルの多層的な活用が営業 SaaS に統合される実態を示している。",
+    "tags": [
+      "AI",
+      "OpenAI",
+      "ChatGPT",
+      "営業",
+      "SaaS"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "importance": 4,
+    "image_query": "sales team business automation",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:04.237Z",
+    "publishedAt": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-28",
+    "headline": "FCC が SpaceX の AI 衛星「Starmind」100万基配備計画を承認",
+    "lead": "SpaceX が宇宙データセンター衛星の全規模配備を初めて FCC に認められ、2033年までに初号機配備、2040年に100万基達成予定。",
+    "body_markdown": "米連邦通信委員会（FCC）は SpaceX に対し、AI チップ搭載衛星「Starmind」プログラムの全規模配備を認可した。SpaceX による100万基の衛星星座配備計画で、FCC が承認した初の大規模 AI 衛星プロジェクトとなる。\n\nこのイニシアティブは、宇宙でのデータセンター構築を目指すもの。同様のプロジェクトを進める Google や Blue Origin も存在するが、全規模星座配備の認可は SpaceX が初である。FCC の認可には条件が付与され、SpaceX は2033年までに最低1基の衛星配備、2040年までに100万基のマイルストーン達成を義務付けられた。\n\nスペースデブリ問題への対応も求められており、SpaceX は衛星配置についての最終決定を延期することが求められた。グレイヤード軌道（高度600km以上）での衛星破棄リクエストについては、FCC は判断を延期している。\n\nこの認可は、AI 計算能力の莫大な需要に応え、地上のデータセンター負荷を軽減しようとする産業トレンドを反映している。ただし、スペースデブリと周波数干渉の懸念は継続的に検討される見通し。",
+    "tags": [
+      "SpaceX",
+      "宇宙",
+      "AI",
+      "衛星",
+      "テクノロジー"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge",
+    "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+    "importance": 5,
+    "image_query": "satellite space technology",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1711994872186-dc24d83ff99c?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxM3x8c2F0ZWxsaXRlJTIwc3BhY2UlMjB0ZWNobm9sb2d5fGVufDF8MHx8fDE3OTU5NDQxODR8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "NASA Hubble Space Telescope",
+      "profileUrl": "https://unsplash.com/@hubblespacetelescope?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a space station in the middle of the earth",
+      "description": "NASA's Hubble Space Telescope Caption Backdropped by the horizon of the blue and white Earth and the blackness of space, the Hubble Space Telescope floats gracefully after the release from Columbia's robot arm at the close of a successful servicing mission in March of 2002. Credits STScI and NASA"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:05.088Z",
+    "publishedAt": "2026-11-29T00:29:18.000Z"
+  },
+  {
+    "slug": "20261129-29",
+    "headline": "地球のプレートテクトニクス、25億年前に現代型へ転換した証拠",
+    "lead": "古い地殻の化学的指紋が地質記録から消失する現象により、地球の地殻ダイナミクスが根本的に変化したと判明。",
+    "body_markdown": "カーティン大学の研究チームは、世界中から採取した数千の岩石を分析し、約25億年前に地球の地殻ダイナミクスが劇的に変わったことを証明した。研究成果は王立協会紀要に掲載された。\n\n地球の初期段階では、新しい地殻は約40億年前に形成された古い岩石を融かすことで生成されていた。この過程で残される化学的「指紋」は、地質記録に一貫して記録されていた。しかし25億年前を境に、その指紋が地質記録から消失した。研究チームが数千の岩石を検査してもそれ以降は見出せない。\n\nこの転換は、地球が初期の「局所的な地殻融解・再加工段階」から「大規模な地殻移動とリサイクルが可能な現代的システム」へ移行したことを示唆している。プレートテクトニクスの形成過程では、より効率的な地殻対流が実現し、マントル内の物質交換が活発化した。\n\n現代のプレートテクトニクスは地震、火山活動、大陸移動の駆動力であり、生命進化の環境変動にも影響を与えてきた。今回の発見は、地球が生命維持に適した条件へ進化する過程を理解する上で重要な節目となる。",
+    "tags": [
+      "地質学",
+      "プレートテクトニクス",
+      "地球科学",
+      "進化",
+      "サイエンス"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+    "importance": 4,
+    "image_query": "earth geology rocks tectonic",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1560407331-75ce6c7fd4ec?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw2fHxlYXJ0aCUyMGdlb2xvZ3klMjByb2NrcyUyMHRlY3RvbmljfGVufDF8MHx8fDE3OTU5NDQxODV8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Dan Meyers",
+      "profileUrl": "https://unsplash.com/@dmey503?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "landscape photography",
+      "description": "Final photo of my Painted Hills collection. This is another viewpoint often overloooked by photographers. This is toward the entrance to the national monument if you're coming from the tiny town of Mitchell. Bonus points for that rockin' tectonic uplifting in the background. Bonus points for me as well for remembering tectonic uplift from a college geology class. This photo was taken about an hour before sunset. Spring rains added that lovely splash of green. "
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:05.655Z",
+    "publishedAt": "2026-11-29T04:15:58.000Z"
+  },
+  {
+    "slug": "20261129-30",
+    "headline": "コレステロール低下薬「Lipfendra」が FDA 承認、注射に代わる1日1回経口薬",
+    "lead": "新型 PCSK9 阻害薬エンリシチドが FDA 認可、LDL コレステロール 57～65% 低下を達成し注射との選択肢を提供。",
+    "body_markdown": "ビンガムトン大学薬学部の研究チームは、新型経口コレステロール低下薬「Lipfendra」（成分名：エンリシチド）の FDA 承認を報告した。強力な PCSK9 阻害薬で、スタチン服用患者における LDL コレステロール低下率は 57～65%に達する。\n\nこれまで PCSK9 阻害薬は注射のみであり、患者の利便性が課題だった。Lipfendra は1日1回の経口投与で同等の効果を達成し、注射への依存を軽減する。服用方法は朝食前の空腹時で、30分間は食事と水以外の飲料を避ける必要がある。30日分の価格は$315。\n\n既存の経口薬との比較では、ベンペド酸のコレステロール低下率は 6%、エゼチミブは 28% であり、Lipfendra はこれらを大きく上回る。副作用は下痢とめまいが報告されており、プラセボ群より若干高い発生率ながら許容範囲内とされている。\n\nただし研究チームは「本薬が心筋梗塞または脳卒中のリスク低下をもたらすかどうかはまだ確立していない」と慎重な見方を示している。今後の臨床試験により、心血管疾患への実質的な保護効果の検証が必要とされている。",
+    "tags": [
+      "医学",
+      "薬学",
+      "コレステロール",
+      "FDA",
+      "医療"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
+    "importance": 4,
+    "image_query": "medicine pharmaceutical health",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1577401132921-cb39bb0adcff?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxNHx8bWVkaWNpbmUlMjBwaGFybWFjZXV0aWNhbCUyMGhlYWx0aHxlbnwxfDB8fHwxNzk1OTQ0MTg2fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Volodymyr Hryshchenko",
+      "profileUrl": "https://unsplash.com/@lunarts?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "pile of blister packs of colorful medicine tablets",
+      "description": "Heap of medical pills in white, blue and other colors. Pills in plastic package. Concept of healthcare and medicine."
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:06.274Z",
+    "publishedAt": "2026-11-28T09:37:58.000Z"
+  },
+  {
+    "slug": "20261129-31",
+    "headline": "K ビューティが米国で初の ETF 上場、市場規模が 2 年で 131% 成長",
+    "lead": "韓国美容企業の KBTY ETF が 11 月に米国で上場、K-beauty 人気が投資対象として本格化し関税リスクも浮上。",
+    "body_markdown": "韓国美容産業が米国市場で投資商品として認識されるようになった。CNBC 報道によると、11月に K ビューティ初の ETF「KBTY」が米国で上場、25社の韓国美容企業で構成されている。\n\nK-beauty の成長は著しい。2020年から2024年の輸出増加率は 197% に達し、グローバル売上成長率は前年比 53% 増、2年前比 131% 増を記録している。米国消費者支出は52週間で28億ドル、前年比 48% 増という驚異的なペースだ。\n\n主要企業の株価も上昇している。Medicube 親会社 APR は時価総額 84 億ドル、年初来 30% 上昇。化粧品製造大手 Cosmax は 93% 上昇、契約製造の Kolmar Korea は 108% 上昇した。Amorepacific（COSRX、Laneige を傘下に持つ）は 19% 上昇。\n\nただしアナリストから懸念の声も上がっている。トランプ政権の提案では韓国製品への関税が最大 15% 上昇する可能性があり、収益性を圧迫する。また、ソーシャルメディアトレンドが長期的な投資成功に結びつかない例として、2025年に清算された K-pop ETF が挙げられている。バブル警戒とリスク分散が求められる段階に入った。",
+    "tags": [
+      "ビジネス",
+      "K-beauty",
+      "投資",
+      "韓国",
+      "ファッション"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+    "importance": 4,
+    "image_query": "beauty cosmetics skincare products",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1760621393386-3906922b0b78?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwzMHx8YmVhdXR5JTIwY29zbWV0aWNzJTIwc2tpbmNhcmUlMjBwcm9kdWN0c3xlbnwxfDB8fHwxNzk1OTQ0MTg2fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Ela De Pure",
+      "profileUrl": "https://unsplash.com/@eladepure?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Woman holding skincare product in beauty store",
+      "description": "A modern skincare boutique showcasing Ela De Pure products arranged neatly on wooden shelves. The space exudes elegance with its warm wood textures, marble details, and serene minimalist ambiance."
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:06.885Z",
+    "publishedAt": "2026-11-29T06:00:02.000Z"
+  },
+  {
+    "slug": "20261129-32",
+    "headline": "スペイン総選挙が投票、住宅危機と移民問題が焦点",
+    "lead": "スペイン首相サンチェスが経営する左派政権が、住宅問題と移民政策を巡る総選挙で試される。",
+    "body_markdown": "スペイン国民は 11 月 29 日、総選挙の投票に赴いた。左派政権のペドロ・サンチェス首相が指揮する政府は、高い住宅価格と移民受け入れ政策が争点の選挙に直面している。\n\nサンチェス政権は、当初予定していた住宅法の改革が議会で承認されなかったため、今年 8 月に総選挙を召集した。これを機に極右勢力も伸長の可能性を示し、スペイン政治の分極化が加速している。\n\n投票前の世論調査では左派陣営とスペイン国民党（中道右派）がほぼ同等の支持を集めており、結果次第では連立交渉が長期化する可能性がある。住宅危機は若年層の投票行動に影響し、移民政策は地域によって支持が分かれている。\n\nスペイン経済は EU 平均を上回る成長を記録しているが、失業率は依然として高く、地域ごとの経済格差も存在する。選挙結果がユーロ圏政治に与える影響は限定的と見られるが、極右勢力の伸長は欧州全体の政治トレンドを反映している。",
+    "tags": [
+      "政治",
+      "選挙",
+      "スペイン",
+      "国際"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues",
+    "importance": 4,
+    "image_query": "voting election political rally",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1597701548622-cf60627fd70a?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw1fHx2b3RpbmclMjBlbGVjdGlvbiUyMHBvbGl0aWNhbCUyMHJhbGx5fGVufDF8MHx8fDE3OTU5NDQxODd8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Unseen Histories",
+      "profileUrl": "https://unsplash.com/@unseenhistories?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Marchers holding signs demanding the right to vote at the March on Washington",
+      "description": "Caption reads, \"[Marchers with signs at the March on Washington, 1963]\" Original black and white negative by Marion S. Trikosko. Taken August 28th, 1963, Washington D.C, United States (@libraryofcongress). Colorized by Jordan J. Lloyd. Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA https://www.loc.gov/item/2013648849/"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:07.430Z",
+    "publishedAt": "2026-11-29T08:01:46.000Z"
+  },
+  {
+    "slug": "20261129-33",
+    "headline": "病院スタッフの勤務表作成を AI が自動化、医療現場の事務削減",
+    "lead": "AI により病院の複雑な職員シフト編成を自動化し、医療従事者が診療に集中できる環境整備が進行中。",
+    "body_markdown": "CNBC の報道によると、医療分野で職員シフト表作成の自動化が進展している。AI が医療スタッフの複雑な勤務編成を統計的に最適化し、病院事務の重荷を軽減している。\n\n従来、病院のシフト担当者は 20～30 種類のツールを駆使しながら勤務表を手作業で編成していた。医療従事者ごとの資格、連続勤務制限、病棟の必要人数といった多次元の制約条件を考慮するため、現場知識と試行錯誤が不可欠だった。\n\nAI ツール導入により、これらのプロセスが数日から数時間に短縮される。医療施設は患者ケアの品質維持と職員のバーンアウト予防を両立でき、人力が不足する診療科でのスタッフ確保も効率化されている。\n\nこの流れは看護師不足が深刻な米国で特に需要が高く、ヘルステック企業や大規模病院システムが AI シフト管理ツールを導入している。医療事務の自動化は診療報酬の最適化にも寄与し、経営効率と臨床品質の両立が実現する局面にある。",
+    "tags": [
+      "医療",
+      "AI",
+      "業務効率化",
+      "ビジネス"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+    "importance": 3,
+    "image_query": "hospital healthcare medical staff",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:07.432Z",
+    "publishedAt": "2026-11-29T06:00:02.000Z"
+  },
+  {
+    "slug": "20261129-34",
+    "headline": "Beach Boys 共同創設者マイク・ラブが 85 歳で逝去",
+    "lead": "米音楽史上の伝説バンド Beach Boys の共同創設者マイク・ラブが亡くなり、音楽界が追悼の意を表明。",
+    "body_markdown": "米ロックバンド Beach Boys の共同創設者マイク・ラブが 11 月 29 日、85 歳で逝去した。AP 通信によると死因は明かされていない。\n\nラブは 1961年に Beach Boys を共同設立し、「California Girls」「Good Vibrations」「I Get Around」といった世界的ヒット曲の作詞・ボーカルを担当。サーフロック、ハーモニー・ロック、ポップの融合により米国音楽文化を形成した一人物だ。\n\nしかし Beach Boys 内部では、メンバーとの意見対立が度々報じられてきた。バンドの創造的方向性や収益配分を巡り、特にリーダー格のブライアン・ウィルソンとの確執は音楽業界でよく知られている。それでも 60 年以上にわたり音楽活動を継続し、複数のグラミー賞にノミネートされた。\n\nラブの訃報に対し、音楽業界からは追悼コメントが相次いでいる。彼の音楽は米国の青春文化の象徴として、後世のアーティストにも多大な影響を与えた。",
+    "tags": [
+      "エンタメ",
+      "音楽",
+      "訃報",
+      "ロック"
+    ],
+    "section": "カルチャー",
+    "source": "BBC Arts",
+    "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
+    "importance": 3,
+    "image_query": "music band concert performance",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:07.433Z",
+    "publishedAt": "2026-11-29T08:19:37.000Z"
+  },
+  {
+    "slug": "20261129-35",
+    "headline": "ウクライナ北部でロシア攻撃により 7 人死亡、無人機交戦継続",
+    "lead": "ウクライナ北部で地元企業がロシア軍の攻撃を受け、死傷者発生。ロシア側は無人機撃墜 1200 機を主張。",
+    "body_markdown": "ウクライナ当局によると、ウクライナ北部の州にある地元企業がロシア軍の攻撃を受け、7 人が死亡した。攻撃の詳細と被害企業は不明だが、ウクライナ国防当局は継続的な軍事脅威を警戒している。\n\n一方、ロシア国防省は同日、ウクライナの無人機（ドローン）1200 機以上を撃墜したと発表した。ウクライナ側も夜間にロシア軍陣地への無人機攻撃を継続しており、両国間の無人航空機を用いた攻撃と防衛の応酬は激化している。\n\nウクライナ情報総局と NATO 情報分析によれば、ロシアは北部地域への攻撃を段階的に強化しており、民間企業や重要インフラへのターゲッティングが加速している。一方、ウクライナ側も報復的な無人機攻撃により、ロシア軍の前進を鈍化させようとしている。\n\nこの地域の戦闘は局地的ながら両国の軍事能力の消耗戦の一環であり、国際的な停戦交渉の見通しは依然不透明だ。民間人の被害が継続する懸念がある。",
+    "tags": [
+      "国際",
+      "ウクライナ",
+      "ロシア",
+      "戦争"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261129de83127",
+    "importance": 4,
+    "image_query": "military conflict war",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1772299399188-0139d5740004?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw1fHxtaWxpdGFyeSUyMGNvbmZsaWN0JTIwd2FyfGVufDF8MHx8fDE3OTU5NDQxODd8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Saifee Art",
+      "profileUrl": "https://unsplash.com/@saifee_art?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Toy soldiers, flags, and jet on world map"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:07.962Z",
+    "publishedAt": "2026-11-28T23:33:49.000Z"
+  },
+  {
+    "slug": "20261129-36",
+    "headline": "イスラエル政治の行き詰まり打開へ、ネタニヤフとアイゼンコット副首相が協議",
+    "lead": "イスラエルの二大政治指導者が選挙デッドロック解消へ向け、政権編成交渉を開始。",
+    "body_markdown": "イスラエルの暫定首相ベンジャミン・ネタニヤフと野党指導者ガディ・アイゼンコットが、選挙後の政権編成を巡り協議を開始した。今年の選挙で両陣営が議席数を拮抗させ、政権形成が難航していた。\n\nアイゼンコットは新政権の形成権を与えられ、今週中に統治体制の案をまとめる期限を設定された。ネタニヤフとの協議では、連立政権の枠組みと主要閣僚ポスト配分が焦点となる。\n\nイスラエルの政治情勢は紛争激化に伴い、国内の左右分極が深刻化している。安全保障政策、パレスチナ問題、司法制度改革が連立交渉の隠れた争点で、妥協点の模索が困難化している。\n\n政権発足の遅延は国家行政の停滞を招き、経済・防衛政策の決定も保留されたままだ。国際社会はイスラエル政治の安定化に注視しており、地域紛争のエスカレーション回避が懸念される。",
+    "tags": [
+      "国際",
+      "政治",
+      "イスラエル"
+    ],
+    "section": "国際・地政学",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
+    "importance": 3,
+    "image_query": "political negotiation meeting",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:07.964Z",
+    "publishedAt": "2026-11-29T07:19:21.000Z"
+  },
+  {
+    "slug": "20261129-37",
+    "headline": "核兵器禁止条約、30 日から初の再検討会議を開催",
+    "lead": "核兵器禁止条約の初の再検討会議がニューヨークで開幕、地政学的緊張下での実行性が問われる。",
+    "body_markdown": "核兵器禁止条約（TPNW）の初の再検討会議が 11 月 30 日から国連本部で開催される。同条約は核兵器の開発・保有・使用を禁止した国際法で、2021 年 1 月に発効してから初めての包括的な見直しとなる。\n\n再検討会議では、条約加盟国が運用状況の評価と今後の方針を協議する。核を巡る国際情勢の厳しさが増す中での開催となり、各国の実行意思が試される。核保有国は条約に署名していないため、米国・ロシア・中国などの関与は限定的だが、世論形成と国際的規範への圧力を通じた間接的な影響を狙う加盟国も多い。\n\nウクライナ紛争激化、中東情勢の緊迫化、核大国間の軍事競争激化という背景の下で、核廃絶の理想と現実のギャップが大きく開いている。NGO や市民社会の参加も予定されており、国際的な規範強化の可能性と限界が露呈する場となるだろう。\n\nNGO からは核兵器禁止条約を強化する声が上がっている一方で、核抑止力を重視する国々からは懐疑的見方も出ている。",
+    "tags": [
+      "国際",
+      "政治",
+      "核兵器",
+      "軍事"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261129de83222",
+    "importance": 4,
+    "image_query": "united nations negotiation conference",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1722073650943-fbebd9d244e1?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw0fHx1bml0ZWQlMjBuYXRpb25zJTIwbmVnb3RpYXRpb24lMjBjb25mZXJlbmNlfGVufDF8MHx8fDE3OTU5NDQxODh8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Gavin Li",
+      "profileUrl": "https://unsplash.com/@gavin_leee?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A long row of flags in front of a building"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:08.524Z",
+    "publishedAt": "2026-11-29T07:13:46.000Z"
+  },
+  {
+    "slug": "20261129-38",
+    "headline": "AI 研究機関が「爆弾的」暗号化破壊の可能性を隠蔽、専門家が警告",
+    "lead": "AI 企業が数十年来の暗号化数学問題を破った可能性があり、銀行・政府システムに潜在的脅威となると専門家が指摘。",
+    "body_markdown": "Guardian 報道による と、スコット・エアロンソン（コンピュータ理論の権威）ら専門家は、AI 企業が「よく知られた情報筋に基づく」暗号化技術の根幹を揺るがす数学問題を解決した可能性があると警告している。\n\nもし AI が従来は解き得ないとされていた数学問題を破ったなら、銀行・政府機関・国家防衛インフラで使用される暗号化システムの安全性が根本的に脅かされる。現在の RSA 暗号や楕円曲線暗号は、極度に大きな数の素因数分解が困難であることに基づいており、量子コンピュータでも解くのに数十年かかると考えられてきた。\n\n問題とされるのは、AI 企業がこうした潜在的な破壊力を公表せず、同業他社との競争上の優位を保つために情報を隠蔽しているという指摘だ。専門家は「数ヶ月以内に全世界的な混乱が起きる可能性がある」とも述べており、政府レベルでの対応が急務とされている。\n\nただし確実な情報源は存在せず、これが推測か実際の発見かは不明。ただし暗号化技術の脆弱化は理論的には可能であり、国家サイバーセキュリティ戦略の再構築が求められる。",
+    "tags": [
+      "AI",
+      "セキュリティ",
+      "テクノロジー",
+      "国際"
+    ],
+    "section": "ビジネス",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+    "importance": 5,
+    "image_query": "cybersecurity encryption technology",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1593407088324-762bb4a610e8?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMXx8Y3liZXJzZWN1cml0eSUyMGVuY3J5cHRpb24lMjB0ZWNobm9sb2d5fGVufDF8MHx8fDE3OTU5NDQxODh8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Riku Lu",
+      "profileUrl": "https://unsplash.com/@riku?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "black flat screen computer monitor"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:09.140Z",
+    "publishedAt": "2026-11-28T18:37:22.000Z"
+  },
+  {
+    "slug": "20261129-39",
+    "headline": "米国 DWP サイバー攻撃で年金・給付金システム停止、数百万人に影響",
+    "lead": "英国の福祉・年金システムが数日間オフラインに、数百万人が給付金受給と年金受取の支障を余儀なくされた。",
+    "body_markdown": "英国政府の Work and Pensions Department（DWP）がサイバー攻撃を受け、金曜夜から年金・給付金支給システムが大規模に停止した。土曜日時点でもシステムの大部分がオフラインのままで、数百万人の国民が給付金と年金の受け取りに支障をきたしている。\n\nDWP スポークスパーソンは「国立サイバーセキュリティセンター（NCSC）および政府サイバーコーディネーション委員会と協力し、不正アクセスの試みの原因を究明中」とコメント。初期段階ではシステムを予防的にオフラインにした可能性も示唆されている。\n\n影響を受けたサービスには失業手当、障害者給付金、ユニバーサルクレジット、国家年金確認サービスが含まれる。多くの国民が電話対応に時間を要し、オンライン処理の遅延が報告されている。\n\nこの停止は、英国政府のサイバーセキュリティ態勢への懸念を引き起こしている。福祉システムの停止は最も脆弱な国民層に直接影響し、緊急対応が求められている。",
+    "tags": [
+      "セキュリティ",
+      "国際",
+      "政治",
+      "福祉"
+    ],
+    "section": "政治",
+    "source": "BBC Politics",
+    "link": "https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o",
+    "importance": 4,
+    "image_query": "cyber attack security computer",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1477039181047-efb4357d01bd?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyNXx8Y3liZXIlMjBhdHRhY2slMjBzZWN1cml0eSUyMGNvbXB1dGVyfGVufDF8MHx8fDE3OTU5NDQxODl8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Markus Spiske",
+      "profileUrl": "https://unsplash.com/@markusspiske?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "turned on laptop on table"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:09.655Z",
+    "publishedAt": "2026-11-27T20:42:44.000Z"
+  },
+  {
+    "slug": "20261129-40",
+    "headline": "消費税減税関連法案、与党が成立へ野党の協力を求める",
+    "lead": "日本政府が物価高対策として食料品の消費税減税を提案、与党が野党へ協力を呼び掛けている。",
+    "body_markdown": "NHK の日曜討論に出演した各党の税制調査会長によると、自民・維新の与党側は、食料品の消費税減税関連法案の成立へ向け野党の協力を求めている。物価高騰への対策として、消費税減税は経済的に正当化されるとの立場だ。\n\n一方、野党側は減税から 2 年後の増税時の国民負担増を懸念している。野党はまた、政治資金問題など既存の疑惑追及が優先されるべきとの主張も示した。\n\n消費税減税は低所得層を中心に支持が厚く、来年の選挙基盤としても与党にとって政治的優位性がある。ただし財政負担が大きく、財務省内からも慎重論が上がっている。\n\nNHK は会期末まで 2 週間という限定的な時間枠の中で、減税法案の成立に向けた政治交渉が佳境を迎えることを指摘。今後の国会運営と野党対応が焦点となる。",
+    "tags": [
+      "政治",
+      "日本",
+      "経済"
+    ],
+    "section": "政治",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261129de83181",
+    "importance": 3,
+    "image_query": "parliament political negotiation",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:09.656Z",
+    "publishedAt": "2026-11-29T03:36:44.000Z"
+  },
+  {
+    "slug": "20261129-41",
+    "headline": "日本企業の海外進出が「国の危機」に、エクスペディア CEO が改革論",
+    "lead": "日本人の海外旅行が停滞する中、エクスペディア日本法人トップが長期休暇制度の改革と「外国人になる経験」の必要性を主張。",
+    "body_markdown": "旅行予約サイト Expedia Japan の木村奈津子代表取締役は、日本人が海外に出ない現象を「国の危機」と警告している。外部世界を知る「外国人になる経験」の喪失が、日本の産業競争力と国際投資誘致に悪影響を与えると分析している。\n\n2025 年の旅行収支は過去最大黒字の 6 兆 3429 億円を記録した一方で、日本人の海外旅行の回復は鈍い。要因として、一斉休暇時期への旅費高騰と企業の休暇取得文化の「後進性」を指摘。ピーク時への一極集中が人口流動を制限し、個人のキャリア形成に悪影響を及ぼしているとの見方だ。\n\n木村は企業の一斉休暇体質を改め、社員の長期休暇を「人材投資」へと再定義する組織改革を提唱している。多様な働き方と休暇取得パターンの導入により、海外経験を持つ人材育成が実現すれば、日本企業の国際競争力強化に結びつくという論理だ。\n\nこの主張は、少子高齢化と経済停滞が進む日本において、人的資本の国際化が重要課題であることを浮き彫りにしている。",
+    "tags": [
+      "ビジネス",
+      "日本",
+      "人事",
+      "国際化"
+    ],
+    "section": "ビジネス",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2611/29/news009.html",
+    "importance": 3,
+    "image_query": "business travel international",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:09.658Z",
+    "publishedAt": "2026-11-28T22:00:00.000Z"
+  },
+  {
+    "slug": "20261129-42",
+    "headline": "スイスが武器輸出ルール緩和を投票、中立性を巡る議論",
+    "lead": "スイスが武器輸出規制を緩和する法案投票、中立国としての伝統的立場と実利主義の葛藤が露呈。",
+    "body_markdown": "スイス国民は、武器輸出ルール緩和の法案について投票に臨んだ。現行法では輸出許可が厳格に制限されているが、改正案では一定条件下での輸出拡大を認める内容となっている。\n\n反対派は「スイスの中立性と国際平和活動との矛盾」を主張。武器流出が紛争拡大を招くリスク、特に進行中のウクライナ戦争やパレスチナ紛争への武器供給につながる懸念を表明している。\n\n賛成派は「経済的現実性」を強調。スイスの防衛産業が国際競争を維持し、雇用と税収を確保するには、輸出規制の緩和が不可欠だと主張している。\n\nスイスは永世中立国として歴史的に認識されており、今投票は中立政策の柔軟性をめぐる国民レベルの価値観分裂を映し出している。欧州各地で軍事脅威が高まる中、小国による武器輸出ルールの見直しは、国際安全保障体制の微妙なバランス変化を示唆している。",
+    "tags": [
+      "国際",
+      "政治",
+      "軍事"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality",
+    "importance": 3,
+    "image_query": "military weapons defense",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:09.659Z",
+    "publishedAt": "2026-11-29T05:44:12.000Z"
+  },
+  {
+    "slug": "20261129-43",
+    "headline": "アルゼンチン、フォークランド沖油田掘削差し止め訴訟で敗訴",
+    "lead": "国際裁判所がアルゼンチンの異議を棄却、英国領フォークランド諸島沖の油田掘削が進展へ。",
+    "body_markdown": "国際海洋法裁判所（ITLOS）は土曜日、アルゼンチンが求めた「Sea Lion」油田掘削プロジェクトの一時停止申し立てを棄却した。同裁判所は「本件は同裁判所の管轄外」と判断し、掘削プロジェクトは進行する見通しとなった。\n\nアルゼンチンは過去数十年間、フォークランド諸島の領有権を主張してきた。今回の訴訟は、イギリス領フォークランド諸島沖の油田開発がアルゼンチンの経済的権利を侵害すると論じていた。\n\n英国政府はこの判決を「アルゼンチンによる経済的圧力の終結」として歓迎し、「国際法に基づいた正当な司法判断」と表明した。油田プロジェクトは地元フォークランド経済にとって重要な収入源であり、判決によって同島の長期的な経済安定が見込まれている。\n\nアルゼンチンのこの試みは、より広い領土紛争の延長線上にあり、南米における大陸棚権益をめぐる国家間対立の一例を示している。",
+    "tags": [
+      "国際",
+      "政治",
+      "経済"
+    ],
+    "section": "政治",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+    "importance": 3,
+    "image_query": "oil drilling offshore platform",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:09.661Z",
+    "publishedAt": "2026-11-28T13:22:10.000Z"
+  },
+  {
+    "slug": "20261129-44",
+    "headline": "ラテンアメリカでジャーナリズムが静かに抑圧、暴力と政治圧力",
+    "lead": "ラテンアメリカの報道陣が暴力と政治的圧力に直面、ジャーナリズムの自由が侵蝕されている。",
+    "body_markdown": "Al Jazeera の報告書によると、ラテンアメリカ各地でジャーナリズムが暴力と政治的圧力により静かに抑圧されている。表立った検問や情報統制ではなく、記者や報道機関への身体的脅迫、法的嫌がらせ、広告収入削減を通じた経済的窒息が進行中だ。\n\nメキシコでは過去 20 年でジャーナリストの殺害が 100 件を超え、多くは未解決のままとされている。ベネズエラでは政府批判報道への罰金・投獄事案が増加。アルゼンチンとブラジルでは野党メディアへの補助金削減と官報広告撤廃が報告されている。\n\nこうした統制は「直接的規制」より検出が難しく、国際的な圧力も限定的になりやすい。ジャーナリストの自主検閲が進み、政治的に「安全」な報道へのシフトが起きている。\n\nNGO や国連人権機関は、ラテンアメリカにおけるジャーナリズムの危機的状況を指摘。民主主義の基盤である報道の自由が侵蝕される中、市民の知る権利と民主的参加が阻害される恐れが高まっている。",
+    "tags": [
+      "国際",
+      "報道自由",
+      "人権"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america",
+    "importance": 3,
+    "image_query": "journalism news media freedom",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T09:23:09.663Z",
+    "publishedAt": "2026-11-29T06:41:06.000Z"
+  },
+  {
     "slug": "20261129-01",
     "headline": "AI エージェント、科学現場で信頼の基準が必要に",
     "lead": "研究者がAIエージェントに科学作業を委譲するとき、検証・機密保護・客観性・説明責任・透明性の5軸が信頼の条件になるという指摘が学術界で広がっている。",
