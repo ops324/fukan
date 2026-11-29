@@ -1,5 +1,594 @@
 [
   {
+    "slug": "20261130-01",
+    "headline": "ミャンマー軍が民間地域を空爆、市民65人死亡",
+    "lead": "ミャンマー軍が対立勢力の活動地域を相次いで空爆、民間人が集まる結婚式会場などが被害を受け、民主派勢力によると市民少なくとも65人が死亡しました。",
+    "body_markdown": "ミャンマーの軍部隊は11月28日にかけて、対立する武装勢力が活動する地域を相次いで空爆しました。民主派勢力によると、結婚式会場などの民間地域が攻撃され、少なくとも65人の市民が死亡したとされています。\n\nミャンマーは2021年の軍事クーデター以降、軍部と民主派勢力の対立が継続しており、これまでにも多くの民間人被害が報告されています。今回の空爆は、この紛争の激化を示すものとみられます。\n\n地域の安全保障状況は深刻化しており、民間人への被害が拡大し続けています。国際社会からの懸念も高まっており、国連をはじめとする国際機関は停戦と人道的支援の必要性を訴えています。軍事紛争が長期化する中、市民の生命と安全がさらに脅かされる恐れが強まっています。",
+    "tags": [
+      "ミャンマー",
+      "紛争",
+      "人道危機"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261130de83406",
+    "importance": 5,
+    "image_query": "air strike smoke military conflict",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1755874099396-7f8ce69070d6?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyM3x8YWlyJTIwc3RyaWtlJTIwc21va2UlMjBtaWxpdGFyeSUyMGNvbmZsaWN0fGVufDF8MHx8fDE3OTU5ODY4ODd8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Phyllis Lilienthal",
+      "profileUrl": "https://unsplash.com/@riverbum?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Orange biplane engulfed in black smoke mid-air",
+      "description": "A Yak airplane surrounded by black smoke during an air show."
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:47.636Z",
+    "publishedAt": "2026-11-29T20:55:00.000Z"
+  },
+  {
+    "slug": "20261130-02",
+    "headline": "NASAが国際宇宙ステーションへ科学機器を輸送",
+    "lead": "NASAはノースロップ・グラマン社のシグナス機を使用して、国際宇宙ステーションへ科学機器と補給物資を送り込みました。",
+    "body_markdown": "NASAはノースロップ・グラマン社との提携によるCRS-25ミッションで、国際宇宙ステーション（ISS）への科学機器と補給物資の輸送に成功しました。シグナス貨物機はファルコン9ロケットで打ち上げられ、ISSへの補給を実行しました。\n\nこのミッションには、宇宙での農作物研究など複数の科学的な調査が含まれています。国際宇宙ステーションは人類の研究プラットフォームとして機能しており、定期的な補給により継続的な科学活動を支えています。\n\n宇宙での研究は、微重力環境における生物学的プロセスや材料科学の研究に不可欠です。このような補給ミッションは、今後の宇宙探査計画やISSの長期運用を支える基盤となっています。",
+    "tags": [
+      "NASA",
+      "宇宙ステーション",
+      "科学研究"
+    ],
+    "section": "サイエンス",
+    "source": "NASA",
+    "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+    "importance": 4,
+    "image_query": "rocket launch spacecraft space",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
+      "credit": "NASA",
+      "creditUrl": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:47.694Z",
+    "publishedAt": "2026-11-29T20:17:39.000Z"
+  },
+  {
+    "slug": "20261130-03",
+    "headline": "SpaceXがイランStarlink使用疑惑に強く否定",
+    "lead": "SpaceXのムスク氏がワシントン・ポストの報道に対して、イラン軍によるStarlink使用は起きていないと強く主張し、撤回と謝罪を要求しました。",
+    "body_markdown": "SpaceXのイーロン・ムスク氏は、ワシントン・ポストがイラン軍がStarlinkを使用して米軍に対する軍事キャンペーンを支援していたと報じたことに対して、強く異議を唱えました。ムスク氏は「イラン軍がStarlinkを使用した証拠は社内にも国防総省にもない。なぜなら、それは起こらなかったからだ」と声明を発表し、同紙に撤回と謝罪を要求しています。\n\nワシントン・ポストの報道によれば、4人の関係者の情報に基づき、イラン軍がStarlinkを利用していたとされていました。報道によると、ムスク氏は3月にこの不正使用について知ったとされています。\n\nこの論争は、SpaceXの政府契約をめぐる民主党議員による厳しい監視と関連しており、企業の国家安全保障への責任が問われる状況となっています。SpaceXは多くの政府契約を保有しており、その透明性と責任ある運用が注視されています。",
+    "tags": [
+      "SpaceX",
+      "イラン",
+      "地政学"
+    ],
+    "section": "国際・地政学",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "importance": 4,
+    "image_query": "satellite communication technology",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1445387047114-add00d9b3af0?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxOXx8c2F0ZWxsaXRlJTIwY29tbXVuaWNhdGlvbiUyMHRlY2hub2xvZ3l8ZW58MXwwfHx8MTc5NTk4Njg4OHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Marat Gilyadzinov",
+      "profileUrl": "https://unsplash.com/@m3design?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "landscape photography of white satellite",
+      "description": "Satellite Antenna RT-70 (One of the biggest ratio telescope in the world)\r\nin Galenki (Near Ussuriysk city) Primorsky Kraym Russia.\r\n\r\nRT-70 is realy big. Diametr is 70 m. Antenna highs his around 90 meters. Construction weight 5000 tonns.\r\n\r\nFrom this complex was sent last command, command to descend for space station Mir."
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:48.305Z",
+    "publishedAt": "2026-11-29T20:10:34.000Z"
+  },
+  {
+    "slug": "20261130-04",
+    "headline": "イスラエル次期政権樹立で野党首相が協議決裂",
+    "lead": "イスラエルでアイゼンコット野党党首とネタニヤフ首相の政権樹立協議が決裂したと現地メディアが報じました。",
+    "body_markdown": "イスラエルの大統領から組閣を要請された野党のアイゼンコット党首とネタニヤフ首相が会談しましたが、双方の立場の隔たりが大きく協議は決裂したと現地メディアが伝えています。イスラエルの政治情勢は不安定さを増しており、政権構想を巡る与野党の対立が深刻化しています。\n\nこの決裂により、政権樹立プロセスが一層複雑化する見込みです。今後、アイゼンコット氏がどのような判断を下すかが注視されています。イスラエル国内の政治的分裂は、今後の国家運営に大きな影響を与える可能性があります。\n\n中東地域での政治的不安定性は、周辺国との関係にも波及する可能性があります。イスラエル国内の政治決着がどのような形で進むかは、地域の安定性を左右する重要な要素となっています。",
+    "tags": [
+      "イスラエル",
+      "政治",
+      "中東"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261130de83397",
+    "importance": 4,
+    "image_query": "government political parliament meeting",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1760872645513-63b6846ce3c9?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw0fHxnb3Zlcm5tZW50JTIwcG9saXRpY2FsJTIwcGFybGlhbWVudCUyMG1lZXRpbmd8ZW58MXwwfHx8MTc5NTk4Njg4OHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Zoshua Colah",
+      "profileUrl": "https://unsplash.com/@zoshuacolah?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Grand building reflected in a calm pool of water",
+      "description": "The Secretariat Building in New Delhi, comprising the North and South Blocks, houses key ministries of the Indian government, including the Prime Minister’s Office and the Ministry of Finance. Designed by Sir Herbert Baker and completed in 1931, the twin structures exemplify Lutyens-era colonial architecture with red and cream sandstone facades, domes, and colonnades. Standing atop Raisina Hill facing Rashtrapati Bhavan, the buildings symbolize India’s administrative power and the enduring legacy of New Delhi’s early 20th-century design."
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:48.956Z",
+    "publishedAt": "2026-11-29T20:52:17.000Z"
+  },
+  {
+    "slug": "20261130-05",
+    "headline": "OPEC+が2027年原油生産目標の決定を先送り",
+    "lead": "主要産油国で構成するOPEC+が原油生産目標についての決定を先延ばしし、市場に不確実性をもたらしています。",
+    "body_markdown": "OPEC+の閣僚会合が開催され、市場から大きく注視されていた2027年の原油生産目標について、決定が先送りされました。増産を求める一部の国との間で議論がまとまらなかったとみられており、加盟国間の利益相反が浮き彫りになっています。\n\nOPEC+の意思決定は世界のエネルギー市場に重大な影響を与えます。産油国間の意見対立により、決定が遅延することで、市場の不確実性が高まり、エネルギー価格の変動が続く可能性があります。\n\n2027年の原油供給政策は、グローバルな経済成長率、インフレーション、エネルギー投資に直結する問題です。産油国の協調体制が維持できるかどうかが、今後の市場安定性を大きく左右することになります。",
+    "tags": [
+      "OPEC",
+      "原油",
+      "エネルギー政策"
+    ],
+    "section": "経済・マネー",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261130de83404",
+    "importance": 4,
+    "image_query": "oil refinery energy production",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1708300251110-0f0affccb436?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw0fHxvaWwlMjByZWZpbmVyeSUyMGVuZXJneSUyMHByb2R1Y3Rpb258ZW58MXwwfHx8MTc5NTk4Njg4OXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Chris LeBoutillier",
+      "profileUrl": "https://unsplash.com/@chrisleboutillier?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a large factory with a lot of smoke coming out of it",
+      "description": "Operational Upset, an emergency release burn-off!"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:49.541Z",
+    "publishedAt": "2026-11-29T20:28:34.000Z"
+  },
+  {
+    "slug": "20261130-06",
+    "headline": "パキスタン炭鉱で労働者11人が銃撃で殺害",
+    "lead": "パキスタンのバロチスタン州の炭鉱で武装勢力による銃撃があり、11人の労働者が殺害されました。",
+    "body_markdown": "パキスタンのバロチスタン州南西部にあるチャマラング炭鉱で、武装した銃撃犯らにより11人の炭鉱労働者が殺害されました。この事件は同地域で続く武装勢力による暴力の一環と見られています。\n\nバロチスタン州はアフガニスタンとイランに隣接し、石油や鉱物資源が豊富な地域です。しかし、同州ではパキスタンからの独立を求める武装勢力との戦闘が長年にわたって継続しており、バロチスタン解放軍（BLA）などの分離主義グループが活動しています。\n\nこうした定期的な労働者への攻撃は、採鉱や基盤整備部門の民間人労働者に深刻な脅威をもたらしており、地域の経済活動と国民の安全を著しく脅かしています。",
+    "tags": [
+      "パキスタン",
+      "暴力",
+      "労働者"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan",
+    "importance": 4,
+    "image_query": "coal mine industrial workers",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1720381298043-72916828b11d?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMnx8Y29hbCUyMG1pbmUlMjBpbmR1c3RyaWFsJTIwd29ya2Vyc3xlbnwxfDB8fHwxNzk1OTg2ODkwfDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Art Institute of Chicago",
+      "profileUrl": "https://unsplash.com/@artchicago?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Miner in dark mine shaft with wooden door",
+      "description": "Artist Lewis Wickes Hine Title Young Trapper Boy in West Virginia Coal Mine) Place United States (Artist's nationality:) Date Made 1908 Medium Gelatin silver print https://www.artic.edu/artworks/23209/young-trapper-boy-in-west-virginia-coal-mine"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:50.032Z",
+    "publishedAt": "2026-11-29T20:17:47.000Z"
+  },
+  {
+    "slug": "20261130-07",
+    "headline": "量子ビット寿命を測定なしで延長する新手法",
+    "lead": "2つの研究チームが繰り返されるエラー測定を必要としない自律型量子エラー訂正でビット寿命を延長することに成功しました。",
+    "body_markdown": "量子計算技術の重要な課題であるエラー訂正について、革新的な進展がもたらされました。従来のアプローチとは異なり、繰り返されるエラー症候群測定を必要としない自律型量子エラー訂正（AQEC）により、量子ビットの寿命延長を実現する新手法が開発されました。\n\n新アプローチでは、補助キュービット（ヘルパー）を使用してエラー関連情報を転送し、その後リセットするプロセスで、外部制御ハードウェアの負担を大幅に軽減します。Tsinghua大学チームは物理キュービット比で約4%の延長を、国際量子アカデミーチームは18%の延長を実現しました。\n\nこの新手法はスケーラビリティの向上をもたらし、量子コンピューティングの実用化に向けた大きな一歩となります。エラー訂正の効率化は、実用的な量子コンピュータの開発を加速させる鍵となるでしょう。",
+    "tags": [
+      "量子計算",
+      "技術革新",
+      "エラー訂正"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+    "importance": 4,
+    "image_query": "quantum computing laboratory technology",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1583912372325-0c5be28e3590?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMnx8cXVhbnR1bSUyMGNvbXB1dGluZyUyMGxhYm9yYXRvcnklMjB0ZWNobm9sb2d5fGVufDF8MHx8fDE3OTU5ODY4OTB8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "National Cancer Institute",
+      "profileUrl": "https://unsplash.com/@nci?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "black flat screen computer monitor on white wooden desk",
+      "description": "High-performance liquid chromatography (HPLC) machine at the Advanced Technology Research Facility (ATRF), Frederick National Laboratory for Cancer Research, National Cancer Institute. HPLC is used to separate, identify, and quantify each component in a mixture."
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:50.669Z",
+    "publishedAt": "2026-11-29T20:00:01.000Z"
+  },
+  {
+    "slug": "20261130-08",
+    "headline": "遠い銀河で超大質量BH対の合併を観測",
+    "lead": "ジェームズ・ウェッブ宇宙望遠鏡がビッグバン後14億年の銀河でブラックホール対の合併を観測しました。",
+    "body_markdown": "天文学者らがジェームズ・ウェッブ宇宙望遠鏡の分光観測を使用して、ビッグバンから約14億年後の姿として見える遠い銀河AzTEC-1において、2つの超大質量ブラックホールが合併の最終段階に入った可能性を示唆する現象を観測しました。\n\nガスが秒速約1,245キロメートルで観測者に向かって移動していることが確認され、これは軌道を離れたブラックホール対が最終的な合併に向かっていることを示唆しています。この発見は、銀河合併後のブラックホール対の進化を理解する上で極めて重要です。\n\n研究は宇宙初期における銀河進化のメカニズムを解き明かすとともに、パルサータイミング配列を用いて検出しようとしている低周波重力波の起源を説明するのに役立つ可能性があります。ブラックホール合併の直接観測は、宇宙物理学における重要な発見です。",
+    "tags": [
+      "天文学",
+      "ブラックホール",
+      "宇宙"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
+    "importance": 4,
+    "image_query": "galaxy space astronomy telescope",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1785655140667-63a186e89ce1?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMHx8Z2FsYXh5JTIwc3BhY2UlMjBhc3Ryb25vbXklMjB0ZWxlc2NvcGV8ZW58MXwwfHx8MTc5NTk4Njg5MXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Joel Henry",
+      "profileUrl": "https://unsplash.com/@joelhenry?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "The majestic andromeda galaxy glows amidst countless distant stars",
+      "description": "A high-resolution deep-sky photograph of Messier 31, the Andromeda Galaxy. Located 2.5 million light-years away, this magnificent spiral galaxy—accompanied by satellite dwarf galaxies M32 and M110—contains over one trillion stars spinning in deep space."
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:51.386Z",
+    "publishedAt": "2026-11-29T18:20:01.000Z"
+  },
+  {
+    "slug": "20261130-09",
+    "headline": "日本が第3子に1000万円給付を提言",
+    "lead": "日本の自民党が人口減少対策として、第3子以降の出産に対して1人当たり1000万円の給付制度を提言しました。",
+    "body_markdown": "急速な人口減少に対抗するため、日本の自民党は政府への提言案をまとめ、第3子以降の出産に対して子ども1人につき1000万円規模の給付を行うことを提案しました。同時に、司令塔となる「人口戦略庁」の設置も提言に含まれています。\n\nこの施策は、日本の人口動態の危機に対する直接的な経済的支援を目指したものです。少子化が日本社会の構造的な課題である中で、子育てに関わる経済的負担を大きく軽減することで、出生率の向上を促進することが意図されています。\n\n人口減少は日本の労働力、経済成長、社会保障システムに多方面での影響をもたらしており、政策的な対応の重要性が増しています。この提案が具体的にどのように実行されるかは、今後の日本社会と経済の安定性を左右する重要な施策となるでしょう。",
+    "tags": [
+      "日本",
+      "人口政策",
+      "少子化対策"
+    ],
+    "section": "政治",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261129de83199",
+    "importance": 4,
+    "image_query": "family children government policy",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1577896849786-738ed6c78bd3?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw3fHxmYW1pbHklMjBjaGlsZHJlbiUyMGdvdmVybm1lbnQlMjBwb2xpY3l8ZW58MXwwfHx8MTc5NTk4Njg5Mnww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "National Cancer Institute",
+      "profileUrl": "https://unsplash.com/@nci?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "family playing board games",
+      "description": "Family Playing Board Game. An African-American family (adult male and female and two male children) sit around a coffee table playing a board game.  Photographer Bill Branson "
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:52.204Z",
+    "publishedAt": "2026-11-29T04:00:00.000Z"
+  },
+  {
+    "slug": "20261130-10",
+    "headline": "42州AGがCharacter.AIのデータ販売を阻止",
+    "lead": "米国42州の司法長官がCharacter.AIのユーザーデータ販売に対して訴訟を起こし、破産手続き中の企業の資産売却を阻止しようとしています。",
+    "body_markdown": "42州の司法長官連合がCharacter.AIを相手に訴訟を起こし、同社の破産手続き中におけるユーザーデータの販売を阻止しようとしています。Character.AIは破産申請（チャプター11）を進めている中で、ユーザーデータを含む資産の売却を計画していたとされています。\n\n州司法長官らは、プライバシーに関する懸念を主な理由としており、ユーザーの個人情報の売却がプライバシー保護法に違反する可能性があると主張しています。これは破産企業のデータ資産に関する所有権と消費者保護のバランスをめぐる重要な法的問題です。\n\nこの訴訟は、AI企業が消費者プライバシー保護とビジネス継続のために資産を活用する際の法的制約を明確にする重要な事例となります。デジタル時代のプライバシー保護に関する規制環境が急速に進化していることを示しています。",
+    "tags": [
+      "AI企業",
+      "プライバシー",
+      "規制"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge",
+    "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+    "importance": 4,
+    "image_query": "data privacy protection digital",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1614064643392-8dd713152ae9?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMXx8ZGF0YSUyMHByaXZhY3klMjBwcm90ZWN0aW9uJTIwZGlnaXRhbHxlbnwxfDB8fHwxNzk1OTg2ODkzfDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "FlyD",
+      "profileUrl": "https://unsplash.com/@flyd2069?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "pink and silver padlock on black computer keyboard",
+      "description": "Cyber security image\n"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:52.974Z",
+    "publishedAt": "2026-11-26T09:54:40.000Z"
+  },
+  {
+    "slug": "20261130-11",
+    "headline": "スイスが武器輸出ルール緩和を投票で承認",
+    "lead": "スイスが厳格な武器輸出規制を緩和し、36の西方民主主義国への武器販売を可能にする投票を承認しました。",
+    "body_markdown": "スイスは国民投票により、伝統的に厳格であった武器輸出ルールを緩和することを承認しました。この変更により、たとえ戦争中でも、36の西方民主主義国への武器販売が可能になります。これはスイスの中立政策の長年の伝統を大きく変える決定です。\n\n投票では賛成票が多数を占めましたが、反対派はこの決定がスイスの中立性を脅かし、武器拡散に加担するリスクをもたらすと警告しています。スイスの中立政策は国際的な紛争から身を守るための歴史的な方針であり、その見直しは地政学的な影響をもたらす可能性があります。\n\nこの決定は、ヨーロッパの安全保障環境の変化とウクライナ情勢の影響を反映しているとみられます。スイスの武器輸出政策の変更は、ヨーロッパ全体のセキュリティ体制に波及する可能性があります。",
+    "tags": [
+      "スイス",
+      "武器輸出",
+      "中立政策"
+    ],
+    "section": "国際・地政学",
+    "source": "BBC",
+    "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
+    "importance": 4,
+    "image_query": "military weapons politics international",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1585093745852-8701ace37330?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwzMHx8bWlsaXRhcnklMjB3ZWFwb25zJTIwcG9saXRpY3MlMjBpbnRlcm5hdGlvbmFsfGVufDF8MHx8fDE3OTU5ODY4OTN8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Anthony",
+      "profileUrl": "https://unsplash.com/@pigeon_forge?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "men in blue and gold uniform standing on gray concrete floor during daytime",
+      "description": "International Military Parade in Austria"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:53.506Z",
+    "publishedAt": "2026-11-29T14:09:46.000Z"
+  },
+  {
+    "slug": "20261130-12",
+    "headline": "スペイン総選挙で政権交代の可能性、投票始まる",
+    "lead": "スペイン総選挙の投票が始まり、事前の世論調査では8年ぶりの政権交代の可能性が指摘されています。",
+    "body_markdown": "スペインで総選挙の投票が開始されました。事前の世論調査では、中道右派の野党国民党が極右政党とあわせて過半数を確保し、8年ぶりに政権が交代する可能性が指摘されています。選挙の主要な争点は、高騰する住宅価格への対応です。\n\n住宅問題はスペイン社会の重大な課題であり、特に若年層が所有可能な住宅が不足しているという深刻な状況があります。有権者の多くが経済的な困難と生活コストの上昇に対する対応を求めており、この選挙がスペイン政治の転機になる可能性があります。\n\nスペインの政治変化は、ヨーロッパ全体の政治トレンドを示すものとしても注視されています。右派勢力の台頭やポピュリズムの拡大は、ヨーロッパの複数の国で観察されており、スペイン選挙の結果はその傾向の継続または転換を示唆することになるでしょう。",
+    "tags": [
+      "スペイン",
+      "選挙",
+      "政治"
+    ],
+    "section": "政治",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261129de83345",
+    "importance": 5,
+    "image_query": "voting ballot election political",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1571609549239-bf07fb79f702?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMHx8dm90aW5nJTIwYmFsbG90JTIwZWxlY3Rpb24lMjBwb2xpdGljYWx8ZW58MXwwfHx8MTc5NTk4Njg5NHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Steve Houghton-Burnett",
+      "profileUrl": "https://unsplash.com/@stevehb?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "bench with polling station sign",
+      "description": "Polling Station sign in the UK"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.046Z",
+    "publishedAt": "2026-11-29T13:28:43.000Z"
+  },
+  {
+    "slug": "20261130-13",
+    "headline": "RichpanelがAIで顧客支援の50%を自動化",
+    "lead": "RichpanelはOpenAIのモデルを使用して、30日以内に企業の顧客支援業務の50%を自動化できると報告しました。",
+    "body_markdown": "アジア太平洋地域を拠点とするスタートアップ企業Richpanelは、OpenAIのGPT-6 AstraおよびGPT-6.1 Solを活用して、企業の顧客支援業務を大幅に自動化するソリューションを提供しています。同社は30日以内に支援業務の50%を自動化できると発表しており、これは企業の運営効率を大きく高めるものです。\n\nRichpanelのAI支援エージェントは、単に質問に答えるだけでなく、顧客の問題を解決するための実際のアクションを実行できる能力を備えています。CEO Amit RGによると、AIの力は単なる知識ベースではなく、必要なツールと手順へのアクセスにあると指摘しており、人間の支援エージェントが使用する20～30のツールを適切に管理することが重要であるとしています。\n\nこのような自動化技術の進展は、企業のコスト削減と顧客満足度の向上の両立を可能にするものとして期待されています。",
+    "tags": [
+      "AI",
+      "顧客支援",
+      "自動化"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+    "importance": 4,
+    "image_query": "customer service technology AI",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/4aVhQ1EicxWg7i6lIkBrLQ/cdabc180f7e5f780dbb43c302e7163d8/richpanel-social.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.219Z",
+    "publishedAt": "2026-11-23T08:00:00.000Z"
+  },
+  {
+    "slug": "20261130-14",
+    "headline": "Excel依存から脱却、DXとAI活用へ転換",
+    "lead": "多くの企業がExcel依存から脱却できない中、DXとAI活用を進める企業は既存業務プロセスの改革を通じてこの課題を解決しています。",
+    "body_markdown": "日本の多くの企業がExcelに依存した業務管理を続けていますが、これはDXやAI活用の大きな障壁になっています。Excelで異なる部門によって異なる定義でデータが管理されると、AI学習に悪影響を与え、データの一貫性が失われます。\n\n改革に成功した企業の事例として、Google Workspaceへの移行とGemini AIの活用を推進する企業では、報告書作成が従来の30分から2～3分に短縮される大幅な効率改善を実現しています。このような改革には、既存の業務プロセスの変更に対する現場の反発や業務慣行の壁を乗り越える必要があります。\n\nDXの推進には、テクノロジーの導入だけでなく、組織文化と業務プロセスの根本的な見直しが不可欠です。データを正確に保ち、データ間の関係性とビジネスロジックの適切な関連付けを行うことで、AIの信頼性と効果性が大きく向上します。",
+    "tags": [
+      "DX",
+      "デジタル化",
+      "AI活用"
+    ],
+    "section": "ビジネス",
+    "source": "ITmedia",
+    "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+    "importance": 3,
+    "image_query": "business spreadsheet data analytics",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.220Z",
+    "publishedAt": "2026-11-28T23:00:00.000Z"
+  },
+  {
+    "slug": "20261130-15",
+    "headline": "SaaS終焉論は誤解、AIと共存する新時代へ",
+    "lead": "AIエージェント台頭でSaaS終焉説が広がる中、ITRはSaaSが進化して市場成長を続けると分析しています。",
+    "body_markdown": "市場調査機関のITRは、AIエージェントがSaaSの終焉をもたらすという説は誤りで、むしろSaaSの進化と市場成長をもたらすと分析しています。AIエージェントは単なるSaaS終焉の要因ではなく、SaaSにアプリケーション統合を促すことで、分散していたデータをブリッジングし、意思決定と実行を支援する新たな価値創造の手段となります。\n\nITRの調査では、ソフトウェア・クラウドサービス市場について2024年度の約6,868億円から2029年度の約11,470億円への拡大を予測しており、年平均成長率は11.7%とされています。この成長は、AIエージェントがSaaS生態系内で新たな機能と価値を付加していくことを反映しています。\n\n企業のデジタル化とAI活用の進展に伴い、SaaSとAIの統合はより深化していくと予想されます。両者の協調によるシナジーが、今後の企業のデジタル変革を主導する要因となるでしょう。",
+    "tags": [
+      "SaaS",
+      "AI",
+      "デジタル化"
+    ],
+    "section": "AI",
+    "source": "ITmedia",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+    "importance": 3,
+    "image_query": "business software cloud technology",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.220Z",
+    "publishedAt": "2026-11-28T23:00:00.000Z"
+  },
+  {
+    "slug": "20261130-16",
+    "headline": "生成AI導入で人員配置が大きく転換",
+    "lead": "デロイト調査では、生成AI導入によってIT部門の人員が増えた一方、経理・人事部門は減員が進んでいることが明らかになりました。",
+    "body_markdown": "デロイトによる調査では、2026年の企業におけるAI導入と活用が急速に進んでいることが明らかになりました。生成AIの全社的導入を実施する企業は62.1%に達し、2024年の26.4%から大きく増加しています。\n\n人員配置の変化としては、AI活用を支えるIT部門の人員を増やした企業が55%に達しています。一方、定型業務が多い経理・財務部門では34.3%の企業が人員削減を実施し、人事・総務部門でも33.0%が削減を進めています。これは生成AIが特定の業務タイプの自動化に効果的であることを示しています。\n\n調査対象は売上1000億円以上のプライム市場上場企業700名です。企業の競争軸は「AI投資額」から「社員への浸透度」と「業務への組み込み状況」へシフトしており、AI活用の成熟度がビジネス競争力を左右する重要な要素になっています。",
+    "tags": [
+      "AI",
+      "人事戦略",
+      "デジタル化"
+    ],
+    "section": "AI",
+    "source": "ITmedia",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2611/27/2000003505/",
+    "importance": 3,
+    "image_query": "office workers business teamwork",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.221Z",
+    "publishedAt": "2026-11-26T23:00:00.000Z"
+  },
+  {
+    "slug": "20261130-17",
+    "headline": "銅相場がAI需要の代理指標に、市場変動を示す",
+    "lead": "AIの急速な成長が銅を含む商品市場に影響を及ぼし、銅相場がAI産業の投資トレンドを反映する指標として機能しています。",
+    "body_markdown": "銅相場は、AI産業の急速な拡大がグローバルな商品市場にどのような影響をもたらしているかを示す重要な指標として機能しています。AIインフラストラクチャーの構築には大量の銅が必要とされており、データセンターの拡張と電子機器の需要が銅価格を押し上げています。\n\nAIイノベーションへの投資が急加速する中、銅を含む商品市場は技術革新とインフラ投資のサイクルを反映する鏡となっています。銅価格の変動はAI産業の投資トレンド、地政学的リスク、グローバルな経済見通しなど複数の要因を包含しており、市場参加者にとって重要な情報源になっています。\n\nAI産業の継続的な成長に伴い、銅を含むレアメタルやエネルギー資源の需要がさらに増加することが予想されます。商品市場の動向はAI産業の実質的な投資規模を示す重要なシグナルとなるでしょう。",
+    "tags": [
+      "AI",
+      "商品市場",
+      "経済"
+    ],
+    "section": "経済・マネー",
+    "source": "The Economist",
+    "link": "https://www.economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets",
+    "importance": 3,
+    "image_query": "metal commodity market trading",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.221Z",
+    "publishedAt": "2026-11-24T18:12:38.000Z"
+  },
+  {
+    "slug": "20261130-18",
+    "headline": "Mac miniがローカルAI向けに適切な選択肢か検証",
+    "lead": "Mac miniはローカルAI運用について、パフォーマンスと価格のバランスから限定的用途では有効ですが、高性能需要にはNvidia GPUが優位です。",
+    "body_markdown": "Mac miniのM5 Proプロセッサは、ローカルAI推論について一定の能力を持っていますが、パフォーマンスではNvidia RTX 5080に劣ります。ベンチマーク結果では、Mac miniは毎秒約67トークンを生成するのに対し、RTX 5080は約185トークンとなっています。\n\nしかし、Mac miniの統一メモリアーキテクチャはCPUとGPUがメモリプールを共有でき、メモリ容量では有利です。電力効率の面でも、M5 Proの最大消費電力は145Wで、RTX 5080の360Wと比較して大きく優れています。長時間のローカルAIサーバー運用に適した特性を持っています。\n\nMac miniは個人用AIアシスタントの実行や大規模モデルの実験に限定される場合には適切な選択肢になりますが、AIモデルのトレーニングや複数AIエージェント運用が必要な場合はNvidia GPUを搭載したデスクトップPCへの投資が適切です。Apple Siliconは将来のアップグレード不可のため、購入前に必要なメモリ容量を慎重に検討する必要があります。",
+    "tags": [
+      "AI",
+      "ハードウェア",
+      "Mac"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/",
+    "importance": 3,
+    "image_query": "computer hardware processor technology",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.222Z",
+    "publishedAt": "2026-11-29T19:45:00.000Z"
+  },
+  {
+    "slug": "20261130-19",
+    "headline": "南アフリカの市民科学者がハチホテル調査で発見",
+    "lead": "南アフリカの市民科学プロジェクト『UrbanBEE』では、510個のハチホテルを通じて都市生態系の多様性を調査しています。",
+    "body_markdown": "南アフリカのジョハネスブルグとケープタウンで、市民科学者たちが510個のハチホテルを設置して、都市環境でのハチの多様性を調査するプロジェクト『UrbanBEE』が進められています。ハチホテルは未処理の松材に穴を開けた小さな巣箱で、単独生活するハチが産卵し、幼虫が育つスペースを提供します。\n\nプロジェクトの発見として、ジョハネスブルグのハチはケープタウンより早くホテルに入居すること、参加者が庭園の実践を変えてより多くの花を植えるようになったことが確認されました。参加者は「ハチを通じて庭にある生命の豊かさに気づいた」と述べており、市民科学を通じた環境への関心向上がもたらされています。\n\nこの調査はハンガリー、イタリア、オーストリアでも並行して進められており、都市がハチの多様性にどのような影響を与えるかを国際的に理解することを目指しています。",
+    "tags": [
+      "環境",
+      "生物多様性",
+      "市民科学"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-11-south-african-citizen-scientists-uncover.html",
+    "importance": 3,
+    "image_query": "bee nature insects garden urban",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.223Z",
+    "publishedAt": "2026-11-29T10:50:37.000Z"
+  },
+  {
+    "slug": "20261130-20",
+    "headline": "LSDとシロシビンが脳へ異なる影響もたらす",
+    "lead": "サイケデリック薬物の研究で、LSDとシロシビンが脳内の異なるネットワークに影響を与えることが実験で確認されました。",
+    "body_markdown": "南デンマーク大学の研究チームは、複数のサイケデリック薬物が脳内で異なるネットワークに影響を与えることを発見しました。3つのサイケデリック物質（LSD、シロシビン、2C-B）を比較した結果、各物質が独特の脳活動パターンを示すことが明らかになりました。\n\n研究の具体的な発見として、2C-Bは報酬に関連する脳領域に主に影響し、LSDは習慣と動機付けに関連する領域に、シロシビンは感情に関連する領域に主に影響することが確認されました。注目すべきは、これらの違いが薬物の効果が消えた1週間後でも検出されたことです。\n\n研究者らは、異なるサイケデリック薬物が異なる精神疾患の治療に より適している可能性を示唆しており、より標的化された精神保健治療の開発につながる可能性があると指摘しています。ただし、この研究はラットで実施されたため、人間への適用可能性は未確認です。",
+    "tags": [
+      "神経科学",
+      "医学研究",
+      "脳科学"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+    "importance": 3,
+    "image_query": "brain research neuroscience laboratory",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.224Z",
+    "publishedAt": "2026-11-29T09:13:43.000Z"
+  },
+  {
+    "slug": "20261130-21",
+    "headline": "Netflixのゲーム戦略が4分野に絞られ成熟化へ",
+    "lead": "Netflixはゲーム事業を4つの注力分野に絞り込み、より戦略的なアプローチでユーザー獲得・維持を目指しています。",
+    "body_markdown": "Netflixはゲーム事業の戦略を明確に4つの領域に絞り込みました。第一に既存フランチャイズに基づくナラティブゲーム（Squid Gameなどが該当）、第二に主流ゲーム、第三にキッズゲーム（2025年4月に専用アプリPlaygroundを立ち上げ）、第四にパーティゲーム（テレビで楽しむマルチプレイヤータイトル）です。\n\n現在のところ、ゲーム事業のユーザー獲得・維持への貢献は限定的です。第3四半期時点で日次アクティブユーザーは約170万人で、3億2,500万人のサブスクライバーの1%未満に留まっています。ただし、テレビゲーム分野では好調で、幹部は「非常に前向きなシグナルを見ている」と述べており、2026年はテレビゲームが総プレイセッションの57%を占めています。\n\nクラウドゲーム技術の拡大とAIが開発コストを低減させることで、より多くのゲーム開発が可能になる見通しがあります。ただし、アナリストは変革的な買収が必要との指摘もしており、ゲーム市場における競争力強化への課題が残っています。",
+    "tags": [
+      "Netflix",
+      "ゲーム",
+      "ストリーミング"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+    "importance": 3,
+    "image_query": "gaming video games entertainment",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.224Z",
+    "publishedAt": "2026-11-29T13:00:01.000Z"
+  },
+  {
+    "slug": "20261130-22",
+    "headline": "Googleの特許、カスタムAIビデオフィードの暗い未来を示唆",
+    "lead": "Googleが申請した『My Channel』特許は、パーソナライズされたAI生成ビデオと広告の完全自動化システムを示唆しています。",
+    "body_markdown": "Googleは『My Channel』と呼ばれるシステムの特許を申請しており、このシステムはパーソナライズされたAI生成ビデオと広告で満たされたフィードを自動的に作成するものです。このアプローチは、個々のユーザーの好みに完全に適応したエンターテイメント体験を提供する一方で、人間クリエイターの関与が最小化される可能性を示唆しています。\n\nこの特許申請はAIが直接、人間クリエイターをバイパスしてユーザーへコンテンツを配信する方向性を示しており、エンターテイメント産業の未来に関する懸念を提起しています。個人化と自動化の推進は、伝統的なコンテンツ制作産業における人間の役割を大きく縮小させる可能性があります。\n\nこのようなAI技術の発展は、オリジナルコンテンツの価値、クリエイター経済、エンターテイメント産業の構造に深刻な影響をもたらす可能性があり、今後のメディア環境の在り方を大きく変える要因になるでしょう。",
+    "tags": [
+      "Google",
+      "AI",
+      "エンターテイメント"
+    ],
+    "section": "AI",
+    "source": "The Verge",
+    "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+    "importance": 3,
+    "image_query": "video streaming entertainment content",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.224Z",
+    "publishedAt": "2026-11-25T21:51:26.000Z"
+  },
+  {
+    "slug": "20261130-23",
+    "headline": "llama.cpp、AMDハードウェア向けベンチマークダッシュボード公開",
+    "lead": "Hugging FaceがAMD Ryzen・Radeon上でのllama.cppローカル推論パフォーマンスをトラッキングできるダッシュボードを公開しました。",
+    "body_markdown": "Hugging Faceがllama.cppベンチマークダッシュボードを公開し、開発者はAMD RyzenおよびRadeonハードウェア上でのローカルAI推論パフォーマンスを追跡できるようになりました。このダッシュボードにより、開発者はハードウェア、モデル、llama.cppビルドを選択して、異なる量子化方式のパフォーマンスを比較し、時系列で監視することが可能になります。\n\nダッシュボードは2つのテストを実施します。PP512は512入力トークン処理（プロンプト処理速度）を、TG128は128トークン生成（出力生成速度）を測定し、両者ともトークン/秒で結果を表示します。現在、Radeon 8060S（gfx1151）とRadeon AI Pro R9700S（gfx1201）がサポートされており、ユーザーからRX 7900 XTXなど追加GPU対応の要望も寄せられています。\n\nこのツールはAMDハードウェアを使用する開発者にとって、ローカルAI推論の最適化を進める上で重要なリソースになります。AMD GPUの性能情報の透明性が高まることで、開発者の選択肢と最適化機会が拡大しています。",
+    "tags": [
+      "AI",
+      "オープンソース",
+      "ハードウェア"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "importance": 3,
+    "image_query": "computer processor technology code",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.225Z",
+    "publishedAt": "2026-11-26T11:37:17.000Z"
+  },
+  {
+    "slug": "20261130-24",
+    "headline": "超冷原子で量子到着時間の数十年の議論に決着か",
+    "lead": "物理学者が超冷却されたヘリウム原子を使い、量子粒子の到着時間に関する数十年続いた議論を検証する実験を提案しました。",
+    "body_markdown": "量子理論の基本的な問題として、粒子が特定の場所に到達するのにどのくらい時間がかかるのかという問いに、物理学者の間で普遍的に受け入れられた答えがありませんでした。この「量子到着時間問題」は数十年にわたり議論が続いています。\n\n研究者らは、超冷却された約10,000個のヘリウム原子（ボース・アインシュタイン凝縮体）を使用する実験を提案しています。レーザーで原子を保持した後、解放して落下させ、異なる水平位置に配置した検出器で到達する原子数を計測するという手法です。到着時間を直接測定するのではなく、検出器位置の関数として到着フラックスを測定することが重視されています。\n\n検出結果から、4つの予測を少なくとも3つの異なるグループに分別し、3つの予測を排除するか、可能性を2つに絞ることができると期待されています。この実験が成功すれば、量子物理学の基本的な疑問の解明に大きく貢献することになるでしょう。",
+    "tags": [
+      "量子物理学",
+      "実験",
+      "科学研究"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
+    "importance": 3,
+    "image_query": "laboratory physics quantum experiment",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.225Z",
+    "publishedAt": "2026-11-29T13:00:06.000Z"
+  },
+  {
+    "slug": "20261130-25",
+    "headline": "Google Maps『Ask Maps』、ホリデーの旅行計画を強化",
+    "lead": "GoogleはAsk Maps機能を拡張し、旅行計画、ローカル予約検索、保存リスト検索でホリデーシーズンの利便性を向上させました。",
+    "body_markdown": "GoogleはMapsの『Ask Maps』機能にホリデーシーズン向けの新機能を追加しました。ユーザーはステップバイステップの旅行計画を立てて、ルートに関する有用なリアルタイム詳細を得ることができます。複数日の道路旅行や買い物日帰り旅行のための詳細な旅程を作成でき、各停止地点に番号付きマップピンが表示されます。\n\n新しいエージェント機能により、ユーザーは美容、ペットケア、自動車修理の予約をオンラインで見つけ、地元企業に電話をかけることができるようになりました。さらに、保存されたリストを数秒でチェックし、特定の条件（例：30分以内に5人のグループが利用可能な場所）に基づいて利用可能な場所を見つけることも可能です。\n\nこれらの機能は現在、AndroidおよびiOSで利用可能であり、ユーザーの旅行計画の効率性と利便性を大幅に高めています。GoogleのAIアシスタント技術の進展は、実生活のナビゲーションと予約を統合したシームレスな体験を実現しています。",
+    "tags": [
+      "Google",
+      "AI",
+      "地図"
+    ],
+    "section": "AI",
+    "source": "Google AI",
+    "link": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+    "importance": 3,
+    "image_query": "map travel navigation location",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T21:14:54.227Z",
+    "publishedAt": "2026-11-16T14:00:00.000Z"
+  },
+  {
     "slug": "20261129-25",
     "headline": "NVIDIAがNemotron Parse 3.5を高速化、DFlash2で最大7.6倍に",
     "lead": "NVIDIA はドキュメント解析モデルの高速推論とファインチューニング手法を提供、DFlash2で最大7.6倍の高速化を実現。",
