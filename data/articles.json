@@ -1,5 +1,645 @@
 [
   {
+    "slug": "20261129-01",
+    "headline": "AI エージェント、科学現場で信頼の基準が必要に",
+    "lead": "研究者がAIエージェントに科学作業を委譲するとき、検証・機密保護・客観性・説明責任・透明性の5軸が信頼の条件になるという指摘が学術界で広がっている。",
+    "body_markdown": "AI研究コミュニティと科学者の間で、自動化エージェントが研究プロセスにもたらす根本的な課題が浮き彫りになっている。Allen Institute for AIとHugging Faceの共同調査では、科学者たちが AI エージェント導入に当たって必要とする信頼基準を5つの次元で整理した。\n\n第1は「検証」。正しい答えが出ているだけでなく、その過程で矛盾する証拠を見落としていないか、AI が特定の仮説に有利な論文だけを取捨選択していないかを確認する必要がある。第2は「機密」で、エージェントがアクセスしてよいファイルの範囲を明確に制御し、許可外の情報に手を出さないようにする。第3が「客観性」。バイアスによって特定の結論に誘導されるリスクを防ぐことだ。\n\nさらに第4の「説明責任」では、AI が助言した内容について誰が責任を持つのかが不明確では研究成果として認められない。最後に第5の「透明性」では、どの情報源を参照したか、指定した方法論に従ったか、何にアクセスしたかを理解できることが必須になる。\n\n研究者の懸念はプロセスの見える化にとどまらない。早期キャリアの研究者からは、タスクを丸ごとAIに任せると自分の専門スキルが育たないという不安も出ている。個人の知的貢献がどこまで及んでいるのか判別できなくなる問題も指摘されている。これらの課題は、AI の能力が高まるほど、科学現場での使い方ルールが一層重要になることを示唆している。",
+    "tags": [
+      "AI エージェント",
+      "科学研究",
+      "信頼",
+      "透明性",
+      "学術"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+    "importance": 4,
+    "image_query": "scientist research laboratory",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/F32BgZC_rj0kg99apJlto.png",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:35.681Z",
+    "publishedAt": "2026-11-25T18:52:55.000Z"
+  },
+  {
+    "slug": "20261129-02",
+    "headline": "動画生成モデルLTX-2.5、映画編集の時間短縮へ",
+    "lead": "Lightraksの動画生成AI「LTX-2.5」は音声を同時に生成し、20秒の映像を作成可能。映像制作やロボット学習データの生成が実運用レベルに近づいている。",
+    "body_markdown": "テキストや画像から映像を生成するAIモデルが、実用的な能力に達しつつある。Lightraksが開発した LTX-2.5 は、テキストプロンプトまたは既存の映像フレームから最長20秒の動画クリップを生成し、同時に音声も作り出す。従来の動画生成モデルは映像と音声を別々に処理する場合が多かったが、LTX-2.5 は統合的に生成することで、シーンと音声の整合性を保つ。\n\nHugging Faceのブログによると、この技術をAWS Trainium3 という専用ハードウェア上で実行すると、10秒の動画（2048×1024ピクセル）を約22〜23秒で生成できるという。商用APIと比較しても同等の速度を達成している。映像制作現場では、スクリプトを連続したショットに分割し、各シーンを段階的に生成することで映画の下書きを制作できる可能性が開ける。\n\n別の活用分野はロボット工学。LTX-2.5 は初期フレームから続きの映像を生成することで、自律運動システムの学習用データを高速に生成できる。同じ開始映像から異なる展開を複数パターン作成すれば、ロボットが様々な事態への対応を学習する際の学習効率向上につながる。生成AIが映像制作の実務的な時間短縮ツールとなるまで、あと一段階という段階に入った。",
+    "tags": [
+      "動画生成",
+      "AI モデル",
+      "映像制作",
+      "ロボット学習",
+      "LTX-2.5"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/video-trainium3",
+    "importance": 4,
+    "image_query": "video production camera editing",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/video-trainium3",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:35.935Z",
+    "publishedAt": "2026-11-27T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-03",
+    "headline": "イラン紛争、中東石油供給に深刻なリスク",
+    "lead": "イラン関連の紛争が激化する中、ホルムズ海峡での商船攻撃が月20件超に。石油サプライチェーン不安で市場が揺らぎ、供給余剰の楽観論が後退している。",
+    "body_markdown": "中東の地政学的緊張が、世界的な石油供給見通しに暗い影を落としている。イランとの紛争が続く中、ホルムズ海峡周辺での商船への攻撃が多発。海上保安機関の報告によれば、11月だけで少なくとも20件の攻撃が商船に対して記録されており、日々のように タンカー被害が発生している状況だ。\n\nこの不安定さが市場心理を揺さぶっている。10月には1バレル118ドル付近だった ブレント原油は11月に約20%下落し、95ドル前後まで売り込まれた。背景には供給余剰への楽観論があるが、CNBCの分析では「市場が供給見通しに対して過度に楽観的になりすぎている」との指摘が出ている。\n\n数字の側面では、中東からの原油輸出量が戦前比で約24%低く、日量1280万バレルにとどまっている。一方、燃料製品の輸出は戦前比で49%も減少している。これは地政学リスクが実際に供給を制限している証拠だ。もし今後、UAEの輸出ターミナルやサウジアラビアの主要施設が攻撃を受ければ、予想される「供給余剰」は一転して不足に変わる可能性がある。全球的に石油在庫が歴史的低水準にある中、このシナリオは石油価格を著しく押し上げることになるだろう。",
+    "tags": [
+      "石油価格",
+      "イラン紛争",
+      "ホルムズ海峡",
+      "地政学",
+      "エネルギー"
+    ],
+    "section": "経済・マネー",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+    "importance": 4,
+    "image_query": "oil tanker ship sea",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1582750272918-db931c2de35f?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw4fHxvaWwlMjB0YW5rZXIlMjBzaGlwJTIwc2VhfGVufDF8MHx8fDE3OTU5MTQ1MTZ8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Mauro Shared Pictures",
+      "profileUrl": "https://unsplash.com/@maurosharedpictures?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "red ship on sea waves during daytime",
+      "description": "Oil tanker in the rough Mediterranean. Views from the seaside. "
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:36.872Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-04",
+    "headline": "スペイン総選挙、住宅危機が政権交代へ",
+    "lead": "29日の投票を前に、スペインの住宅価格高騰への不満が野党・国民党を有利にした。左派サンチェス政権の市場規制案が否決されたことが解散のきっかけとなった。",
+    "body_markdown": "スペインが29日、住宅価格と家賃の高騰を主な争点に総選挙の投開票を迎える。ペドロ・サンチェス首相率いる左派社会労働党（PSOE）が少数与党のまま市場規制を強化しようとしたが、下院で政令案が否決されたことが今回の解散につながった。左派と野党の対立軸は明確で、PSOE は「市場が明らかに機能していない」として国による家賃規制や供給制限を主張する一方、野党の中道右派・国民党（PP）は「家賃規制は逆効果」として規制撤廃と供給増加による価格抑制を対抗軸にしている。\n\n住宅問題の深刻さは数字に表れている。2015年を基準値100とすると、2026年4〜6月のスペイン住宅価格指数は201に達した。ユーロ圏全体が159 にとどまる中、スペインは2倍を超える上昇率だ。若年層を中心に住宅購入が難しくなり、実家からの自立ができない世代が増えている。若年失業率の高さと相まって、国内の政治不信につながっている。\n\n最新の世論調査では、国民党と極右政党Vox の合計で下院での過半数確保が予想されている。8年ぶりに右派系政権が誕生する公算が大きく、サンチェス首相の市場介入路線から規制緩和へのシフトが見込まれる。ただし国民党とVox の政策協調の安定性が不透明で、組閣や政策推進の見通しは立ちにくい。",
+    "tags": [
+      "スペイン選挙",
+      "住宅価格",
+      "政治",
+      "欧州",
+      "経済危機"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261128de83071",
+    "sources": [
+      {
+        "url": "https://www.nikkei.com/article/DGXZQOGR0567O0V01C26A0000000/",
+        "name": "日本経済新聞"
+      }
+    ],
+    "importance": 4,
+    "image_query": "voting ballot election",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1604525925032-c28f963e8cbd?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMnx8dm90aW5nJTIwYmFsbG90JTIwZWxlY3Rpb258ZW58MXwwfHx8MTc5NTkxNDUxN3ww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Joshua Woroniecki",
+      "profileUrl": "https://unsplash.com/@joshuaworoniecki?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a close up of a piece of paper on a flag",
+      "description": "Mail In Ballot In American Flag Presidential Race Concept"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:37.352Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-05",
+    "headline": "アレルギーの根本原因、エネルギー不足の可能性",
+    "lead": "従来の「免疫系の暴走」説に対し、科学者が細胞内エネルギーの枯渇がアレルギー発症の起点だという仮説を提示。皮膚や腸などの防御細胞内のミトコンドリア機能が低下すると発症するとの分析。",
+    "body_markdown": "アレルギー研究が新しい転機を迎えている。従来、アレルギー性疾患は免疫システムの過剰反応が原因とされてきたが、複数の研究チームが分析した大規模データセットから別の原因が浮上した。皮膚・消化管・鼻腔・肺・食道などの防御バリアを形成する上皮細胞の内部、ミトコンドリア（細胞のエネルギー発電所）が十分なエネルギーを生成できなくなることが、アレルギー発症の原因になるという仮説だ。\n\nこの新仮説は、過去最大規模のアレルギーに関連するマルチオミクスデータ（遺伝子・タンパク質・代謝産物などの複合分析）を検証する過程で浮かび上がった。特に好酸球性食道炎（アレルギーによる食道疾患）では、このパターンが13の独立した患者群すべてで確認された。ミトコンドリアの機能低下が上皮細胞バリアの破綻を招き、そこからアレルギー反応が始まるというシナリオだ。\n\nこの発見が重要なのは、治療法に対する示唆を与えるからだ。現在のアレルギー治療は主に下流の症状緩和に焦点が当たっているため、薬をやめると再発する。だが根本原因がミトコンドリアのエネルギー枯渇にあるなら、将来的には細胞のエネルギー代謝を直接支援する治療アプローチが可能になるかもしれない。ただし研究者たちは今の段階を「仮説」と明確に位置づけており、乳幼児での追跡調査で因果関係を確認する必要があると述べている。",
+    "tags": [
+      "アレルギー",
+      "医学研究",
+      "細胞生物学",
+      "ミトコンドリア",
+      "治療"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
+    "importance": 4,
+    "image_query": "microscope cell biology",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1631556097152-c39479bbff93?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxfHxtaWNyb3Njb3BlJTIwY2VsbCUyMGJpb2xvZ3l8ZW58MXwwfHx8MTc5NTkxNDUxN3ww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "National Cancer Institute",
+      "profileUrl": "https://unsplash.com/@nci?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Fluorescent blue cells with irregular shapes against a dark background",
+      "description": "Normal cells of human connective tissue in culture at a magnification of 500x"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:37.950Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-06",
+    "headline": "Golden State Warriors、Gemini導入で顧客体験を強化",
+    "lead": "Googleと提携したGolden State Warriorsがジェミニを試合中継やファン向けサービスに統合。背景のビジネス業務でも効率化を進める。",
+    "body_markdown": "スポーツとAIの融合事例が広がる中、NBAのGolden State Warriorsがアルファベット傘下のGoogleと推し進める Gemini 導入が本格化している。Googleブログの発表では、 Gemini をスタジアムでのファン体験とビジネス運営の両面に活用する方針が明らかになった。\n\nファン向けのサービス面では、Gemini がゲーム当日のスタジアム（Chase Center）に設置されたインタラクティブなビデオボード上で機能し、来場ファンを直接エンゲージメントできる環境が整備される。同時にリモート視聴者向けにも、Gemini を通じたデジタルチャネルの強化が図られる。Warriors の SNS フォロワーに対しても、個別化された情報提供が可能になる。\n\nビジネス・運営面での活用も注目される。Warriors はカスタム AI エージェントを構築し、フロント・オフィス業務とオンコート戦術の両方に Gemini を活用する計画を示している。これにより営業・マーケティング・人材・経営企画といった複数部門の効率化が期待される。Warriors は2019年に Google と Chase Center の基盤パートナーシップを結んでおり、今回のGeniai 導入はその関係の自然な延長だ。スポーツ組織が AI を組織全体に統合する先行事例として、他球団からの注目も集まりそうだ。",
+    "tags": [
+      "AI",
+      "スポーツ",
+      "Gemini",
+      "NBA",
+      "Google"
+    ],
+    "section": "テクノロジー",
+    "source": "Google AI",
+    "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+    "importance": 3,
+    "image_query": "sports stadium crowd fans",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:37.955Z",
+    "publishedAt": "2026-11-24T16:00:00.000Z"
+  },
+  {
+    "slug": "20261129-07",
+    "headline": "英DWP、年金・給付システムがサイバー攻撃で停止",
+    "lead": "英国の福祉省（DWP）が意図的なサイバー攻撃を受け、年金・給付金システムを止めた。数百万人がアクセス不能になったが、支払い処理は継続。個人情報の漏洩は報告されていない。",
+    "body_markdown": "英国政府の福祉インフラが、意図的なサイバー攻撃の脅威にさらされた。Department for Work and Pensions（DWP）は11月28日、システムへの不正アクセスを試みる攻撃を検知し、ユニバーサル・クレジット、Personal Independence Payment（PIP）、年金情報、Tell Us Once サービスなど複数の重要オンラインサービスをシャットダウンした。\n\nこの措置により、英国内で数百万人の給付金受取者が自分のアカウントにアクセスできない状態に陥った。土曜日の時点でも複数のオンラインサービスが復旧していない。ただし DWP の発表では、実際の年金支給と給付金の振込処理は通常通り継続されているとのことだ。\n\nセキュリティ対応は複数機関の連携で進行している。National Cyber Security Centre と Government Cyber Co-ordination Centre が事件の原因究明に当たっており、政府は「国民と個人情報を保護するため」システム停止の判断を下したという。DWP のパット・マクファッデン担当大臣は「サービス復旧に全力で取り組むが、復旧時期の確定は難しい」と述べた。重要なのは、現時点では個人詳細情報が漏洩した証拠がないという点だ。ただし、イギリスのような先進国の重要な社会保障インフラに対する直接的な攻撃の成功は、同様のシステムを持つ他国にも波紋を及ぼす可能性がある。",
+    "tags": [
+      "サイバーセキュリティ",
+      "英国政府",
+      "社会保障",
+      "インフラ攻撃",
+      "DWP"
+    ],
+    "section": "ビジネス",
+    "source": "Yahoo News / BBC",
+    "link": "https://www.yahoo.com/news/world/articles/dwp-confirms-cyber-attack-pensions-162549293.html",
+    "sources": [
+      {
+        "url": "https://www.bbc.com/news",
+        "name": "BBC"
+      }
+    ],
+    "importance": 4,
+    "image_query": "cyber security attack network",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1659782229445-19a69f10f6d8?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxNXx8Y3liZXIlMjBzZWN1cml0eSUyMGF0dGFjayUyMG5ldHdvcmt8ZW58MXwwfHx8MTc5NTkxNDUxOHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Shubham Dhage",
+      "profileUrl": "https://unsplash.com/@theshubhamdhage?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a colorful toy on a table",
+      "description": "avalanche coins illustration\nwork Email👉: shubhamdhage000@gmail.com"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:38.626Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-08",
+    "headline": "老化抑制、カロリー制限の「カギ」をタンパク質で発見",
+    "lead": "Yale の研究チームがカロリー制限の抗老化効果を担うタンパク質「C3」を特定。体内のこのタンパク質を抑制することで、食事制限なしで似た効果が得られる可能性が示唆された。",
+    "body_markdown": "長寿と健康を求める研究で、画期的な発見が報告された。Yale 大学の研究チームが、カロリー制限が体内で抗老化効果を引き起こすメカニズムを解明し、その中核を担う物質が補体タンパク質 C3 であることを特定した。\n\n研究は米国国立衛生研究所（NIH）が支援する2年間の臨床試験に基づいている。42人の参加者が1日の摂取カロリーを11～14%削減し、その血液を追跡調査した。その結果、カロリーを減らした人々で C3 タンパク質のレベルが低下し、ラットを用いた実験でも C3 を阻害すると加齢に伴う炎症が減少することが確認された。\n\n研究の意義は、食事制限という厳しい条件なしに老化関連の炎症を抑制する可能性を開くことだ。Yale の研究者たちは、すでに FDA 認可済みの C3 阻害薬が人間で安全に機能するか、老化の進行を遅延させるかを調べ始めている。ただし現段階では、C3 を低下させることで実際にヒトの寿命が延びるか、あるいは老化が遅延するかはまだ確認されていない。多くの制限食研究と同様に、この発見も「有望な候補」の段階であり、ヒトでの長期的な効果を見極めるには時間がかかる見通しだ。",
+    "tags": [
+      "医学研究",
+      "老化",
+      "免疫",
+      "C3タンパク質",
+      "カロリー制限"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+    "importance": 3,
+    "image_query": "laboratory research microscope",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:38.629Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-09",
+    "headline": "コレステロール低下薬、新型開発で効果65%向上",
+    "lead": "1日1回の服用で LDL コレステロールを最大65%低下させる新規医薬品が開発された。既存治療より大幅な改善が期待される。",
+    "body_markdown": "心疾患予防の領域で、医学的な前進がもたらされた。ScienceDaily が報じた新開発の医薬品は、従来のスタチン系薬剤では達成できなかった水準の LDL（悪玉）コレステロール低下を実現している。新型医薬品の臨床試験では、1日1回の経口投与で LDL コレステロールを最大65%削減する効果が確認された。\n\nこの成果の意味は大きい。現在市場に出ているコレステロール低下薬の多くは複数回投与が必要であり、患者の服薬アドヒアランス（規則正しい服用）が課題となっている。新型薬剤が1日1回で高い効果を示すなら、患者の治療継続率が向上し、心筋梗塞や脳卒中の予防効果が期間に応じて積み上げられる可能性がある。\n\n特に「悪玉」LDL を65%も低下させるという数値は、既存薬の効果範囲（通常30～50%）を明確に上回っている。これにより、スタチン単独では十分でないハイリスク患者でも、新型薬単独または従来薬との併用で目標値に到達しやすくなる。ただし、新薬の安全性プロファイル（副作用）や長期使用での効果維持については、より広範な使用経験が必要であり、実臨床への導入段階では段階的な検証が進められるものと予想される。",
+    "tags": [
+      "医薬品",
+      "コレステロール",
+      "心疾患予防",
+      "臨床研究",
+      "健康"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128000000.htm",
+    "importance": 3,
+    "image_query": "medicine pills pharmaceutical",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:38.631Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-10",
+    "headline": "ミャンマー空爆で数十人死亡、結婚式会場も標的",
+    "lead": "ミャンマー軍が3日間で60人超を殺害する空爆キャンペーンを展開。結婚式の会場や学校が攻撃対象となり、民間人の被害が急増している。",
+    "body_markdown": "ミャンマーの内戦が民間人への直接的な暴力エスカレーションを迎えている。ミャンマー軍による一連の空爆で、過去3日間で60人以上の民間人が殺害された。その中には、結婚式の参列者や学生、若い修道僧、教職者が含まれている。\n\n11月28日（土）午後、ミャンマー南部シャン州のモーバイ村で結婚式が開かれていた現場に軍の爆撃があり、少なくとも21人が確認死亡、35人以上が負傷した。同じ土曜夜には、西部ラカイン州のムラウク・ウー町の住宅地が爆撃され、10人以上が殺害、約20人が負傷した。\n\nより深刻なのは木曜日（26日）のマグウェ地域インヨン村での学校空爆だ。この攻撃で少なくとも20人の民間人、うち学生・修道僧・教師が殺害された。ミャンマー軍指導下の政府からは、これらの攻撃に関する公式な説明や謝罪は発表されていない。\n\nこれらの攻撃は、ミャンマーの少数民族地域や野党勢力の支持基盤への圧力キャンペーンの一環と見られている。結婚式や学校という民間人の日常生活の場所が標的になったことで、国際的な人権監視機関からの非難も高まる可能性がある。",
+    "tags": [
+      "ミャンマー",
+      "紛争",
+      "空爆",
+      "人権",
+      "内戦"
+    ],
+    "section": "国際・地政学",
+    "source": "Yahoo News / BBC World",
+    "link": "https://www.yahoo.com/news/world/articles/dozens-killed-myanmar-military-strikes-165324783.html",
+    "importance": 4,
+    "image_query": "conflict war destruction",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1658093608798-bb9bef0dddd0?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyNXx8Y29uZmxpY3QlMjB3YXIlMjBkZXN0cnVjdGlvbnxlbnwxfDB8fHwxNzk1OTE0NTE5fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Matias Luge",
+      "profileUrl": "https://unsplash.com/@matiasluge?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a fighter jet flying over a snowy field",
+      "description": "Diorama of an attack of a F4U Corsair on a war ship (scale model)"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:39.211Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-11",
+    "headline": "サムスン、AI で撮影済み写真の角度を変更できる機能を開発中",
+    "lead": "サムスンの One UI 9.5 に搭載予定の「Recompose」機能は、3D 変換で既に撮影した写真の視点を後から調整可能。生成AI で欠けた部分を自動補完する。",
+    "body_markdown": "スマートフォンの写真編集機能が新しい段階に入ろうとしている。サムスンが開発中の「Recompose」機能は、撮影後に写真の角度や視点を劇的に変更する。すでに撮られた写真を 3D モデルに変換し、その後で自由に視点を操作できるという発想だ。\n\nこの機能は One UI 9.5 に搭載予定で、Galaxy S27 シリーズでの導入が期待されている。ユーザーは Photo Editor アプリ内で、指を画面上で動かして写真の視点を変更。2本指を使えば、背景のパン・ズーム・回転も可能という。さらにスライダーで背景物体の「見かけの距離」を調整し、被写体の背後の風景を近く見えたり遠く見えたりさせることもできる。\n\n技術的には、撮影済み写真から深度マップを生成して 3D レンダリングに変換し、その後ユーザーが 3D 空間で自由に視点を操作する。操作後、欠落した部分（角度変更により隠れていた領域）は生成 AI が自動補完して埋める。クラウドへの送信前にデバイス上で初期処理が完了する設計だ。\n\nこのアプローチは、写真撮影の「後悔」をAI で軽減しようとする試みだ。「あの時もっと寄ったら」「角度を変えればよかった」という撮影後の後悔を、AI で事後的に解消する可能性を示唆している。ただし、現段階では beta コードからの推測で、正式な搭載確認はまだされていない。",
+    "tags": [
+      "AI 写真編集",
+      "サムスン",
+      "スマートフォン",
+      "生成AI",
+      "One UI"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge AI",
+    "link": "https://www.thebrief.news/en/standard/article/48229/samsung-beta-code-points-to-a-recompose-tool-that-changes-the-angle-after-you-shoot",
+    "importance": 3,
+    "image_query": "smartphone camera photography",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:39.214Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-12",
+    "headline": "植物由来の接着剤、微細血管の縫合不要に",
+    "lead": "植物の根の仕組みを模倣した生物接着剤で、直径1mm の血管を縫合時間 78%短縮。ラット実験では長期的な血管内部の厚みも減少。",
+    "body_markdown": "微細血管手術の領域で、革新的な技術が実験段階から一歩先へ進もうとしている。Nature Science に発表された研究によれば、植物の根に着想を得た新しい生物接着剤により、直径 1mm 程度の微細な血管を従来の縫合ステッチなしで接合できるという。\n\nこの接着剤システムは「iMAS（integrated microneedle-interlocking adhesive system）」と名付けられ、撥水性グルーと微小なアンカー構造を組み合わせた。動物実験（ラット）では、1mm 血管の接合に要した時間が従来のステッチ法の 39 分から 9 分以下に短縮。実に 78%の時間削減を実現した。\n\n長期的な効果も確認されている。接合後 10 ヶ月経過したラットの追跡調査では、接着剤で接合した血管の方が、ステッチ法より血管内部の壁肥厚（neointimal hyperplasia）が少なく、血流がより均等に保たれていた。これは、血管再狭窄という術後合併症の軽減を示唆している。\n\nさらに注目される点は、このシステムに無線センサーが組み込まれていることだ。電池不要のワイヤレス設計で脈拍と血流をモニタリング可能という。ただし現在の成果はげっ歯類での早期段階の研究であり、ヒトへの臨床応用まで、動物研究と安全性試験をさらに重ねる必要がある。将来的には、心臓バイパス手術や微小血管吻合が必要な組織移植などで、革新的な治療選択肢となる可能性が高い。",
+    "tags": [
+      "医学",
+      "生物接着剤",
+      "微細血管",
+      "手術技術",
+      "バイオマテリアル"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html",
+    "importance": 4,
+    "image_query": "surgery medical microscope",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1742627541273-33ebe14bf1f3?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxNXx8c3VyZ2VyeSUyMG1lZGljYWwlMjBtaWNyb3Njb3BlfGVufDF8MHx8fDE3OTU5MTQ1MTl8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Delhieye centre",
+      "profileUrl": "https://unsplash.com/@delhieyecentre24?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Doctors are performing surgery in an operating room",
+      "description": "Cataract Surgery www.delhieyecentre.in"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:39.851Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-13",
+    "headline": "次世代バイオニック手、感覚を復活させる",
+    "lead": "米国の臨床試験で、自宅使用が可能な神経接続型のバイオニック手が登場。ユーザーが妻の手を「感じる」ことができるまでに進化。",
+    "body_markdown": "人工義手の技術が、単なる「動き」から「感覚」の復活へと進化を遂げた。ユタ大学の研究チームが実施する臨床試験で、初めて自宅での使用が実現したバイオニック手が報告された。ユーザーのアビ・ダヴィッドソンは、妻の手を自分の義手で握ったとき、圧力加減を「感じる」ことができたという。\n\nこの技術の仕組みは、神経活動の電気信号をバイオニック手の動きに変換することだ。2026年1月、ダヴィッドソンの左前腕には3つの電極アレイ（各100本の微小針）が前腕の3本の神経（正中神経、尺骨神経、橈骨神経）に埋め込まれた。同時に周辺筋肉に24個の電極も設置された。\n\nこれらの電極が神経の信号を読み取り、コンピュータシステムが解釈して、バイオニック手に指令を送る。その結果、ダヴィッドソンは自宅での日常生活で、文字を書き、カードゲームをプレイし、ツナサンドを作ることができるようになった。最も注目される点は、妻の手を握る際に加える圧力の「感覚フィードバック」が得られたことだ。これは単なる機械的な作動ではなく、脳と義肢の双方向通信が実現した証だ。\n\nユーザーの報告によると、予期しない感覚も生じたという。例えば「幻肢手首痛」が生じることもあり、ストレッチで緩和できるという。研究チームはより大規模な試験を計画しており、FDA 認可と医療保険適用を目指している。",
+    "tags": [
+      "バイオニック手",
+      "神経インタフェース",
+      "医学",
+      "障害者支援",
+      "ロボティクス"
+    ],
+    "section": "サイエンス",
+    "source": "MIT Technology Review",
+    "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
+    "importance": 4,
+    "image_query": "prosthetic hand technology medical",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1742729251181-925ea86e02d9?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwzfHxwcm9zdGhldGljJTIwaGFuZCUyMHRlY2hub2xvZ3l8ZW58MXwwfHx8MTc5NTkxNDUyMHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Shahabudin Ibragimov",
+      "profileUrl": "https://unsplash.com/@sb_dn?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A pink prosthetic hand with a fist"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:40.962Z",
+    "publishedAt": "2026-11-26T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-14",
+    "headline": "古墳からカナビス2800年前の痕跡、シベリア発掘",
+    "lead": "シベリアの紀元前8世紀の古墳から1400本超のカナビス種子と髪の毛に残る化学物質を検出。人類最古の大麻使用痕跡か。",
+    "body_markdown": "考古学の発見が、人類と向精神薬の歴史を2800年前へさかのぼらせた。シベリア南部にあるスキタイ人の古墳から、極めて保存状態の良い遺物が出土した。1400本を超えるカナビス（大麻）の種子と、埋葬者の髪の毛に残るカナビスの化学成分が、放射性炭素年代測定で紀元前800年頃のものと特定されたのだ。\n\n調査はスイス・ベルン大学の考古学者ジーノ・カスパリ博士率いる国際研究チームが実施。化学分析と考古学的証拠を組み合わせ、古代スキタイ社会においてカナビスがどのような役割を担っていたかを調査した。研究は科学誌 Science に掲載された。\n\nこの発見が重要なのは、カナビスの使用が「儀式的・葬送的な背景を持っていた可能性」を示唆することだ。もし埋葬者がカナビスを実際に吸入・摂取していたとすれば、これは人類が向精神性物質を意図的に使用した最古の直接的証拠になる。ただし学術界には異論もあり、カナビスがどのような形で（喫煙か、吸入か、儀式的な焚き込みか）使用されたのか、その正確な目的は依然として議論の対象になっている。\n\n古代カナビス使用の背景には、葬送儀礼での役割や、人身供犠の儀式における鎮静用途など、様々な可能性が推測される。これまでのカナビス使用史は主に中世イスラム圏や東アジアにフォーカスされてきたが、この発見によって紀元前のユーラシア遊牧社会まで時間を遡る必要が出てきた。",
+    "tags": [
+      "考古学",
+      "カナビス",
+      "古代史",
+      "スキタイ",
+      "文化遺産"
+    ],
+    "section": "カルチャー",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html",
+    "importance": 3,
+    "image_query": "ancient tomb archaeology",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:40.965Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-15",
+    "headline": "顔料なし、蝶から学んだ色は褪せない塗料",
+    "lead": "神戸大学が開発。珪素ナノ球でチョウの羽の仕組みを応用、色褪せのない自動車塗装が可能に。航空機1機分の重さがミルク1パックより軽い。",
+    "body_markdown": "材料科学の新展開が、従来の「顔料依存」の塗装業界に転換をもたらそうとしている。神戸大学の研究チームが開発した新型コーティングは、顔料を一切使わずに、自動車塗装のような光沢のある色彩と耐久性を実現する。その秘密は、蝶の羽が色褪せない理由を活用することだ。\n\n従来の有機顔料は紫外線によって分子が壊れ、時間とともに色褪せする。これに対し、自然界の蝶やクジャクの羽は「構造色」という現象で光を操作し、色褪せない美しさを保つ。研究チームはこのメカニズムを人工材料で再現した。微小な珪素（シリコン）球体を精密に配列させることで、光の干渉を利用して色を生成させるのだ。\n\nこの塗料の利点は多岐にわたる。最大の特徴は「色褪せがない」という点。紫外線に弱い有機顔料と異なり、光の干渉現象を利用しているため、太陽光にさらされても数十年単位で色が変わらない。次に軽量性も驚異的だ。開発チームの試算では、旅客機1機全体に塗装しても、ミルク1パック分より軽いという。珪素は地殻に豊富に存在する素材で、半導体産業の副産物から調達可能。航空機全体に塗装しても、ミルク1パック分より軽いという。\n\n環境への配慮も秀逸だ。有毒性のない素材構成で、将来的には感知機能やフォトカタリシス（光触媒）、エネルギー管理機能など、機能統合の拡張も見込まれている。研究チームの杉本企画は既にこの技術の実用化企業を立ち上げており、商用化が現実に近づいている。",
+    "tags": [
+      "材料科学",
+      "ナノテクノロジー",
+      "塗料",
+      "環境技術",
+      "蝶の羽"
+    ],
+    "section": "テクノロジー",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+    "importance": 3,
+    "image_query": "paint coating technology materials",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:40.967Z",
+    "publishedAt": "2026-11-27T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-16",
+    "headline": "Character.AI、破産に乗じてユーザー会話の売却計画が州AG42者に阻止されるか",
+    "lead": "Character.AIが経営破綻の中、21百万ユーザーの非公開チャットを競売にかけようとしており、42州の司法長官が個人情報保護を理由に反対。12月1日に競売予定。",
+    "body_markdown": "AI チャットボット企業 Character.AI の破産処理をめぐり、個人情報保護と企業資産売却の対立が白熱している。同社は2026年10月に第11章破産を申請し、その過程で約21百万人の米国ユーザーの非公開チャット履歴を競売に掛ける計画を明かした。ユーザーのうち2百万人以上が未成年者だ。\n\n売却対象に含まれるデータは極めてセンシティブだ。ユーザープロフィール、IPアドレス、位置情報メタデータ、内部リスク評価スコアのみならず、メンタルヘルス、自傷行為、摂食障害、自殺念慮、明示的な性的内容に関するプライベートな会話が対象に含まれている。これに対し、42州の司法長官の連合が異議を唱えている。\n\n法的根拠は、Character.AIが自社のプライバシーポリシーで「金銭的対価での個人情報売却は行わない」と明言していたことだ。司法長官らは、プライバシー保護の公約違反であると指摘。さらに、売却後の新しい所有者が既存のプライバシーポリシーに拘束されない可能性も懸念している。\n\nMinnesota 州司法長官キース・エリソンを含む複数の州指導者は、ユーザーの信頼の裏切りであると表明している。競売は2026年12月1日午前10時に予定されており、カウントダウンが始まっている。この事例は、AI企業の破産時にユーザーデータをどう扱うかという、業界内で未解決の問題を露呈させている。",
+    "tags": [
+      "AI企業",
+      "プライバシー",
+      "破産",
+      "法律",
+      "ユーザー保護"
+    ],
+    "section": "ビジネス",
+    "source": "The Verge AI",
+    "link": "https://www.theepochtimes.com/us/42-attorneys-general-seek-to-block-sale-of-character-ai-users-private-chats-6130073",
+    "importance": 4,
+    "image_query": "data privacy security",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1483817101829-339b08e8d83f?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMXx8ZGF0YSUyMHByaXZhY3klMjBzZWN1cml0eXxlbnwxfDB8fHwxNzk1OTE0NTIxfDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Lewis Kang'ethe Ngugi",
+      "profileUrl": "https://unsplash.com/@ngeshlew?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "black laptop computer turned on",
+      "description": "100DaysOfCode"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:41.728Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-17",
+    "headline": "AI データセンター、天然ガス需要を急増させる",
+    "lead": "2026年上半期、データセンター向け天然ガス発電計画が倍増し189ギガワット超に。AI インフラの電力需要が石油・ガス産業を活性化。",
+    "body_markdown": "生成 AI ブームが予想外の形でエネルギー産業を再編している。データセンター開発企業が計画する天然ガス発電容量が、2026年上半期だけで倍増。米国内で計画される敷地内天然ガス発電設備は101ギガワット超に達しており、実際には全体計画で約189ギガワット超のデータセンター向け天然ガス発電が企画されている。うち、うち約75%が天然ガスという状況だ。\n\nなぜ天然ガスなのか。その答えは実用性にある。天然ガス発電施設は迅速に出力調整でき、継続稼働が可能で、太陽光や風力といった再生可能エネルギーより短期間で展開できるという利点がある。AI データセンターの負荷は予測不可能で、瞬間的な電力増加が頻繁に生じる。その変動に対応できる「柔軟性」が天然ガスの競争優位性となっている。\n\nプロジェクトは米国内のガス豊富な地域に地理的に集中している。テキサス州、ペンシルベニア州など天然ガスの産出地が、AI インフラの立地先として急速に注目を集めている。エネルギー分析企業の予測では、2030年までに天然ガス需要が約25%増加し、AI が LNG 輸出に次ぐ第2の構造的需要源になる可能性が示唆されている。\n\nこの展開は、カーボンニュートラル化を掲げる企業や自治体の公約と矛盾する懸念も生じている。再生可能エネルギー目標を掲げながら、現実には化石燃料依存が深化しているという逆説が、今後の政策論議の焦点になりそうだ。",
+    "tags": [
+      "AI インフラ",
+      "天然ガス",
+      "エネルギー需要",
+      "データセンター",
+      "経済"
+    ],
+    "section": "経済・マネー",
+    "source": "MIT Technology Review",
+    "link": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
+    "importance": 4,
+    "image_query": "power plant energy infrastructure",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1509391111737-9b07f052f6b6?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwzfHxwb3dlciUyMHBsYW50JTIwZW5lcmd5JTIwaW5mcmFzdHJ1Y3R1cmV8ZW58MXwwfHx8MTc5NTkxNDUyMnww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "American Public Power Association",
+      "profileUrl": "https://unsplash.com/@publicpowerorg?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "green and grey transmission tower during nighttime",
+      "description": "Lafayette Public Power Authority"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:42.312Z",
+    "publishedAt": "2026-11-25T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-18",
+    "headline": "アルゼンチンのフォークランド油田差し止め請求、国際裁判所が却下",
+    "lead": "ハンブルク国際海洋法仲裁廷が、アルゼンチンのシーライオン油田掘削差し止め請求を18対3で棄却。英国支援下での21億ドルプロジェクト。",
+    "body_markdown": "南米の領土紛争とエネルギー資源をめぐる角逐が、国際法廷で新たな局面を迎えた。ハンブルク国際海洋法仲裁廷が、アルゼンチンのシーライオン油田掘削差し止め請求を棄却した。投票は18対3でアルゼンチンの主張を退けた。\n\nシーライオン油田は、フォークランド諸島北方約220キロの北フォークランド盆地に位置する。開発規模は21億ドル超の大型プロジェクトだ。開発企業は2027年3月に掘削開始、2028年初頭に産油開始を計画している。\n\nアルゼンチンはこの事業を「領有権を主張する水域での違法な資源採取」と非難し、掘削差し止めを求めていた。背景にはミレイ大統領の領有権回復キャンペーンがある。アルゼンチンはフォークランド諸島、サウスジョージア、サウスサンドウィッチ諸島に対する主権を繰り返し主張してきた。\n\nしかし仲裁廷の判断は、この紛争を領有権問題と切り離して判断することはできないとした。同時に、英国がプロジェクトの着手時期について正式な承認文書に記録するよう求めた。この決定により、シーライオン油田の開発は法的障壁を概ね乗り越えた。ただし、アルゼンチンが今後さらなる法的措置に訴える可能性は残っている。",
+    "tags": [
+      "アルゼンチン",
+      "フォークランド",
+      "油田開発",
+      "領土紛争",
+      "国際法"
+    ],
+    "section": "国際・地政学",
+    "source": "BBC World",
+    "link": "https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands",
+    "importance": 3,
+    "image_query": "offshore oil platform sea",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:42.315Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-19",
+    "headline": "Amazon Alexa、AI ショッピングアシスタントで購入まで自動化",
+    "lead": "Alexa for Shopping が4億人超に利用され、ブラックフライデーでテキスト指令による購入が可能に。自動買い付け機能で最適な価格を待つ。",
+    "body_markdown": "eコマース企業 Amazon が、AI による買い物体験の自動化を急速に進展させている。Alexa for Shopping は、2026年5月に前身の Rufus に置き換わり、10月時点で4億人超の顧客に利用されるまで成長した。ブラックフライデー（11月19～30日の12日間）では、テキスト指令での購入まで含める拡張が実施されている。\n\nこの AI アシスタントができることは多岐にわたる。ユーザーは日常の買い物に関する100以上のアクションを、会話型インターフェースで実行可能。最も注目される機能は「自動買い付け」。ユーザーが条件（例えば「セーターを30ドル以下で」）を指定すると、Alexa がその条件を満たす商品を発見し、自動的に購入する。つまり、買い物客は能動的に買う行動を取らず、AI が条件を満たす瞬間を待ってから購入処理を完了させるという逆転現象が起きている。\n\nテキスト機能はすでに選定ユーザーに展開され、今後数週間で数百万人への拡大が計画されている。購買データの推移が示唆的だ。Adobe の予測によれば、AI 経由での小売サイト訪問は2026年11月1日～12月31日にかけて前年同期比130%増加。ピークはサンクスギビング(159%増)、ブラックフライデー(95%増)、サイバーマンデー(88%増)に集中。AI が買い物行動そのものを構造的に変えようとしている。",
+    "tags": [
+      "Amazon Alexa",
+      "AI ショッピング",
+      "自動買い付け",
+      "ブラックフライデー",
+      "eコマース"
+    ],
+    "section": "テクノロジー",
+    "source": "Amazon",
+    "link": "https://www.aboutamazon.com/news/retail/amazon-ai-shopping-tools",
+    "importance": 3,
+    "image_query": "shopping online e-commerce",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:42.317Z",
+    "publishedAt": "2026-11-25T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-20",
+    "headline": "銅需要、AI データセンターで138%急増",
+    "lead": "AI インフラの拡大により、銅の需要が2026年で138%増加へ。グローバル市場は過去40万トン超の赤字に直面。",
+    "body_markdown": "エネルギー転換と AI の急速な成長が、地下資源市場に構造的な歪みをもたらしている。銅がその最前線に立つ。AI データセンター向けの銅消費量は68万2千トンと予測されており、これは2024年の見通しから138%の増加だ。\n\nなぜこれほどの銅増加が必要か。理由は AI インフラの物理的構造にある。従来のデータセンターと比べ、AI 対応施設は単位当たり出力あたり銅使用量が大幅に増加する。特に電力配分と冷却システムに銅が大量に必要とされる。1ギガワット(GW)規模の AI キャンパスは、従来型施設の4倍に相当する約5万トンの銅を消費する。\n\nこうした需要増加一方で、供給側は追いつきに喘いでいる。グローバル銅市場は2026年に40万トン超の欠損に見舞われる見通しで、前年の23万トン欠損から大幅に悪化した。銅は従来、景気循環に左右される一般工業用金属だったが、電動化と AI インフラの二重需要により、戦略的に重要な資源へと格上げされた。\n\nロンドン金属取引所の銅価格は不安定さを増している。11月中旬、AI 支出の持続性への懸念から、銅価格は3月以来の最低水準に下落。過去10年で最悪の週を記録した。市場は AI 投資の「割高感」に不信感を高めており、銅相場の変動幅は今後さらに拡大する可能性がある。",
+    "tags": [
+      "銅",
+      "AI インフラ",
+      "金属市場",
+      "供給不足",
+      "エネルギー転換"
+    ],
+    "section": "経済・マネー",
+    "source": "Bloomberg / CNBC",
+    "link": "https://www.cnbc.com/2026/10/20/copper-prices-ai-spending-demand.html",
+    "sources": [
+      {
+        "url": "https://www.bloomberg.com/",
+        "name": "Bloomberg"
+      }
+    ],
+    "importance": 4,
+    "image_query": "metal ore copper mining",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1709489662983-3674d790b224?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxfHxtZXRhbCUyMG9yZSUyMGNvcHBlciUyMG1pbmluZ3xlbnwxfDB8fHwxNzk1OTE0NTIyfDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "MiningWatch Portugal",
+      "profileUrl": "https://unsplash.com/@miningwatch_portugal?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a large truck driving down a dirt road",
+      "description": "Open pit quarry Mina de Lousas (Boticas, Barroso, Northern Portugal) exposing a feldspar vein. Exploited as raw material for the ceramics industry. Recently, the deposits gained interest in neighbouring Covas do Barroso for the exploitation of the critical raw material lithium, as the deposits contain small quantities of lithium in pegmatite and spodumene mineralisations."
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:42.962Z",
+    "publishedAt": "2026-11-20T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-21",
+    "headline": "石を圧縮すると引き裂かれる、物理学の逆説が判明",
+    "lead": "岩石やセラミックスを両側から圧縮しても、内部に張力が生じて縦に割ける現象を実証。地殻変動や採掘時の予測に応用可能。",
+    "body_markdown": "材料科学と地球物理学に新たな発見がもたらされた。陶磁器やコンクリート、岩石といった脆性材料を両側から圧縮すると、直感に反して縦方向に引き裂かれるという現象が、実験的に解明された。この成果は Physical Review Letters に発表された。\n\nメカニズムは以下の通りだ。材料を圧縮する2枚のプレートが、試料の端部を横方向への拡張から防ぐ。その結果、試料の内部に横方向の張力（引張応力）が発生し、この張力が亀裂の起点となる。つまり、圧縮という「押す力」が、実は内部では「引き裂く力」に変換されるという逆説的な過程だ。\n\nこの現象は採鉱・採掘産業で実践的な価値を持つ。岩盤掘削時に不測の縦割れが生じる理由がこれで説明できる。また、地殻応力が蓄積する地震地帯では、この原理が岩盤の破壊パターンを支配している。さらに土木工事での爆発的破砕や、コンクリート構造物の経年劣化予測にも応用できる可能性がある。\n\n並行して、2026年9月には「圧力下での割れた岩の音響特性」に関する別の研究も発表され、シンクロトロン X 線画像と音響モニタリング同時計測により、応力下の岩が発する音響シグネチャが詳細に記録された。これらの知見が統合されれば、地下環境での岩盤破壊をより正確に予測・制御する技術へと発展する見通しだ。",
+    "tags": [
+      "物理学",
+      "材料科学",
+      "地球物理学",
+      "岩盤",
+      "採掘"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
+    "importance": 2,
+    "image_query": "rock geology mineral",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:42.966Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-22",
+    "headline": "Netflix、AI「Discover」で「何を見るか」の迷いを解決",
+    "lead": "Netflix が11月3日から AI ベースの推奨機能「AI Discover」を展開。ムード・テーマから番組を提案し、ユーザーの試行錯誤を短縮。",
+    "body_markdown": "動画ストリーミング企業の Netflix が、AI による視聴体験の最適化に舵を切った。11月3日から米国の一部ユーザーを対象に「AI Discover」という新機能が展開され始めた。これは Netflix として初めて AI の力を明確に前面に出したユーザーフェーシング機能だ。\n\nこの機能の特徴は、テーマやムードに基づいた推奨を行うことだ。従来の Netflix 推奨システムも機械学習を使用していたが、ユーザーに「検索」という手数を求めることが多かった。AI Discover は異なり、「いま気分がコメディが見たい」「冒険モノが気になる」といった抽象的なリクエストに対し、リアルタイムで学習・提案する新しい知能層を備える。\n\nユーザーコントロールも導入されている。各タイトルの「Play」「My List」の隣に「Tune Your Recommendations」ボタンが配置され、推奨を保持するか、削除するか、今後その作品を勧めないよう指示するか選択可能。つまり、AI の推奨精度を、ユーザーがフィードバックループで改善する構造だ。\n\n展開は段階的だ。現在は英語対応の TV アプリのみで、一部の米国ユーザーに限定。今後数週間でさらに拡大予定。キッズプロフィール対象外という配慮も見える。背景には、2026年通年で Netflix が約300タイトルに生成 AI ワークフローを適用し、AI 映画製作企業 InterPositive を買収するなど、コンテンツ創作から配信まで AI を統合する戦略がある。",
+    "tags": [
+      "Netflix",
+      "AI推奨",
+      "ストリーミング",
+      "ユーザー体験",
+      "生成AI"
+    ],
+    "section": "テクノロジー",
+    "source": "TechCrunch",
+    "link": "https://techcrunch.com/2026/11/03/netflixs-new-ai-discover-tab-helps-you-find-something-to-watch-based-on-your-mood/",
+    "sources": [
+      {
+        "url": "https://www.engadget.com/",
+        "name": "Engadget"
+      }
+    ],
+    "importance": 3,
+    "image_query": "video streaming entertainment",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:42.971Z",
+    "publishedAt": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-23",
+    "headline": "脳とコンピュータ、思考で自在に。神経インタフェース実装段階へ",
+    "lead": "Neuralink が思考でカーソル操作・ゲーム・メール実行を実現。Precision Neuroscience は非侵襲型で18医療機関で臨床試験中。",
+    "body_markdown": "人間と機械の境界が、神経科学の進展により曖昧になりつつある。脳・コンピュータインタフェース（BCI）の実装段階が2026年に鮮明に見えてきた。\n\nNeuralink は複数の参加者が思考のみでコンピュータカーソルを操作し、メール作成・ゲーム・ネット閲覧を日常的に行うまでに至った。さらに進展として、7月には思考で動作する電動車いすの実演に成功。同社の CONVOY プログラムでは、四肢麻痺の69歳男性が神経信号から音楽を作曲するまでに到達している。\n\n一方、Precision Neuroscience は異なるアプローチを取る。同社は脳を切開しない非侵襲型 BCI で、思考による実時間コンピュータ制御を初めて実現したと発表。現在、18の主要学術医療機関でほぼ100人の参加者による臨床試験が進行中だ。脳組織への物理的ダメージを避けながら神経信号を読み取る技術は、より広い患者層への適用可能性を高める。\n\nただ、現段階での重要な制約も認識されるべき点だ。いかなる BCI も商用化されていない（2026年時点）。自然な感覚の復元、人間同士の思考直接通信、健常者の認知能力向上、複雑な思考・感情・記憶の読み取りは、いずれも実現していない。消費者向けヘッドセットで「マインドリーディング」を謳う製品も存在するが、これは過度な期待値の表現にすぎない。医学的応用と消費者向け誇大広告の区別が、業界の成熟度を測る指標になる。",
+    "tags": [
+      "BCI",
+      "神経インタフェース",
+      "Neuralink",
+      "医学",
+      "脳科学"
+    ],
+    "section": "サイエンス",
+    "source": "MassDevice / ScienceTimes",
+    "link": "https://www.massdevice.com/precision-neuroscience-bci-computer-thought-control/",
+    "importance": 4,
+    "image_query": "brain science neuroscience medical",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1573511860302-28c524319d2a?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw3fHxicmFpbiUyMHNjaWVuY2UlMjBuZXVyb3NjaWVuY2UlMjBtZWRpY2FsfGVufDF8MHx8fDE3OTU5MTQ1MjN8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Bret Kavanaugh",
+      "profileUrl": "https://unsplash.com/@bretkavanaugh?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a neon display of a man's head and brain",
+      "description": "Medical information exhibit at the Museum of Weed"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:43.607Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "slug": "20261129-24",
+    "headline": "インドネシア、AI 規制枠組み2026年中に発表へ",
+    "lead": "通信デジタル省が大統領令を準備、AI 利用の国家ロードマップと倫理基準を統合。コンテンツ表示ラベル義務化も検討。",
+    "body_markdown": "東南アジアの IT 大国インドネシアが、AI ガバナンスの整備に本腰を入れ始めた。2026年中に、同国初の包括的 AI 規制枠組みが発表される予定だ。通信・デジタル省が進める国家 AI ロードマップと AI 倫理基準に関する大統領令が、調整段階の最終局面に入っている。\n\nロードマップの内容は多層的だ。デジタルプラットフォームに対し、AI 生成コンテンツへのラベルまたはウォーターマーク表示を義務付ける方針が盛り込まれている。これにより、ユーザーが「このコンテンツは AI 作成」であることを瞬時に認識できる環境が整備される。\n\n規制構造は3つの同時進行する政策ストリームが収束する形になる。①国家 AI ロードマップ ②知的財産デジタル化ルール ③著作権改革——の3つだ。これらが一体となって、インドネシアの初の包括的 AI ガバナンス層が誕生する。\n\n背景には、急速な AI 導入に伴う社会的リスク認識がある。2023年に小規模な倫理ガイドラインを発表していたが、ChatGPT 以降の生成 AI 爆発を受け、より実効的な規制が求められた。7月27日には大統領令の起草完了が発表され、2026年中の署名・公表が期待される。インドネシアの判断は、同地域の他国（タイ・フィリピン・マレーシア）の AI 政策策定にも波及効果をもたらす見通しだ。",
+    "tags": [
+      "AI規制",
+      "インドネシア",
+      "デジタル政策",
+      "ガバナンス",
+      "アジア"
+    ],
+    "section": "政治",
+    "source": "ANTARA News",
+    "link": "https://en.antaranews.com/news/420181/ai-regulation-aims-to-boost-productive-use-of-technology-ministry",
+    "importance": 2,
+    "image_query": "digital technology policy regulation",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-29T01:08:43.610Z",
+    "publishedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
     "slug": "20261128-01",
     "headline": "GPT-6が蛋白質設計機能を発表、生物学特化モデル不要",
     "lead": "OpenAIのGPT-6ファミリーが推論とコード実行だけで新規蛋白を設計でき、ラボテストで複数標的への結合を確認した。",

@@ -1,0 +1,467 @@
+[
+  {
+    "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+    "headline": "AI エージェント、科学現場で信頼の基準が必要に",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 4,
+    "critique": "5つの信頼軸・早期キャリア研究者の懸念は出典と一致。ただし「Allen Institute for AIとHugging Faceの共同調査」は不正確で、実態はAi2の研究をHugging Faceブログで公開したもの（共同調査ではない）。",
+    "suggestions": [
+      "「Hugging Faceの共同調査」→「Allen Institute for AI（Ai2）の調査（Hugging Faceブログ掲載）」に修正するとより正確。",
+      "機密の軸が出典では「Privacy（プライバシー）」と明記されており、「機密」より「プライバシー」の方が出典に近い。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://huggingface.co/blog/video-trainium3",
+    "headline": "動画生成モデルLTX-2.5、映画編集の時間短縮へ",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 3,
+    "critique": "開発会社名が「Lightraks」となっているが、出典（Hugging Face blog、モデルカード "Lightricks/LTX-2.5-Diffusers"）では「Lightricks」が正式名称。固有名詞の誤表記であり読者が別企業と誤認する。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "出典のモデルカードリンクおよびブログ本文で開発社名は 'Lightricks' と明記されている。本文の 'Lightraks' が誤り。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+    "headline": "イラン紛争、中東石油供給に深刻なリスク",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 5
+    },
+    "overall": 3,
+    "critique": "CNBC は bot を拒否しており出典本文を取得できなかった。RSSサマリーで「油価が11月に売られた＝供給余剰への楽観論」という方向性は確認できたが、ブレント原油118→95ドル・20%下落・輸出量24%減・1280万バレル・燃料製品49%減など本文の具体的数値はいずれも裏取り不能。",
+    "suggestions": [
+      "具体的な数値（原油価格・輸出量・攻撃件数）はすべて出典CNBC記事からのみ主張されており、他でも確認できていない。sources[]に裏取り媒体を追加するか、確認できない数値は削除を検討。",
+      "商船への攻撃件数「月20件超」の根拠となる海上保安機関名が不明。出典を明示するか削除を推奨。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://news.web.nhk/newsweb/na/nd-20261128de83071",
+    "headline": "スペイン総選挙、住宅危機が政権交代へ",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 4,
+    "critique": "NHK・日経で確認できた大枠（29日投開票・住宅高騰が争点・国民党+Vox=過半数予測・8年ぶり政権交代）は出典と一致。ただし住宅価格指数（2026年Q2=201・ユーロ圏159）は利用可能な出典のいずれにも記載がなく、裏取り不能。",
+    "suggestions": [
+      "住宅価格指数（201、ユーロ圏159）の出典が確認できない。sources[]に出典を追加するか、数値を削除して定性的な記述に変更を検討。",
+      "「政令案が否決されたことが今回の解散につながった」は出典にない詳細。日経記事では「住宅問題での議会支持不足」とされており、政令否決は誇張の可能性あり。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
+    "headline": "アレルギーの根本原因、エネルギー不足の可能性",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 5,
+      "neutrality": 5,
+      "headline": 5,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 5,
+    "critique": "エネルギー不足仮説・ミトコンドリア機能低下・好酸球性食道炎での13の独立患者群・RSSサマリーの記述、いずれも出典と一致。仮説段階であることも正確に伝えている。",
+    "suggestions": [
+      "出典ではグリフィス大学（Griffith University）の研究チームが主導している点が示唆されているが、本文では大学名が省かれている。読者の透明性向上のため言及を検討。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+    "headline": "Golden State Warriors、Gemini導入で顧客体験を強化",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "Google公式ブログで取得でき、Chase Center・2019年パートナーシップ・カスタムAIエージェント構築・ファン向けデジタルチャネル強化はすべて確認できた。本文末に「Geniai 導入」という誤字がある。",
+    "suggestions": [
+      "本文中「今回のGeniai 導入は」→「今回のGemini 導入は」（誤字）。",
+      "Valkyries（WNBA）も契約対象に含まれるが本文に言及がなく、Warriors単体の話として読める。補足を検討。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.yahoo.com/news/world/articles/dwp-confirms-cyber-attack-pensions-162549293.html",
+    "headline": "英DWP、年金・給付システムがサイバー攻撃で停止",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 5,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 4,
+    "critique": "Yahoo NewsおよびGuardian/BBC経由のRSSサマリーで、DWPがサイバー攻撃を確認・複数サービス停止・支払い継続・個人情報漏洩なし・マクファッデン大臣のコメントがすべて一致して確認できた。",
+    "suggestions": [
+      "RSSサマリー（Guardian）では「unusual activity を検知してシステムをオフラインにした」とあり、タイムラインが「金曜日の夜に検知→土曜日も復旧せず」という流れ。本文の「11月28日（土）にシャットダウン」と微妙にずれる可能性があるため、タイミングの確認を推奨。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+    "headline": "老化抑制、カロリー制限の「カギ」をタンパク質で発見",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 5,
+      "structure": 5,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 5,
+    "critique": "Yale・42人・11〜14%カロリー削減・C3タンパク質・体重減少と独立した効果・FDA承認の補体阻害薬への言及など、主要事実がすべて出典と一致。機械リントが指摘した「ラット」は同記事に正しく存在する（偽陽性）。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128000000.htm",
+    "headline": "コレステロール低下薬、新型開発で効果65%向上",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 1,
+      "structure": 3,
+      "neutrality": 4,
+      "headline": 3,
+      "originality": 3,
+      "japanese": 5
+    },
+    "overall": 2,
+    "critique": "出典URLが HTTP 404 を返し、記事が存在しない。LDL65%削減・1日1回服用・既存薬30〜50%との比較など本文の全主要事実が確認不能であり、URLが実在しないことから記事全体の根拠が失われている。",
+    "suggestions": [],
+    "fixable": false,
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.yahoo.com/news/world/articles/dozens-killed-myanmar-military-strikes-165324783.html",
+    "headline": "ミャンマー空爆で数十人死亡、結婚式会場も標的",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 5,
+      "neutrality": 5,
+      "headline": 5,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 5,
+    "critique": "Yahoo News（出典）とAl Jazeera RSSサマリーで、結婚式攻撃（21人死亡・35人以上負傷）・ラカイン州（10人以上死亡）・マグウェ地域学校（20人以上死亡）がいずれも確認できた。機械リントの「キャンペーン」指摘は本記事固有の文脈（ミレイの領有権回復キャンペーン記事と混同）ではなく、ミャンマー軍の攻撃パターンを指す表現であり偽陽性。",
+    "suggestions": [
+      "「3日間で60人以上」という合計数は記事から計算で導けるが、出典に明示されていない。「3日間の一連の攻撃で」などの表現にとどめ、合計数の明示を避ける方が無難。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.thebrief.news/en/standard/article/48229/samsung-beta-code-points-to-a-recompose-tool-that-changes-the-angle-after-you-shoot",
+    "headline": "サムスン、AI で撮影済み写真の角度を変更できる機能を開発中",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 4,
+    "critique": "One UI 9.5・3D変換・生成AIによる欠落補完・指操作（1本指で視点変更、2本指でパン/ズーム/回転、スライダーで背景距離調整）はTheBrief記事および_candidates.jsonのThe Verge RSSサマリーで確認できた。Galaxy S27への言及は「期待されている」という条件付き表現で適切。",
+    "suggestions": [
+      "本文で「Photo Assistant」と「Photo Editor」を混在させているが、出典ではPhoto Editorアプリ内の機能として一貫している。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html",
+    "headline": "植物由来の接着剤、微細血管の縫合不要に",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 5,
+      "neutrality": 5,
+      "headline": 5,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "39分→9分以下・ラット実験・血管内壁肥厚の減少・ワイヤレスセンサー組込みがすべて確認できた。ただし掲載誌は「Science」誌であり、本文の「Nature Science」は誤り（そのような誌名は存在しない）。",
+    "suggestions": [
+      "掲載誌「Nature Science」→「Science」に修正（Phys.org/RSS共に「Science」と明記）。",
+      "時間短縮率：本文「78%」は出典の「77%」（39分→9分の実測値から計算）と微妙にずれる。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
+    "headline": "次世代バイオニック手、感覚を復活させる",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 5,
+      "neutrality": 5,
+      "headline": 5,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 4,
+    "critique": "ユタ大学・Avi Davidson・2026年1月手術・各100本の微小針×3アレイ・24個の筋肉電極・日常使用での感覚フィードバックはすべて出典で確認できた。ただし「正中神経・尺骨神経・橈骨神経」という3本の具体的神経名は出典に記載がなく、解剖学的推定である点に注意。",
+    "suggestions": [
+      "3本の神経の具体名（正中・尺骨・橈骨）は出典本文に記載がない。解剖学的に妥当だが出典に帰属できない記述。sources[]に解剖情報の根拠を示すか、「前腕の3本の神経」という出典表現にとどめることを推奨。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html",
+    "headline": "古墳からカナビス2800年前の痕跡、シベリア発掘",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 5,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 4,
+    "critique": "2800年前・スキタイ人古墳・ベルン大学のGino Caspari博士・Science誌掲載はすべて確認できた。ただし種子数が出典「Over 1,000」に対して本文「1400本超」となっており、より具体的な数値の出典が明示されていない。",
+    "suggestions": [
+      "種子数「1400本超」は出典Phys.orgの「over 1,000」より具体的な数値。sources[]のEuronewsで確認できた場合は帰属を明示、確認できなければ「1000本超」に戻す方が安全。",
+      "出典でも「儀式的使用か偶発的接触か」に異論があることが記されており、本文の断定を「2800年前の可能性が最も高い記録」程度に和らげることを推奨。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+    "headline": "顔料なし、蝶から学んだ色は褪せない塗料",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "神戸大学・珪素ナノ球・構造色・旅客機1機分の塗料がミルク1パック以下の重量はすべて出典および_candidates.json RSSサマリーで確認できた。本文に「航空機全体に塗装しても、ミルク1パック分より軽いという。」という文が重複している（コピペミス）。",
+    "suggestions": [
+      "本文中に「ミルク1パック分より軽い」という記述が2回登場している（重複削除が必要）。",
+      "出典ではピーコックの羽を例として挙げており、蝶の羽は一般的な構造色の例として知られるが、出典の具体例はクジャク。見出し「蝶から学んだ色」はやや不正確な可能性。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.theepochtimes.com/us/42-attorneys-general-seek-to-block-sale-of-character-ai-users-private-chats-6130073",
+    "headline": "Character.AI、破産に乗じてユーザー会話の売却計画が州AG42者に阻止されるか",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 5,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 4,
+    "critique": "42州AG連合・21百万人ユーザー（うち210万人以上が未成年）・12月1日競売予定・第11章破産（2026年10月）はすべて出典で確認できた。Minnesota州AG「キース・エリソン」の名前は主出典に明記がないが、sources[]にminnesota AG公式サイトが記録されており帰属は示されている。",
+    "suggestions": [
+      "Keith Ellison（ミネソタ州AG）の名前は主出典（Epoch Times記事）には登場しないため、sources[]のミネソタAGサイトで確認・帰属を本文で明示することを推奨。",
+      "The Verge RSSサマリーによれば、ディズニーが一部資産を購入しCEOを雇用したことが記されており、背景情報として追加できる。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
+    "headline": "AI データセンター、天然ガス需要を急増させる",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "出典（MIT Technology Review）を取得でき、本文と数値の不一致が確認できた。出典では米国内計画の合計容量は「115ギガワット」だが、本文では「101ギガワット超（米国内）」「189ギガワット超（全体）」と異なる数値を記載している。「2026年上半期だけで倍増」は出典の「大半が2025年初頭以降に出てきた」とも相違する。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "出典（MIT Technology Review）では「Over 100 facilities have been proposed in the US with a total capacity of 115 gigawatts」と明記されている。本文の「101ギガワット超」「189ギガワット超」「約75%が天然ガス」「2030年までに25%増加」「2026年上半期だけで倍増」は出典に根拠が確認できない。115 GWという数字と「大半が2025年初頭以降」という時期に修正が必要。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands",
+    "headline": "アルゼンチンのフォークランド油田差し止め請求、国際裁判所が却下",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 5
+    },
+    "overall": 3,
+    "critique": "18対3の投票・$21億超・北フォークランド盆地約220km・掘削2027年3月・産油2028年はすべて確認できた。しかし「英国がプロジェクトの着手時期について正式な承認文書に記録するよう求めた」という一文は、Euronewsおよび_candidates.json内のGuardian/BBC RSSサマリーのどれにも存在せず、出典に帰属できない記述。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "仲裁廷の決定は「Argentina's claims could not proceed without addressing sovereignty questions outside UNCLOS scope」（領有権問題はUNCLOSの管轄外）として却下されたもの。「英国がプロジェクトの着手時期について正式な承認文書に記録するよう求めた」という記述は利用可能な出典に存在しないため削除が必要。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.aboutamazon.com/news/retail/amazon-ai-shopping-tools",
+    "headline": "Amazon Alexa、AI ショッピングアシスタントで購入まで自動化",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 5
+    },
+    "overall": 3,
+    "critique": "自動買い付け（条件付き価格・自動購入）・テキスト指令での購入・Amazon公式ページのAIショッピング機能群は確認できた。ただし「4億人超」「Rufusからの置き換え」「ブラックフライデー11月19〜30日の12日間」「Adobe予測（130%/159%/95%/88%増）」は取得できたAmazonページに記載がなく、裏取り不能な数値が複数含まれている。",
+    "suggestions": [
+      "「4億人超」の根拠が確認できない。公式ページにこの数値がある場合はページ内リンクを追加、なければ削除を推奨。",
+      "Adobe予測のパーセンテージはAdobeの公式リリースを sources[] に追加するとよい（本文で「Adobe の予測によれば」と帰属しているのは良い点）。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.cnbc.com/2026/10/20/copper-prices-ai-spending-demand.html",
+    "headline": "銅需要、AI データセンターで138%急増",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 5
+    },
+    "overall": 3,
+    "critique": "CNBC（2026年10月20日付）はbot拒否のため出典本文を取得できなかった。138%増・68万2千トン・40万トン超の欠損・1GWで5万トンという数値はいずれも未検証。LMEの銅価格下落は別のCNBC記事から方向性は確認できたが、本文の具体的数値との照合はできていない。",
+    "suggestions": [
+      "出典がCNBCとBloombergの2媒体にわたるが、sources[]にBloomberg URLが含まれているのみ。CNBCを主出典としながらBloombergを二次として使うなら、両者の数値の帰属を本文で明示することを推奨。",
+      "「過去10年で最悪の週を記録」という表現は出典に帰属できていないため削除か要検証。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
+    "headline": "石を圧縮すると引き裂かれる、物理学の逆説が判明",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 5,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 3,
+    "critique": "圧縮→内部張力→縦割れのメカニズムとPhysical Review Lettersへの掲載は出典（Phys.org）で確認できた。しかし本文末の「並行して、2026年9月には『圧力下での割れた岩の音響特性』に関する別の研究も発表され、シンクロトロン X 線画像と音響モニタリング同時計測により……」という段落は出典にまったく記載がなく、来歴が追えない事実の追加である。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "Phys.org記事（https://phys.org/news/2026-11-why-squeezing-a-rock-can.html）には「2026年9月のシンクロトロンX線×音響モニタリング研究」への言及は一切存在しない。この段落全体を削除することが必要。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://techcrunch.com/2026/11/03/netflixs-new-ai-discover-tab-helps-you-find-something-to-watch-based-on-your-mood/",
+    "headline": "Netflix、AI「Discover」で「何を見るか」の迷いを解決",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 3,
+    "critique": "AI Discover・11月3日から米国一部ユーザーに展開・ムード/テーマ推薦・「Tune Your Recommendations」ボタンは出典（TechCrunch）で確認できた。しかし本文末尾の「2026年通年でNetflixが約300タイトルに生成AIワークフローを適用し、AI映画製作企業InterPositiveを買収するなど」という記述は、TechCrunch記事にもEngadget（sources[]）にも存在せず、出典に帰属できない事実を記載している。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "TechCrunch記事にも二次sources（Engadget）にも「約300タイトルへの生成AIワークフロー適用」「InterPositive買収」の記述は確認できない。背景情報として追加したこれらの事実は出典から帰属できないため、最終段落のこれらの主張を削除する必要がある。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.massdevice.com/precision-neuroscience-bci-computer-thought-control/",
+    "headline": "脳とコンピュータ、思考で自在に。神経インタフェース実装段階へ",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 3,
+    "critique": "MassDeviceは403のため出典本文を取得できなかった。Precision Neuroscienceの「18の医療機関・ほぼ100人」、Neuralinkの「CONVOY・69歳男性・音楽作曲」は裏取り不能。_candidates.jsonのMIT Technology Review RSSサマリーでAvi Davidsonの基本事実は確認できたが、これはPrecision Neuroscienceではなくユタ大学の別の試験。",
+    "suggestions": [
+      "NeuralinkのCONVOYプログラムで「69歳男性が神経信号から音楽を作曲した」という具体的事実は、DEV Communityを二次ソースとしており信頼性が低い。Neuralink公式発表へのリンクを sources[] に追加するか、確認できなければ削除を推奨。",
+      "「7月には思考で動作する電動車いすの実演に成功」も出典が確認できないため、同様に要検証。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://en.antaranews.com/news/420181/ai-regulation-aims-to-boost-productive-use-of-technology-ministry",
+    "headline": "インドネシア、AI 規制枠組み2026年中に発表へ",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 5
+    },
+    "overall": 4,
+    "critique": "通信デジタル省・大統領令が完成し2026年中発表予定はANTARA Newsで確認できた。しかし「コンテンツラベル/ウォーターマーク義務化」「7月27日に起草完了が発表」「3つの同時進行する政策ストリーム（知的財産デジタル化・著作権改革）」は出典に記載がなく、裏取り不能な詳細が含まれている。",
+    "suggestions": [
+      "「7月27日に起草完了が発表され」という具体日付はANTARA記事に見当たらない。Indonesia Business Post（sources[]）から得た情報であれば本文で帰属を明示することを推奨。",
+      "コンテンツへのラベル・ウォーターマーク義務化という具体策も出典未確認。sources[]のIndonesia Business Postで確認できた場合は帰属を明示。"
+    ],
+    "sourceFetched": true
+  }
+]
