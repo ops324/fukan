@@ -1,5 +1,579 @@
 [
   {
+    "slug": "20261201-01",
+    "headline": "Google、エージェントがソフトウェア開発を再構築",
+    "lead": "Google Antigravityがエージェント型AIでコード作成・テスト・リファクタを自動化し、開発者の作業効率を根本的に変える。",
+    "body_markdown": "Google AIチームの Varun Mohan は、自律エージェント技術がソフトウェア開発の根本を変えると述べた。Gemini 4 を活用した Google Antigravity の特徴は、複雑な推論から高速実行まで、タスクの各段階に最適なモデルを動的に切り替える「Orchestrator」機能。複数エージェントが同時に異なるコードベースで作業する「/swarm」機能で、編集の衝突を防ぎながら検証エージェントが成果物をテストする。\n\n従来の行単位のコード支援から「タスク単位」の思考へシフトすることが、最大の変化だ。エンジニアはリファクタリングや新機能構築をキックオフしてラップトップを離れ、バックグラウンドで進行状況を監視できる。複雑なデータ分析、自動テスト実行、リグレッション検出も自動化される。Google は並列エージェント、マルチレポジトリ対応、自己検証を組み合わせることで、コード品質と開発速度の両立を実現する道を示した。",
+    "tags": [
+      "AI",
+      "ソフトウェア開発",
+      "Google",
+      "エージェント型AI",
+      "自動化"
+    ],
+    "section": "テクノロジー",
+    "source": "Google AI",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "importance": 4,
+    "image_query": "code developer laptop programming screen",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
+      "credit": "Google",
+      "creditUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T21:27:56.991Z",
+    "publishedAt": "2026-11-30T17:00:00.000Z"
+  },
+  {
+    "slug": "20261201-02",
+    "headline": "Olmicro：ハイブリッド方式で軽量な言語モデル、8GPUノードで訓練可能",
+    "lead": "Allen 研究所が275M～2.7Bパラメータの5つのモデル「Olmicro」をリリース。メモリ効率的なハイブリッドアーキテクチャで研究環境を民主化。",
+    "body_markdown": "AI2（Allen Institute for AI）が発表した Olmicro は、小規模な計算資源でも再現性のある研究が可能な言語モデル群だ。従来の自己注意（full attention）層ではなく、ゲート付きデルタネット層 80% と注意層 20% を組み合わせた独特のハイブリッド設計を採用している。\n\n効率性の面で顕著だ。従来のモデルでは 65,536 トークンの処理に 7.5GB を要するが、Olmicro 2.7B は 1.55GB に削減。最小モデルは単一 8GPU ノードで約1日、最大モデルでも 16 ノードで約1週間で訓練可能になる。全モデルが 64,000 トークンのコンテキスト長に対応し、位置エンコーディングを廃止した設計も新しい。透明性も徹底。訓練ステップごとに 1,707 個の中間チェックポイントを公開し、強化学習による改善も実証済みだ。Olmicro 2.7B は数学問題での精度を 37.4% から 77.3% へ向上させた。",
+    "tags": [
+      "AI",
+      "言語モデル",
+      "効率化",
+      "オープンソース",
+      "研究"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/allenai/olmicro",
+    "importance": 3,
+    "image_query": "neural network training code",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T21:27:56.995Z",
+    "publishedAt": "2026-11-30T16:17:39.000Z"
+  },
+  {
+    "slug": "20261201-03",
+    "headline": "IBM Granite Docling V2：コンパクト型ビジョン言語モデルで書類を即座に構造化",
+    "lead": "IBM が 500M・2B パラメータ版の Docling V2 をリリース。科学論文から請求書まであらゆる書類をワンステップで構造化フォーマットに変換。",
+    "body_markdown": "Docling チームが公開した Granite Docling V2 は、ドキュメント変換の実用化を加速する 2 つのコンパクト型モデルだ。表、数式、コード、リスト、画像といった複雑な要素を含むページを、1ステップで完全な構造化ドキュメントに変換する。出力形式は DocLang という拡張性の高いオープン標準で、Markdown、HTML、JSON として出力可能。科学論文、財務報告書、申込用紙、新聞記事、スライドなど多様なコンテンツに対応している。\n\n2 つのバージョンは用途で分かれている。Granite Docling 2B は複雑なページでの精度を重視。500M は「単一 GPU で秒間 18.49 ページ」の高速処理を実現し、適応的な計算で処理が難しいページに資源を集中させる。両者とも Apache 2.0 ライセンスの完全オープンソース。Hugging Face Transformers や vLLM で即座に利用でき、従来型ツールより軽量で、10 ベンチマークで競争力を持つ精度を維持している。",
+    "tags": [
+      "AI",
+      "文書処理",
+      "ビジョン言語モデル",
+      "効率化",
+      "IBM"
+    ],
+    "section": "テクノロジー",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "importance": 3,
+    "image_query": "document paper scanning text",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T21:27:56.997Z",
+    "publishedAt": "2026-11-30T15:10:01.000Z"
+  },
+  {
+    "slug": "20261201-04",
+    "headline": "Google、AI 学習をオプトアウトして検索履歴は保持できる新設定",
+    "lead": "Google が検索・Maps・Shopping の履歴を保ったまま、生成 AI モデル訓練への利用をブロックできる新機能をロールアウト開始。",
+    "body_markdown": "Google は数ヶ月かけて、ユーザーに対し検索サービス履歴（Search Services History）からの生成 AI 訓練 opt-out 設定をグローバルに展開する。従来はプライバシー保護とデータ活用のトレードオフが問題だったが、新設定でその選択肢が明確に分離された。\n\nユーザーは Google Search、Maps、Shopping での将来のアクティビティが生成 AI モデル訓練に使われることを拒否しながら、同時に過去の検索履歴を保持したまま検索のパーソナライズを受けられる。設定は Search Services History ページからアクセス可能。個人データを守りながら検索品質を維持する企業側のアプローチが、ユーザー側にも選択権を与える形で実装されている。",
+    "tags": [
+      "Google",
+      "プライバシー",
+      "AI学習",
+      "個人データ",
+      "透明性"
+    ],
+    "section": "テクノロジー",
+    "source": "Google AI",
+    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "importance": 3,
+    "image_query": "privacy data settings controls",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T21:27:56.999Z",
+    "publishedAt": "2026-11-30T15:00:00.000Z"
+  },
+  {
+    "slug": "20261201-05",
+    "headline": "NVIDIA AutoFA：AI が失敗する理由を自動分類、モデル改善を標的化",
+    "lead": "NVIDIA が開発者向けツール AutoFA をリリース。モデル性能が低い「理由」を自動診断し、データ調整・報酬設計・ベンチマーク修正など標的化した改善を可能に。",
+    "body_markdown": "AutoFA は、AI モデルの評価スコアだけでなく失敗の根本原因を明らかにするオープンソースツールキット。従来の評価指標は「モデルが失敗する頻度」は示すが「なぜ失敗するのか」は不明だったが、AutoFA は視覚情報の誤解釈、データセットの近道悪用、ベンチマーク欠陥という異なる根本原因を区別する。\n\n2つの補完的分析手法を採用している。トップダウンタクソノミーは既知のエラータイプ（モデル誤動作、実装問題、タスク欠陥）を分類。ボトムアップ発見は特定モデルやベンチマーク固有の新規失敗パターンを自動検出する。検出パターンは再利用可能な Python 検出器に変換され、モデル反復を通じて失敗モードを体系的に追跡・共有できる。これによって、一般的な再訓練ではなく、原因に応じた精密な改善が実現する。",
+    "tags": [
+      "NVIDIA",
+      "AI評価",
+      "デバッグ",
+      "モデル改善",
+      "機械学習"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/nvidia/autofa",
+    "importance": 3,
+    "image_query": "debugging error analysis testing",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T21:27:56.999Z",
+    "publishedAt": "2026-11-30T13:56:10.000Z"
+  },
+  {
+    "slug": "20261201-06",
+    "headline": "Arm Edge AI イン・ワンダーランド：スマートフォンにセットできる数千の AI モデル",
+    "lead": "Arm エンジニアが、翻訳・音声・画像認識を Wi-Fi なしでスマートフォンで走らせる Edge AI の実装を実演。常時インターネット接続が不要な AI 未来像。",
+    "body_markdown": "Arm の Gian Marco Iodice は、Edge AI が「私と一緒にどこへでも行く知能」を実現する可能性を示した。従来のクラウド AI と異なり、個人デバイス上で直接計算が起きるため、インターネット接続が不要。機械翻訳、音声合成、物体検出、深度推定など複数の特化型モデルを組み合わせることで、全く新しいユーザー体験が生まれる。\n\n実装例として、音声検出→音声テキスト化→言語翻訳→テキスト音声化という多段パイプラインをオフライン実行。多言語対応の TTS モデル（Qwen3 など）はスマートフォンで自然な音声を生成。AI 搭載 e-リーダーは外国語テキストをその場で翻訳する。真の革新は「単に AI モデルが多数ある」ことではなく、特化型モデル群を組み合わせて、ポケットに「理解・支援・翻訳・作成・推論できる数千個の AI」を詰め込むことだと強調する。",
+    "tags": [
+      "Edge AI",
+      "オンデバイスAI",
+      "ARM",
+      "翻訳",
+      "IoT"
+    ],
+    "section": "テクノロジー",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "importance": 3,
+    "image_query": "smartphone offline ai translation voice",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T21:27:57.000Z",
+    "publishedAt": "2026-11-30T11:16:32.000Z"
+  },
+  {
+    "slug": "20261201-07",
+    "headline": "OpenAI：人間が AI の未来をコントロール下に置く必要を強調",
+    "lead": "OpenAI（Altman・Brockman）が、AI は人間にとどまるべき存在であり、競争環境と安全性ベンチマーク共有で superintelligence への歯止めを提案。",
+    "body_markdown": "OpenAI は共同声明で、AI の基本原則を再表明した。「AI は人間の力を最大化し、人々が未来をコントロール下に置き続けることを確保すべき」という信念のもと、AI 開発継続と superintelligence への上限設定は両立できると主張している。\n\nOpenAI は AI 発展を 3 つのレンズで見ている。商業的には、複数企業の競争がイノベーション・選択肢・権力集中防止を促進。国家的には、先進 AI が戦略的に重要。人類的には、superintelligence が人間知能を上回る段階では、個人の代理・自由・人類自律を守る責任が生じる。\n\n提案は 2 つ。AI 企業間で安全ベンチマークを共有し、競争が安全性軽視を招かぬよう（「慎重な企業が不利」になるのを防ぐ）。superintelligence への能力制限を進化させ、能力閾値前に安全実証を必須化。perplexity という共通指標で、能力と安全性の線引きを標準化する。",
+    "tags": [
+      "OpenAI",
+      "AI安全",
+      "AI規制",
+      "superintelligence",
+      "競争"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "importance": 5,
+    "image_query": "future ai technology human control",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T21:27:57.152Z",
+    "publishedAt": "2026-11-30T00:00:00.000Z"
+  },
+  {
+    "slug": "20261201-08",
+    "headline": "英 PM Burnham、AI が「転換点」に達し重大な害をもたらす警告",
+    "lead": "英国首相が MP に、DWP サイバー攻撃が AI 有効化されたことを明かし、AI 規制で「人間がコントロールを保つ」必要を強調。",
+    "body_markdown": "英国首相 Andy Burnham は議会の特別委員会で、AI が社会的転換点に到達しつつあり、適切な安全柵がなければ「重大な害」をもたらしかねないと警告した。先週の Department for Work and Pensions（DWP）へのサイバー攻撃が AI ツールで有効化されたことを初めて公開。Burnham は「攻撃の速度と性質は、AI ツールで有効化されたことを示唆している」と述べた。\n\n同時に、National Cyber Security Centre への報告が激増していることも指摘。11 月だけで報告された AI 助成サイバー攻撃が、過去 6 ヶ月間の合計を上回った。公的部門組織が特に標的になっている。Burnham は「AI は多くのことを良い方向に変える力を持つが、柵がなければそうならない」と述べ、G20 議長国としての英国が国際的規制枠組みの構築を主導する意向を示唆。「人間がコントロール下に置く」ことが規制の最大の目標だと述べた。",
+    "tags": [
+      "AI",
+      "サイバー攻撃",
+      "規制",
+      "イギリス",
+      "セキュリティ"
+    ],
+    "section": "政治",
+    "source": "BBC Politics",
+    "link": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o",
+    "importance": 5,
+    "image_query": "government security cyber attack",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1602529710584-458a995c8785?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMHx8Z292ZXJubWVudCUyMHNlY3VyaXR5JTIwY3liZXIlMjBhdHRhY2t8ZW58MXwwfHx8MTc5NjA3NDA3N3ww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Azamat E",
+      "profileUrl": "https://unsplash.com/@esen_aza?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "man in black hoodie using macbook"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T21:27:57.735Z",
+    "publishedAt": "2026-11-30T20:50:53.000Z"
+  },
+  {
+    "slug": "20261201-09",
+    "headline": "OpenAI、Apple を逆訴。元社員経由での機密情報盗用と採用制限で",
+    "lead": "OpenAI が Apple を California 州で逆訴。Apple が元 OpenAI エンジニア経由で機密情報を盗み、競業制限で人材引き抜きを阻害したと主張。",
+    "body_markdown": "OpenAI は Apple を相手取り、California での訴訟で反論書を提出。Apple が 2026 年 7 月（約 4 ヶ月前）に OpenAI を提訴した際の主張（元社員が Apple の機密情報を持ち出した）に対し、OpenAI は逆に Apple が自らも OpenAI の機密情報を不正取得したと反論している。\n\nOpenAI の主張は 3 点。第一に、Apple が元 OpenAI 社員経由で機密情報を盗用。第二に、供給業者関係に対し「脅迫と強制」で干渉し競業制度を歪めたこと。第三に、従業員流出を防ぐための「不公正な採用慣行」で人材の自由な移動を阻害。これは大型 AI ハードウェア開発を巡る企業間の緊張が、法的対立へ進んだケースだ。",
+    "tags": [
+      "OpenAI",
+      "Apple",
+      "訴訟",
+      "知的財産",
+      "人材"
+    ],
+    "section": "ビジネス",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+    "importance": 4,
+    "image_query": "legal documents lawsuit business",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1758518729908-d4220a678d81?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyM3x8bGVnYWwlMjBkb2N1bWVudHMlMjBsYXdzdWl0JTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5NjA3NDA3OHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Vitaly Gariev",
+      "profileUrl": "https://unsplash.com/@silverkblack?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Two business people reviewing documents together",
+      "description": "🎬 FULL 4K VIDEO for this still is in my bio link! ⬇️ Two business colleagues discussing reports in modern office indoors. Businessman sitting at the table talking his female partner"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T21:27:58.412Z",
+    "publishedAt": "2026-11-30T19:14:07.000Z"
+  },
+  {
+    "slug": "20261201-10",
+    "headline": "Anthropic CEO：AI 開発に 60～90 日の「速度制限」を法制化すべき",
+    "lead": "Dario Amodei が企業ブログで、再帰的自己改善を防ぐため国家が AI 企業に対し法的に開発速度を制限する案を提案。",
+    "body_markdown": "Anthropic CEO Dario Amodei は企業ブログで、AI 規制の枠組みを提案。最大の懸念は「再帰的自己改善」（recursive self-improvement）で、AI が人間の介入なしに次世代モデルを自動生成し、エスカレートし続ける悪夢のシナリオだ。\n\nAmodei が提唱するのは、「速度制限」。各企業が新型モデル開発に先立ち、60～90 日間の法定待機期間を設ける。その間に政府がモデル能力と安全性をチェックし、危険な過度開発を防止。同時に安全ベンチマーク共有で「慎重な企業が不利になる」競争圧力を緩和する。ただし Anthropic 自身は「制限に達していない」として現在も新モデル開発を続けている。CEO の警告と企業活動の矛盾指摘もあるが、Amodei は「法制化されるまでの暫定的立場」と位置付けている。",
+    "tags": [
+      "Anthropic",
+      "AI安全",
+      "規制",
+      "CEO",
+      "政策"
+    ],
+    "section": "AI",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "importance": 4,
+    "image_query": "policy governance regulation ai",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1704881986220-35bf1208ec10?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMXx8cG9saWN5JTIwZ292ZXJuYW5jZSUyMHJlZ3VsYXRpb24lMjBhaXxlbnwxfDB8fHwxNzk2MDc0MDc5fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Markus Winkler",
+      "profileUrl": "https://unsplash.com/@markuswinkler?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "scrabble tiles spelling out the word regulation on a wooden surface"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T21:27:59.331Z",
+    "publishedAt": "2026-11-30T15:10:04.000Z"
+  },
+  {
+    "slug": "20261201-11",
+    "headline": "Amazon、AI ネイティブ業務アプリ Quick でドキュメント・表・スライド統合",
+    "lead": "AWS が Quick Docs・Quick Sheets・Quick Slides をリリース。エージェント型 AI が人間と連携して書類作成・編集を自動化。",
+    "body_markdown": "Amazon Web Services は、Microsoft 365・Google Workspace に対抗する業務アプリスイート AWS Quick に新型アプリを追加。Quick Docs（ドキュメント）、Quick Sheets（表計算）、Quick Slides（プレゼン）は、エージェント型 AI ネイティブ設計。人間が指示すると AI エージェントが編集・レビュー・修正を自動実行し、レガシー Office ツールの「事後付属」AIではなく、AI が作業の中心に据わる。\n\n特徴は「agent-first アーキテクチャ」と「live data connectivity」。エージェント複数が並行作業し、リアルタイムデータをクラウドから引き込む。従来型 Office スイートの複数ツール間の手作業切り替えを廃止。Amazon は Quick を AWS 上の「AI ネイティブワークスペース」の中核と位置づけ、ドキュメント自体が AI と人間の協働空間になるモデルを目指している。",
+    "tags": [
+      "Amazon",
+      "AWS",
+      "業務ツール",
+      "エージェント",
+      "生産性"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "importance": 4,
+    "image_query": "office documents workspace collaboration",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1787647560392-82f62ae82005?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyOXx8b2ZmaWNlJTIwZG9jdW1lbnRzJTIwd29ya3NwYWNlJTIwY29sbGFib3JhdGlvbnxlbnwxfDB8fHwxNzk2MDc0MDc5fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Vitaly Gariev",
+      "profileUrl": "https://unsplash.com/@silverkblack?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Three people in a bright office workspace during a collaborative meeting",
+      "description": "Mad boss is shouting at group of employees unhappy with work results during meeting in modern office while assistant is standing and writing notes"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T21:27:59.934Z",
+    "publishedAt": "2026-11-30T13:14:30.000Z"
+  },
+  {
+    "slug": "20261201-12",
+    "headline": "College Board、SAT 受験生データ流出。AI ツール利用した攻撃で",
+    "lead": "College Board がサイバー攻撃で学生・専門家の氏名とメール流出を認める。攻撃者は「高度な AI ツール」を使用したと報告。",
+    "body_markdown": "College Board は、SAT と Advanced Placement（AP）試験の受験生・利用者データを侵害したサイバー攻撃を公式に報告。攻撃者は「高度な AI ツール」を活用し、アカウント作成とファイナンシャルエイド申請システムにアクセス。名前とメールアドレスの流出が確認された。\n\nCollege Board は「テストスコアと試験コンテンツへの不正アクセスの証拠はない」と述べたが、攻撃者は一部ケースでパスワードリセット要求も送信。規模は多数の受験生に及ぶ。同時に攻撃が「AI ツール」で可能になったことが指摘される背景には、AI が自動化されたアカウント生成・ログイン試行を加速させることへの懸念がある。",
+    "tags": [
+      "セキュリティ",
+      "データ侵害",
+      "AI攻撃",
+      "教育",
+      "個人情報"
+    ],
+    "section": "ビジネス",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "importance": 4,
+    "image_query": "cyber security data breach warning",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1621072149347-f261706353c5?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyNXx8Y3liZXIlMjBzZWN1cml0eSUyMGRhdGElMjBicmVhY2glMjB3YXJuaW5nfGVufDF8MHx8fDE3OTYwNzQwODB8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "FlyD",
+      "profileUrl": "https://unsplash.com/@flyd2069?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "red and black laptop computer",
+      "description": "Handle with care"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T21:28:00.553Z",
+    "publishedAt": "2026-11-30T20:32:52.000Z"
+  },
+  {
+    "slug": "20261201-13",
+    "headline": "AI が数学の 1 番難しい問題を「クラック」。フィールズ賞数学者が言及",
+    "lead": "MIT Tech Review が、AI が数学の未解決問題の一つ破ると報告。Cambridge 大学フィールズ賞受賞数学者が次の課題を示唆。",
+    "body_markdown": "Cambridge 大学 Timothy Gowers（フィールズ賞受賞）ら数学者が、AI が従来の研究手法では手に負えなかった数学問題の一つをクラックしたと言及。科学進展におけるコンピュータ補助の役割が変わり始めている。\n\nAI による数学支援は 2 段階で機能。第一段階は計算補助・パターン認識。第二段階は、人間が立てた仮説の検証やヒント発見。複雑な組合論や逆説の探索では、AI 仮説生成が従来的直感を補完・超える能力を示す。ただし AI 「証明」をどう数学コミュニティが受け入れるか、また AI が既存知識の「外」の新規発見を本当に行えるか、という根本的問いはまだ開かれている。",
+    "tags": [
+      "AI",
+      "数学",
+      "研究",
+      "科学",
+      "証明"
+    ],
+    "section": "AI",
+    "source": "MIT Tech Review",
+    "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+    "importance": 4,
+    "image_query": "mathematics equation problem solving",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1758685848084-fc51214f3cd0?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyN3x8bWF0aGVtYXRpY3MlMjBlcXVhdGlvbiUyMHByb2JsZW0lMjBzb2x2aW5nfGVufDF8MHx8fDE3OTYwNzQwODF8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Vitaly Gariev",
+      "profileUrl": "https://unsplash.com/@silverkblack?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Woman writing complex mathematical equations on blackboard",
+      "description": "crazy female scientist writing formulas on chalk board talking gesturing solving scientific problem. People and occupation concept."
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T21:28:01.143Z",
+    "publishedAt": "2026-11-30T18:19:07.000Z"
+  },
+  {
+    "slug": "20261201-14",
+    "headline": "ベネズエラ野党指導者マチャド、亡命者 800 万人に帰郷呼びかけ",
+    "lead": "ベネズエラ主要野党指導者 María Corina Machado が亡命から帰国。国民の 1/4 に当たる 800 万人の亡命者に「国再建に戻ってきてほしい」と訴え。",
+    "body_markdown": "ベネズエラの主要野党指導者 María Corina Machado は亡命から帰国し、同国の未来ビジョンを発表。過去 10 年で経済崩壊と権力集中により、約 800 万人（人口の約 1/4）がベネズエラを脱出。チリ・コロンビア・米国に散在する亡命者コミュニティは世界 2 番目の移民集団になった。\n\nMachado は「帰ってきて、この国の再建を手伝ってほしい」と直談判。ただしベネズエラ政権は依然 Machado を政治的に弾圧。彼女の帰国・発言活動も制限される環境。野党は選挙プロセスの民主性回復を主張するが、政権側の抵抗は強い。国際社会は Machado への支持表明とともに、ベネズエラの民主化進展を注視。亡命者の帰還は、その政治的解決の進捗指標となっている。",
+    "tags": [
+      "ベネズエラ",
+      "野党",
+      "亡命",
+      "民主化",
+      "国際"
+    ],
+    "section": "国際・地政学",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+    "importance": 4,
+    "image_query": "political rally crowd demonstration",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1761001826214-3d955d37c977?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyNnx8cG9saXRpY2FsJTIwcmFsbHklMjBjcm93ZCUyMGRlbW9uc3RyYXRpb258ZW58MXwwfHx8MTc5NjA3NDA4MXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Leo_Visions",
+      "profileUrl": "https://unsplash.com/@leo_visions_?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Protesters hold signs at a political rally"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T21:28:01.836Z",
+    "publishedAt": "2026-11-30T19:51:44.000Z"
+  },
+  {
+    "slug": "20261201-15",
+    "headline": "スペイン選挙、ヨーロッパの地政学を再編。右派・保守回帰の予兆",
+    "lead": "スペイン選挙でフランス・ハンガリーなど欧州右派が勢力を広げる傾向が顕在化。欧州統合への問い直しが加速。",
+    "body_markdown": "スペイン選挙の投票結果は、欧州全体の政治地図を照らす鏡だ。フランスでも右派 National Rally が躍進。ハンガリーでは Orbán 保守政権が権力を維持。これら国々で、EU 規制への反発・移民政策強化・国家主権重視が共通の主張になっている。\n\nスペインの場合も、左派 Socialist Party と右派 People's Party が激烈に争い、小党分裂で政権樹立が難しくなっている。同時にカタロニア独立運動など地域主義も台頭。欧州は、EU 統一基準・統合の深化に対する「逆風」を感じ始めている。金利上昇・移民流入・気候規制への国民疲れが、既成政党からの離反を招いている。スペイン選挙がこれらトレンドの前線事例として機能し、2027 年のフランス・ドイツ選挙へも波及する可能性がある。",
+    "tags": [
+      "スペイン",
+      "選挙",
+      "ヨーロッパ",
+      "右派",
+      "政治"
+    ],
+    "section": "国際・地政学",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o",
+    "importance": 3,
+    "image_query": "voting election political rally",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T21:28:01.839Z",
+    "publishedAt": "2026-11-30T19:23:04.000Z"
+  },
+  {
+    "slug": "20261201-16",
+    "headline": "Apple、ニュース企業と Siri AI 情報提供で提携。9 社以上が参加",
+    "lead": "Apple が Associated Press・BBC・CNN ら 9 社以上のニュース企業と商業提携。Siri に最新報道を提供し、AI 応答の信頼性向上へ。",
+    "body_markdown": "Apple は Associated Press、BBC、CNN、Washington Post、Telegraph、Australian Broadcasting Corporation、Condé Nast、The Globe and Mail、LA Times ら 9 社以上のニュース企業との「商業パートナーシップ」を発表。Siri AI が実時間の信頼できるニュース情報を引き込む。これは OpenAI・Meta・Anthropic に続く企業内 AI 信頼性強化の動き。\n\nApple の狙いは「最新かつ正確な情報源へのアクセス」。Siri がウェブ検索に頼るだけではなく、ライセンスされたニュース社の報道を直接統合。ユーザーへの応答精度向上と、同時にニュース企業への利用料支払い。ジャーナリズム産業へのデータ代金返却という、AI 企業と報道機関の収益化モデルが成立している。",
+    "tags": [
+      "Apple",
+      "AI",
+      "ニュース",
+      "Siri",
+      "提携"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "importance": 3,
+    "image_query": "news broadcast journalism media",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T21:28:01.842Z",
+    "publishedAt": "2026-11-30T15:15:41.000Z"
+  },
+  {
+    "slug": "20261201-17",
+    "headline": "衝撃を吸収する金属フォーム、自動車衝突被害を 94% 削減へ",
+    "lead": "軽量金属フォームが衝突時エネルギー吸収で従来設計の 94% 軽減。電池火災リスクも低下。自動車安全を次元上昇させる素材。",
+    "body_markdown": "材料科学者チームが開発した軽量金属フォーム（lattice structure）は、自動車衝突時のエネルギー吸収効率を劇的に改善する。シミュレーション結果、従来型アルミニウム設計に比べ衝突損傷を最大 94% 軽減。同時に重量増加がほぼ無く、ガソリン車・電気自動車の双方で燃費改善が期待される。\n\n特に EV で利点が大きい。電池パック損傷・火災リスクが低下するため、安全性向上と共に電池リサイクルコストも削減。材料は既存アルミニウム、加工プロセスもスケーラブル。航空宇宙産業向けにも応用可能。近年の素材学進化が、一度は「限界」と見なされた車体安全性を新次元へ押し上げている。",
+    "tags": [
+      "素材科学",
+      "自動車",
+      "安全",
+      "EV",
+      "技術"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+    "importance": 4,
+    "image_query": "car crash safety material",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1597328290883-50c5787b7c7e?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyfHxjYXIlMjBjcmFzaCUyMHNhZmV0eSUyMG1hdGVyaWFsfGVufDF8MHx8fDE3OTYwNzQwODJ8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Clark Van Der Beken",
+      "profileUrl": "https://unsplash.com/@snapsbyclark?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A damaged silver car with a crushed hood and broken headlight assembly"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T21:28:02.586Z",
+    "publishedAt": "2026-11-30T12:45:40.000Z"
+  },
+  {
+    "slug": "20261201-18",
+    "headline": "核兵器禁止条約、初の再検討会議開幕。被爆者も国連で核廃絶訴え",
+    "lead": "国連で核兵器禁止条約（TPNW）初の再検討会議が開会。広島被爆者サーロー節子も登壇し全国加盟を求める。米国のトランプ政権からの圧力が強まる中。",
+    "body_markdown": "11 月 30 日から 12 月 4 日、国連本部で核兵器禁止条約（Treaty on the Prohibition of Nuclear Weapons）の初めての再検討会議が開催された。南アフリカが議長国。同条約は 2017 年に国連で採択され、核兵器の開発・保有・使用を禁止する初の国際的法的枠組み。現在 92 ヶ国が調印・批准を済ませているが、核保有国（米露中英仏など）と北大西洋条約機構（NATO）加盟国の多くが条約に参加していない。\n\n再検討会議では、条約加盟国の増加と条約遵守状況の確認が焦点。同時に広島の被爆者で条約成立に尽力したサーロー節子が登壇し、「すべての国が条約に加盟し、核廃絶へ向けた結束を見せるべき」と強調。ただし米国のトランプ政権が条約に対し警戒的姿勢を示す中、交渉は難航。核軍縮と地政学的現実の狭間で、国際的な法的枠組みがどこまで実効性を保つか、が問われている。",
+    "tags": [
+      "核兵器禁止",
+      "国連",
+      "被爆者",
+      "国際条約",
+      "軍縮"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261201de84037",
+    "importance": 5,
+    "image_query": "united nations nuclear weapons peace",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1596339502177-8de71f7cacfd?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyfHx1bml0ZWQlMjBuYXRpb25zJTIwbnVjbGVhciUyMHdlYXBvbnMlMjBwZWFjZXxlbnwxfDB8fHwxNzk2MDc0MDgzfDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Davi Mendes",
+      "profileUrl": "https://unsplash.com/@ddmdsdd?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "brown and black abstract painting",
+      "description": "Unite v2"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T21:28:03.220Z",
+    "publishedAt": "2026-11-30T19:00:36.000Z"
+  },
+  {
+    "slug": "20261201-19",
+    "headline": "フィリピン前大統領ドゥテルテ、ICC 初公判で無罪主張。麻薬戦争で 70 人以上殺害",
+    "lead": "ドゥテルテ前大統領がアジア初の ICC 被告人として初公判に出廷。人道に対する罪で起訴されるも無罪を主張。",
+    "body_markdown": "フィリピンのロドリゴ・ドゥテルテ前大統領は、国際刑事裁判所（ICC）での初公判で人道に対する罪の全疑いに無罪を主張した。ドゥテルテは 2016 年から 2022 年の任期中、違法薬物撲滅を名目に「麻薬戦争」と称する強硬作戦を指揮。警察官に殺害リストと報奨金を支給し、容疑者の法廷外殺害を組織的に行ったとされる。\n\nICC 検察は「70 人以上の殺人と未遂」が「全体的犯罪性のほんの一部」と述べ、死体隠蔽や拷問も並行して行われたと主張。ドゥテルテはアジア初の ICC 被告人で、フィリピンからの初めての現職・前職大統領。高齢と健康懸念で出廷可否が議論されたが、裁判官が適格と判定。公判は数年にわたり続く見込み。",
+    "tags": [
+      "フィリピン",
+      "ICC",
+      "人道",
+      "麻薬戦争",
+      "国際法"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261201de84034",
+    "sources": [
+      {
+        "url": "https://www.washingtonpost.com/world/2026/11/28/duterte-icc-trial-drug-war-killings-philippines/6f299724-eba9-11f1-8db0-6f1e3c389e7c_story.html",
+        "name": "Washington Post"
+      }
+    ],
+    "importance": 4,
+    "image_query": "courtroom international law trial judge",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1711003596872-aa68f08a4b8e?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw0fHxjb3VydHJvb20lMjBpbnRlcm5hdGlvbmFsJTIwbGF3JTIwdHJpYWwlMjBqdWRnZXxlbnwxfDB8fHwxNzk2MDc0MDgzfDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Dragon White Munthe",
+      "profileUrl": "https://unsplash.com/@fotomagi?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "an empty courtroom with wooden paneling and columns"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T21:28:03.736Z",
+    "publishedAt": "2026-11-30T19:19:00.000Z"
+  },
+  {
+    "slug": "20261201-20",
+    "headline": "Wine、Apple Silicon ネイティブ対応で M シリーズ Mac での Windows 実行が高速化",
+    "lead": "Windows エミュレータ Wine が Apple Silicon チップへのネイティブ対応を実現。Rosetta 2 翻訳不要で、Intel Windows アプリの性能が 10～20% 向上。",
+    "body_markdown": "Windows エミュレータ Wine の開発チームが、Apple Silicon（M1・M2・M3・M4 シリーズ）への完全ネイティブ対応を発表。これまでは ARM 命令を Intel x86 に変換する Rosetta 2 を経由しており、CPU 力を余分に消費していた。ネイティブ ARM64 対応により、翻訳層が不要になり、性能が 10～20% 向上する見込み。\n\n背景は Apple Silicon の市場拡大。Mac ユーザーの中には仕事用や開発用に古い Windows アプリが必須という層が多い。Game Pass・Visual Studio・AutoCAD など主要アプリも含まれる。Wine は Linux・macOS での Windows 互換性レイヤーの定番で、今回の最適化で、M シリーズ Mac ユーザーがネイティブ Linux・Windows の体験に近づく。ユーザーはシステム環境設定から選択可能。",
+    "tags": [
+      "Mac",
+      "Apple Silicon",
+      "Windows",
+      "エミュレータ",
+      "性能"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/",
+    "importance": 3,
+    "image_query": "computer code programming terminal",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T21:28:03.739Z",
+    "publishedAt": "2026-11-30T19:31:06.000Z"
+  },
+  {
+    "slug": "20261201-21",
+    "headline": "びっくりドンキー、ハンバーグロボット実運用へ。人間は付加価値作業へ",
+    "lead": "日本のハンバーグチェーン「びっくりドンキー」が実ロボット映像を公開。調理をロボット化し、スタッフは接客・品質管理に専念。",
+    "body_markdown": "日本のハンバーグレストランチェーン「びっくりドンキー」が、自社開発の「ハンバーグロボットシステム」の実機映像を公開した。ロボット腕が焼き加減を制御しながらハンバーグを調理。人間のシェフが通常行う焼き返し・温度管理・タイミング判断をセンサーと AI で自動化する。\n\n導入の狙いは人手不足解決と品質維持の両立。飲食業界は調理経験者が減少し、外食チェーンでは定型メニューの標準化が課題。ロボット化により、新人スタッフでも一定品質を保証でき、ベテラン層は「ロボットには難しい」顧客応対・クレーム対応・新メニュー開発などへシフト。日本の飲食チェーンが先進国の人口減対策として自動化を進める典型例。映像公開は実装時期への注目を集めている。",
+    "tags": [
+      "ロボット",
+      "飲食",
+      "自動化",
+      "AI",
+      "日本"
+    ],
+    "section": "テクノロジー",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/",
+    "importance": 3,
+    "image_query": "robot cooking kitchen automation",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T21:28:03.741Z",
+    "publishedAt": "2026-11-30T12:07:52.000Z"
+  },
+  {
+    "slug": "20261201-22",
+    "headline": "科学者、ノーベル賞受賞の「聴覚理論」に異議。低周波音の新メカニズム発見",
+    "lead": "Nobel 賞理論に挑戦。低周波音で内耳の離れた領域が同期振動することを発見。人工内耳改善へ道。",
+    "body_markdown": "米国の研究チームが、音声知覚の基本的理解に異議を唱える新発見を報告。内耳（cochlea）の仕組みに関する既存の教科書的な説明は、高周波音では正確だが、低周波音（200Hz 以下）では不完全だと示した。\n\n従来、音波は周波数ごとに異なる場所を振動させると考えられていた（place theory）。しかし新研究は、低周波音で内耳内の遠く離れた複数領域が同期して振動することを実証。この同期化メカニズムが周波数判別に寄与している可能性がある。ノーベル医学生理学賞受賞者の理論を批判するのは大胆だが、査読済みの実験データが支持。この発見は人工内耳アルゴリズムの改善に直結。特に高齢者の低周波聴覚（人間の声・音楽の基音域）復元に応用される見込み。",
+    "tags": [
+      "神経科学",
+      "聴覚",
+      "内耳",
+      "医療機器",
+      "研究"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+    "importance": 4,
+    "image_query": "hearing ear sound wave audio",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1692838952665-a7a9577fde9e?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw2fHxoZWFyaW5nJTIwZWFyJTIwc291bmQlMjB3YXZlJTIwYXVkaW98ZW58MXwwfHx8MTc5NjA3NDA4NHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Yassine Ait Tahit",
+      "profileUrl": "https://unsplash.com/@unclearvision?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a sound wave is shown in the middle of a pink background",
+      "description": "Sound waves into a 3d shape"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T21:28:04.238Z",
+    "publishedAt": "2026-11-30T12:34:53.000Z"
+  },
+  {
     "slug": "20261130-26",
     "headline": "IBM開発、インド言語音声エージェント「CUGA」が農業支援に活躍",
     "lead": "IBMがオープンソース音声エージェント「CUGA」を公開。ヒンディー語などインド系言語で農業ハンドブックを音声で提供可能。",
