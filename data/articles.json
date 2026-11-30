@@ -1,5 +1,376 @@
 [
   {
+    "slug": "20261130-26",
+    "headline": "IBM開発、インド言語音声エージェント「CUGA」が農業支援に活躍",
+    "lead": "IBMがオープンソース音声エージェント「CUGA」を公開。ヒンディー語などインド系言語で農業ハンドブックを音声で提供可能。",
+    "body_markdown": "IBM Researchは、インド系言語に対応した設定可能な汎用音声エージェント「CUGA」（ConfigUrable Generalist Agent）を開発・公開しました。\n\n技術的には、音声からテキストへの変換、テキスト処理、テキストから音声への3層構成で実現。最大の課題は英語資料をインド系言語の質問から検索することでしたが、多言語埋め込みモデルを活用し、言語が異なっても同じ意味が同じ位置にマップされるようにしました。\n\n対応言語はヒンディー語、タミル語、テルグ語、グジャラート語、マラーティー語など。実装例として、農業ハンドブック（154ページ）を基盤とした農家向けアシスタントが稼働。農家は音声で質問でき、ハンドブックの内容に基づいた音声回答を得られます。\n\nIBM Bharat Coreとの組み合わせで、KYC認証や政府ボットなど大規模展開も可能。データ主権と言語的多様性への対応が、特にインド市場での事業展開で重要になる中での発表です。",
+    "tags": [
+      "AI",
+      "言語処理",
+      "インド市場",
+      "オープンソース"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+    "importance": 4,
+    "image_query": "agriculture assistant voice technology",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/67fe070a4e8cc28ba346f53c/-QNcrxSDbjI8VOCBlhi-C.png",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:29.917Z",
+    "publishedAt": "2026-11-25T10:22:09.000Z"
+  },
+  {
+    "slug": "20261130-27",
+    "headline": "Inkling 2 Miniモデル、RTX単一GPUで推論速度40%向上",
+    "lead": "Hugging Faceがミックス・オブ・エキスパーツ方式のInkling 2 Miniで、単一GPU最適化による推論加速を実現。",
+    "body_markdown": "Hugging Faceは、26Bパラメータのミックス・オブ・エキスパーツモデル「Inkling 2 Mini」の推論最適化結果を公開しました。ユニークな特徴は12層の物理レイヤーを3度繰り返す「ループ層」構造で、各トークンが実質48層を通過します。\n\nRTX PRO 6000単一GPUでの最適化では、AIエージェントによる体系的な調整を行い、以下の成果を達成：\n\n- **単一ユーザーデコード**: 秒間136トークンから190.6トークンへ（+40%）\n- **8ユーザー同時**: 秒間716トークン（+26%）\n\n最適な構成はvLLM nightlyにDSpark推測デコーディング（7ドラフトトークン、確率的サンプリング）を組み合わせたもの。RTX PRO 6000の帯域幅1,469GB/s時点で、このセットアップはすでにハードウェア上限の約95%に達し、さらなる改善の余地は限定的です。\n\n検証済みの機能には25万トークンまでのニードル検索と、推測ありなしでの同一出力が含まれます。すべての実験データと設定はHugging Face Inference Endpointで公開されています。",
+    "tags": [
+      "AI",
+      "推論最適化",
+      "GPU",
+      "言語モデル"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+    "importance": 4,
+    "image_query": "GPU computing neural network",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://huggingface.co/blog/assets/inkling-2-mini-inference-hillclimb/thumbnail.png",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:30.150Z",
+    "publishedAt": "2026-11-25T00:00:00.000Z"
+  },
+  {
+    "slug": "20261130-28",
+    "headline": "Sakana AI、防衛・インテリジェンス領域に特化した新子会社設立",
+    "lead": "Sakana AIが防衛インテリジェンス領域を事業の主軸に。子会社「Sakana Defense」を設立、伊藤錬氏が代表に。",
+    "body_markdown": "Sakana AIは2026年11月27日、防衛・インテリジェンス領域に特化した子会社「Sakana Defense」を設立しました。狙いは、防衛・インテリジェンス領域で求められる開発力と情報保全体制を整え、同領域を主軸事業の一つとして強化することです。\n\n代表取締役社長には共同創業者・社長の伊藤錬氏が就任。伊藤氏は外務省、メルカリ、英Stability AIでの経歴を持ちます。取締役COOには防衛事業本部長の佐藤元紀氏が配置されます。\n\nSakana AIは既に防衛分野での実績を積み重ねており、2026年3月には防衛装備庁から陸・海・空部隊のデータを統合分析するシステム開発を受託。7月には防衛省と「総合分析業務」へのAI適用調査・実証契約を締結しています。\n\n日本企業のAIが安全保障分野に深く組み込まれる動きは、同時にセキュリティと国家戦略の重要性をも示唆しています。",
+    "tags": [
+      "AI",
+      "防衛",
+      "インテリジェンス",
+      "日本企業"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555/",
+    "importance": 4,
+    "image_query": "defense security technology",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1788691222223-9b84bf87887c?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw1fHxkZWZlbnNlJTIwc2VjdXJpdHklMjB0ZWNobm9sb2d5fGVufDF8MHx8fDE3OTYwMzAxOTB8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Boris Busorgin",
+      "profileUrl": "https://unsplash.com/@borbus?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A camouflaged military air defense vehicle parked on an asphalt lot near a grassy hill",
+      "description": "Izhevsk, Udmurt Republic, Russia"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:30.987Z",
+    "publishedAt": "2026-11-30T04:02:32.000Z"
+  },
+  {
+    "slug": "20261130-29",
+    "headline": "キオクシアとNVIDIA、AI向けメモリ階層にSSD統合を探索",
+    "lead": "キオクシアがNVIDIAと協業。大規模AIシステムのメモリ拡張にSSDを組み込む新アーキテクチャを実証。",
+    "body_markdown": "キオクシアは2026年11月26日、AIシステムの性能ボトルネックを解決するためNVIDIAとタッグを組むと発表しました。\n\n現在のAIシステムでは複数のストレージ層が存在。GPU学習時の一時データはキャッシュメモリに、より大容量データは高帯域幅メモリ（HBM）に保管されます。しかしHBMには容量制限があり、より大規模なデータセット対応が課題です。\n\n両社の協業内容は、SSDをAIシステムのメモリ階層に統合する可能性を探索すること。NVIDIAの「SCADA ソフトウェア」を活用し、キオクシアの高速SSD144個を組み込んだシステムでメモリ性能向上を検証します。\n\n日本企業であるキオクシアが、NVIDIA との提携でAIハードウェアの最適化に取り組む動きは、ストレージデバイスがAIコンピューティング時代の要として認識され始めたことを示唆しています。",
+    "tags": [
+      "半導体",
+      "AI",
+      "日本企業",
+      "NVIDIA"
+    ],
+    "section": "テクノロジー",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html",
+    "importance": 4,
+    "image_query": "data center servers storage",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1793957347581-4bda890f68ba?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxNXx8ZGF0YSUyMGNlbnRlciUyMHNlcnZlcnMlMjBzdG9yYWdlfGVufDF8MHx8fDE3OTYwMzAxOTF8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Matin Huseynzade",
+      "profileUrl": "https://unsplash.com/@chilldude?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "People standing before a tall black server rack with glowing green lights at a technology conference"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:31.690Z",
+    "publishedAt": "2026-11-30T03:00:00.000Z"
+  },
+  {
+    "slug": "20261130-30",
+    "headline": "さくらインターネット、月額固定のAI組み込みサービス「シンプルAI」発表",
+    "lead": "さくらインターネットが政府・金融向けAIサービス「シンプルAI」を提供開始。月額固定料金で安定性を重視。",
+    "body_markdown": "さくらインターネットは、SAKURA DEKIRU Conference 2026（11月25〜26日）の基調講演で、新サービス「シンプルAI」を発表しました。\n\n既存の「さくらのAI Engine」が従量課金制なのに対し、シンプルAIは月額固定料金を採用。システム統合用途を中心として、AIモデルの変更による応答の変動を最小化する安定性を優先しています。\n\n特徴としてセキュリティを強調。ISMAP（政府情報システムのためのセキュリティ評価制度）への登録申請を予定しており、国産LLM（大規模言語モデル）の提供も想定。金融機関や自治体など、AIの信頼性が重視される業界での組み込み用途を見据えています。\n\n提供開始は12月10日予定。国内企業が政府規格に準じたAIサービスを本格提供する動きは、公的機関へのAI導入が次の段階に入ったことを示唆しています。",
+    "tags": [
+      "AI",
+      "日本企業",
+      "クラウド",
+      "セキュリティ"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+    "importance": 3,
+    "image_query": "cloud computing interface",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:31.693Z",
+    "publishedAt": "2026-11-30T02:00:49.000Z"
+  },
+  {
+    "slug": "20261130-31",
+    "headline": "パキスタン初の宇宙飛行士、中国宇宙ステーションから帰還",
+    "lead": "パキスタン空軍パイロットMuhammad Zeeshan Ali、ティエンゴンで5日間のミッション成功後に着陸。",
+    "body_markdown": "パキスタン初の宇宙飛行士Muhammad Zeeshan Ali（40歳）が、中国宇宙ステーション「ティエンゴン」への5日間の滞在を終え、2026年11月30日に帰還しました。中国の宇宙船に乗船する初めての外国人となる歴史的快挙です。\n\nAliはティエンゴン上で、中国・パキスタン合同で生命科学と材料科学に焦点を当てた4つの実験に従事。帰還地点は中国北部ドンフェン。\n\n着陸後、Ali は「私の心はティエンゴンの星々に留まった」とコメント。パキスタン・中国の友好関係が「外宇宙より広い」ことを強調しました。\n\nこのミッションはパキスタンの宇宙計画における重要な節目です。中国は過去、パキスタンの衛星打ち上げを支援しており、2028年頃にはパキスタン製ローバーの月面投入も予定されています。同時に中国が2030年の有人月面着陸を視野に、宇宙外交を加速していることも示唆されています。",
+    "tags": [
+      "宇宙",
+      "国際協力",
+      "パキスタン",
+      "中国"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission",
+    "importance": 4,
+    "image_query": "astronaut space station spacecraft",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1759327769172-b6a041f5ed03?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxfHxhc3Ryb25hdXQlMjBzcGFjZSUyMHN0YXRpb24lMjBzcGFjZWNyYWZ0fGVufDF8MHx8fDE3OTYwMzAxOTJ8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Vadim Sadovski",
+      "profileUrl": "https://unsplash.com/@vadimsadovski?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Two spacecraft approach a space station in orbit"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:32.297Z",
+    "publishedAt": "2026-11-30T07:51:28.000Z"
+  },
+  {
+    "slug": "20261130-32",
+    "headline": "パキスタン首相モスクワ訪問、ロシアとの経済関係深化を狙う",
+    "lead": "Shehbaz Sharif首相がプーチンと会談。2030年までの通商目標を年間50億ドルに、ユーラシア経済同盟とのFTA交渉。",
+    "body_markdown": "パキスタンのShehbaz Sharif首相がモスクワを訪問。ロシアとの関係を「単なる写真撮影ではなく、ゲーム・チェンジャーに」と位置付けるなか、3日間の会談が行われています。\n\n経済面での主要目標は野心的です。現在の年間通商額が3億ドルを超える中、2030年までに50億ドルへの引き上げを掲げています。6月2027年までのユーラシア経済同盟との自由貿易協定交渉、高等教育・運輸・メディア協力の協定締結も目指しており、2015年から閉鎖されていたパキスタン製鉄所の復興も議題です。\n\nGeopolitical背景も重要。トランプ政権が対ウクライナ仲介を模索する中、パキスタンは従来の西側制約が緩和されつつあります。一方、モスクワと関係を深めるタリバンとの対話を通じ、パキスタン領内のパキスタン・タリバン勢力への対抗も期待しています。ただし西側制裁下のロシアとの決済メカニズムは依然として課題です。",
+    "tags": [
+      "外交",
+      "経済",
+      "パキスタン",
+      "ロシア"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties",
+    "importance": 3,
+    "image_query": "diplomatic meeting government",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:32.303Z",
+    "publishedAt": "2026-11-30T08:44:22.000Z"
+  },
+  {
+    "slug": "20261130-33",
+    "headline": "夜行性の人、朝型より70%高い早期退職リスク—フィンランド研究",
+    "lead": "12年追跡調査で夜行性は障害年金受給率が大幅高。生物時計の乱れと生活習慣が影響。",
+    "body_markdown": "フィンランドの長期研究が、生まれつきの夜行性が健康寿命に影響することを示唆しました。\n\n1966年生まれのフィンランド人5,679人を対象とした調査では、2012年時点（年齢46歳）で睡眠パターンを測定。その後12年間追跡した結果、男性5.2%、女性8.1%が初めて障害年金を受給しました。夜行性の人はこのリスクが70%高かったのです。\n\n研究チームが指摘する要因は三つ。第一に「生物学的時計の乱れ」—夜行性は遺伝的に強く決定され、社会的な朝型社会との不一致が発生します。第二に「不健康なライフスタイル」。第三に「睡眠の質の低下」です。\n\n重要な限定は、この研究が観察的性質であり、夜行性が**直接的に健康悪化を引き起こすのか**、相関関係なのかは確定していない点。ただし個人の睡眠パターンに寄り添った職場環境設計の必要性は、この結果からも示唆されています。",
+    "tags": [
+      "健康",
+      "睡眠",
+      "研究",
+      "ライフスタイル"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
+    "importance": 3,
+    "image_query": "sleep night circadian rhythm",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:32.305Z",
+    "publishedAt": "2026-11-30T02:54:32.000Z"
+  },
+  {
+    "slug": "20261130-34",
+    "headline": "深海生物、硫黄細菌と共生する「ドラゴンボール」型細胞小器官を発見",
+    "lead": "酸素欠乏環境に適応した新型オルガネラ。神龍ウロコムシが細菌1600個以上を収容。",
+    "body_markdown": "深海に生息する未知の生物の中で、科学者らが驚異的な細胞構造を発見しました。神龍ウロコムシ（Chaetoderma shenloong）内に「ドラコスフェラ」と命名された新型細胞小器官があり、直径10〜15マイクロメートルの球形で20層以上の膜に囲まれています。\n\nこの構造の中には数百から数千の硫黄酸化菌が詰まっており、単一の宿主細胞が平均1,600以上の細菌共生体を収容するという驚異的な密度。宿主は細菌が生成する栄養とエネルギーに依存しています。\n\n環境への適応も秀逸。この生物は海底下数十センチメートルに埋没し、硫化水素に富み酸素がほぼ存在しない環境で生存。多層膜構造が酸素流入を制御し、限定的な酸素供給を効率的に利用している可能性があります。\n\n発見の意義は大きく、ミトコンドリアとクロロプラストの進化と同様に、「新しい細胞小器官がどのように生じるのか」という理解を深める可能性を示唆。地球の極限環境での生命の適応メカニズムを解明する鍵となりうる発見です。",
+    "tags": [
+      "生物学",
+      "深海",
+      "進化",
+      "生態"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+    "importance": 4,
+    "image_query": "deep sea creatures microscope",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1548058279-85e90e927449?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyM3x8ZGVlcCUyMHNlYSUyMGNyZWF0dXJlcyUyMG1pY3Jvc2NvcGV8ZW58MXwwfHx8MTc5NjAzMDE5Mnww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Brendon Stewart",
+      "profileUrl": "https://unsplash.com/@brendonstewart76?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "selective focus photography of brown-and-white sea creature"
+    },
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:32.913Z",
+    "publishedAt": "2026-11-30T02:03:01.000Z"
+  },
+  {
+    "slug": "20261130-35",
+    "headline": "マンタエイ、カリブ海の保護区でも釣り網被害が深刻",
+    "lead": "個体群モニタリングで判明：48個体中52%が釣り具の傷。保護区の実効性に疑問。",
+    "body_markdown": "メキシコのユカタン半島沖でカリブ海マンタエイを追跡する研究プロジェクトが、深刻な傷害率を記録しました。2010〜2022年間に237個体を識別した中、48個体に傷が確認でき、そのうち52%は人間活動が原因。特に釣り網が最大の脅威です。\n\n分析結果によると、48個体中25個体が人間関連の傷を負っており、大半が釣り具との接触が原因。最も重篤な被害は「頭部葉」（マンタが摂食と同調に使う羽状のひれ）への損傷。9個体は片方の葉全体を喪失しており、摂食効率と社会的相互作用の両面で障害が生じている可能性があります。\n\n対策上の課題は、調査対象4サイトのうち2サイトのみが保護区内にあるのに、傷害率に保護と非保護地域との有意な差がないことです。研究チームは包括的なハビタット保護と地域漁師との協調が不可欠と結論。生き残った個体だけを追跡する現在の方法では、被害の真実がさらに深刻である可能性も示唆されています。",
+    "tags": [
+      "環境",
+      "海洋生物",
+      "保全",
+      "漁業"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-11-manta-rays-severe-wounds-reveal.html",
+    "importance": 3,
+    "image_query": "marine life coral reef ocean",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:32.916Z",
+    "publishedAt": "2026-11-30T05:00:02.000Z"
+  },
+  {
+    "slug": "20261130-36",
+    "headline": "Belfort Labs、完全暗号化AI「Bel-0」でプライバシー保護に前進",
+    "lead": "完全準同型暗号を使ったLLM初登場。サーバーがデータを読めないまま計算可能だが、速度が課題。",
+    "body_markdown": "ベルギーの暗号スタートアップBelfort Labsが、ついに実用的な完全暗号化LLMの公開デモ「Bel-0」を展開。完全準同型暗号（FHE）という技術を使い、クラウドサーバーがデータを読むことなく計算を実行できます。\n\n仕組みはシンプルながら革新的。ユーザーが暗号化されたデータをサーバーに送ると、サーバーはそのまま計算を実行し、暗号化された出力を返す。ユーザーだけが自分の鍵で復号できます。Belfort LabsはLlama 3.1をFHE対応に改変しました。\n\n現在の制限は顕著。3日間の公開デモで利用可能ですが、速度が「コミカルなほど遅い」（WIRED評）。機能も限定的。さらに重要な点は、デモではBelfortが共有鍵で暗号を解くことができ、プライバシー保護は完全ではないということです。\n\nしかし計算機科学者Matthew Green は技術的成果と見做し、プライバシー保護型AIの有望な道を示唆していると評価。個人データを預ける形のAI利用が一般化する中、このアプローチの洗練は重要な方向性を示しています。",
+    "tags": [
+      "暗号化",
+      "AI",
+      "プライバシー",
+      "技術"
+    ],
+    "section": "テクノロジー",
+    "source": "WIRED",
+    "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+    "importance": 3,
+    "image_query": "encryption security data privacy",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:32.920Z",
+    "publishedAt": "2026-11-30T07:00:00.000Z"
+  },
+  {
+    "slug": "20261130-37",
+    "headline": "衆院、定数31削減の法案を可決—政治改革が前進",
+    "lead": "自民・維新・国民民主が賛成。比例代表削減が主軸。12月1日本会議へ。",
+    "body_markdown": "衆議院の政治改革に関する特別委員会は2026年11月30日、比例代表議席31削減などを内容とした法案を採決しました。自民党、日本維新の会、国民民主党の3党の賛成多数で可決されました。\n\n法案は単に議席数の削減にとどまらず、複数政党が共同で比例代表候補を申請できる「統一投票方式」の導入も含みます。これまで各党が個別に候補を立ててきた仕組みから、政党間協力を仕組みに組み込む転換です。\n\n自民党は60日ルールを発動しない方針を明言。法案は12月1日の衆議院本会議での通過を目指しています。60日ルール（参議院が2か月以上審議しない場合、自動的に衆議院の決定が国会の決定となるルール）を使わないことで、参議院での審議時間を確保する配慮が見られます。\n\n政治改革の実現は数十年ぶり。定数問題は選挙区の配分がたびたび訴訟になるなど、長年の懸案でした。",
+    "tags": [
+      "政治",
+      "改革",
+      "日本",
+      "選挙"
+    ],
+    "section": "政治",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261130de83764",
+    "importance": 3,
+    "image_query": "parliament government building",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:32.921Z",
+    "publishedAt": "2026-11-30T08:57:00.000Z"
+  },
+  {
+    "slug": "20261130-38",
+    "headline": "スペースX、スターリンク利用報道を「事実ではない」と否定",
+    "lead": "ワシントン・ポストが米軍攻撃でのイラン利用を報道。スペースXが強く反論。",
+    "body_markdown": "スペースXは、自社の衛星インターネット「スターリンク」がイランの米軍攻撃で利用されたとするワシントン・ポストの報道に対し、「明らかに事実ではない」と強く否定しました。\n\nワシントン・ポスト紙の報道は、2月の米イスラエル対イラン戦争勃発後、イランが米軍への攻撃作戦でスターリンク衛星インターネットを使用していたと独占報道。3月1日にクウェート米軍施設が無人機で攻撃され米兵6人が死亡した直後、スペースXが時速160キロ以上で飛行する航空機でのスターリンク利用時に身分照会を義務付けたとされていました。\n\nスペースXの見解では、イラン軍のスターリンク使用を示す証拠は「社内でも、米国防総省からも得ていない」とのこと。攻撃とスターリンク利用の因果関係も確認されていません。\n\nこの論争は、商用衛星通信インフラが軍事紛争で利用される可能性を巡る、今後の政策課題をも浮き彫りにしています。",
+    "tags": [
+      "宇宙",
+      "イラン",
+      "米国",
+      "通信"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261130de83421",
+    "importance": 3,
+    "image_query": "satellite communication space technology",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:32.929Z",
+    "publishedAt": "2026-11-30T05:15:44.000Z"
+  },
+  {
+    "slug": "20261130-39",
+    "headline": "英国、GCSE試験にAI科目を追加—21世紀の教育改革始まる",
+    "lead": "イングランドの教育改革。GCSE試験でAI・データ・ロボティクスが選択可能に。2029年開始。",
+    "body_markdown": "英国イングランドは、児童の教育方針を一新します。首相Andy Burnham が主導する「世代を変える教育改革」では、GCSEの一環としてAI・データ・ロボティクスが選択科目として追加されることが決まりました。\n\n改革の骨子は、既存の「Computing GCSE」をより広範な「新Computing GCSE」に置き換え、デジタルリテラシーと責任ある技術利用、そしてAI・データ・情報スキルを統合したカリキュラムにすること。プログラミング・コンピュータ科学の基礎と、データ・AIの実践スキル、デジタル製品構築を組み合わせます。\n\n職業教育も新設。データ、AI、エンジニアリング、ロボティクスなど複数の職業型GCSE科目が追加されます。\n\n実装タイムラインは段階的。改訂カリキュラムは2027年夏に公表予定で、2028年9月から初等教育で教授開始。GCSEの新科目は2029年9月から段階導入予定です。デジタルメディアリテラシーは英語・計算・市民教育に統合される形で展開されます。\n\n技術的素養を初等教育段階から育成する動きは、英国が知識経済への転換を加速させていることを示唆しています。",
+    "tags": [
+      "教育",
+      "AI",
+      "改革",
+      "英国"
+    ],
+    "section": "政治",
+    "source": "BBC Politics",
+    "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo",
+    "importance": 3,
+    "image_query": "students learning classroom education",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:32.930Z",
+    "publishedAt": "2026-11-30T08:05:57.000Z"
+  },
+  {
+    "slug": "20261130-40",
+    "headline": "イタリア、テニスのデイビスカップ4連覇達成",
+    "lead": "Musetti が全シングル勝利。スペインを制し、1968〜1972年の米国以来の快挙。",
+    "body_markdown": "イタリアはボローニャで開催された2026年デイビスカップ決勝でスペインを破り、歴史的な4連覇を達成しました。1968〜1972年に米国が成し遂げた以来の連覇記録です。\n\nイタリアの立役者はLorenzo Musetti。大会を通じてシングルスで全勝（3勝）を記録。決勝ではRafael Jodar に6-7（4/7）、6-2、6-1で勝利後、パートナーのAndrea Vavassori と組んでダブルスで6-2、7-5でAlcaraz とGranollers を下しました。\n\nMusetti は試合後、「自分を信じることの大切さ、特にスポーツだが人生一般でも、それは超能力になるかもしれない」と語っています。\n\nスペインはCarlos Alcaraz がCobolli に6-2、7-6（7/4）で勝利し決勝を同点に戻しましたが、ダブルスで及びませんでした。Alcaraz は「これは本当に悔しい。ほぼ掴みかけたのに、最後に奪われてしまった」と敗北の悔しさを露わにしています。\n\nイタリアは大会で17連勝を記録。テニスのナショナルチーム競技で、欧州勢が連覇を重ねる時代を迎えています。",
+    "tags": [
+      "スポーツ",
+      "テニス",
+      "国際競技"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win",
+    "importance": 3,
+    "image_query": "tennis match sport competition",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:32.930Z",
+    "publishedAt": "2026-11-30T07:25:09.000Z"
+  },
+  {
+    "slug": "20261130-41",
+    "headline": "Trump系暗号ファンド World Liberty、1億500万ドルプール流動性危機",
+    "lead": "WLFI トークン50%急落。1億500万ドル規模の USD1 ステーブルコイン流動性が枯渇。",
+    "body_markdown": "Trump一族の出資するWorld Liberty Financial の暗号資産ファンドが、深刻な流動性危機に直面しています。WLFIトークンが先週末に50%以上急落し、波及効果が生じました。\n\n影響を受けたのは、Dolomite プラットフォーム上の USD1 ステーブルコイン流動性プール。1億500万ドル規模のプールのうち、日曜時点で引き出し可能残高は10ドル以下に。ブロックチェーン分析企業Bitquery によれば、ほとんどのUSD1がすでに借り手に流出していたのです。\n\nUSD1 ステーブルコインは一時ドルペッグを割り、94セント近くまで下落。その後 99.8セント付近に回復しましたが、信頼性の動揺は明白です。\n\nWorld Liberty は債務を管理するため、保管していたイーサリアムやラップドイーサの一部を売却し、担保ポジション再構成に充てました。初期のトークン売却トリガーは不明ですが、Binanceが騒乱中にWLFIフューチャーズを閉鎖。World Liberty (38% をTrump関連エンティティが所有) の対応が問われています。",
+    "tags": [
+      "暗号資産",
+      "ファイナンス",
+      "リスク管理"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+    "importance": 3,
+    "image_query": "stock market finance trading",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-11-30T09:16:32.931Z",
+    "publishedAt": "2026-11-30T07:27:33.000Z"
+  },
+  {
     "slug": "20261130-01",
     "headline": "ミャンマー軍が民間地域を空爆、市民65人死亡",
     "lead": "ミャンマー軍が対立勢力の活動地域を相次いで空爆、民間人が集まる結婚式会場などが被害を受け、民主派勢力によると市民少なくとも65人が死亡しました。",
