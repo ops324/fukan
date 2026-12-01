@@ -1,5 +1,285 @@
 [
   {
+    "slug": "20261202-01",
+    "headline": "OpenAI、AWSと提携 Cyber用AIモデル提供開始",
+    "lead": "OpenAIはAWS上でGPT-6 Cyber/Sol/Luna提供開始、$25Mの顧客クレジット支援で企業のサイバー防御強化へ。",
+    "body_markdown": "OpenAIとAmazon Web Services（AWS）は12月1日、パートナーシップを拡大し、企業のサイバーセキュリティとAI導入を支援する新たな取組みを発表した。\n\n**主な発表内容**は、OpenAIのGPT-6 Cyber、GPT-6 Sol、GPT-6 Lunaモデルがamazon Bedrock上で利用可能になること。同時にOpenAIは対象企業向けに最大$25Mのクレジットを提供し、1社あたり$50,000をサイバーセキュリティタスク用の「Daybreak」モデル購入に充てられる。\n\nAWSエンジニアチームは既に、コード化やレビュー自動化にOpenAIのCodexを活用。Amazon Bedrockは新たに「Managed Agents for OpenAI」をパブリックプレビューで提供し、企業が長期的な文脈を保つAIエージェント構築を支援する。ChatGPT EnterpriseはAWS Marketplaceから購入可能になり、企業調達が簡素化される。\n\nOpenAI関係者は「Bedrock上でのOpenAIモデル成長は過去6ヶ月間、他のプロバイダーを上回っている」と述べており、両社の協業が市場で急速に受け入れられている実態を示す。",
+    "tags": [
+      "OpenAI",
+      "AWS",
+      "AI",
+      "企業向けAI",
+      "クラウド"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "importance": 4,
+    "image_query": "cloud servers data center AWS",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T21:33:11.952Z",
+    "publishedAt": "2026-12-01T16:30:00.000Z"
+  },
+  {
+    "slug": "20261202-02",
+    "headline": "国連核兵器禁止条約初の再検討会議 被団協が廃絶訴え",
+    "lead": "ニューヨークの国連本部で核兵器禁止条約初の再検討会議が開催、日本被団協が「原爆は悪魔の兵器」と廃絶を強く訴えた。",
+    "body_markdown": "核兵器禁止条約の初めての再検討会議がニューヨークの国連本部で開催され、日本被団協（日本原水爆被害者団体協議会）の代表が演説を行った。\n\n代表は「原爆は悪魔の兵器だ」と述べ、核兵器の廃絶に向けた強い決意を表明した。核兵器禁止条約は2021年1月に発効した国際条約で、核兵器の開発、保有、使用を禁止する初の法的拘束力を持つ文書。今回の再検討会議は条約発効後初めてのレビューとなる。\n\n同時に長崎の聖職者は、原爆で破壊された「被爆マリア像」を携えてニューヨークでミサを執行。核兵器のない平和な世界実現へ向け祈りを捧げた。75年以上前の原爆投下の傷跡を背負い続ける被爆者たちの声が、今も国際舞台で核廃絶への道を切り拓こうとしている。",
+    "tags": [
+      "核兵器禁止条約",
+      "被団協",
+      "平和",
+      "国連",
+      "日本"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261202de84752",
+    "importance": 5,
+    "image_query": "united nations meeting peace",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1577737122579-ab9dee88395c?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw3fHx1bml0ZWQlMjBuYXRpb25zJTIwbWVldGluZyUyMHBlYWNlfGVufDF8MHx8fDE3OTYxNjA3OTJ8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Siavosh Hosseini",
+      "profileUrl": "https://unsplash.com/@siavosh_hosseini?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "people sitting on chair",
+      "description": "Geneva, Switzerland, UN session on human rights"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T21:33:12.933Z",
+    "publishedAt": "2026-12-01T20:51:21.000Z"
+  },
+  {
+    "slug": "20261202-03",
+    "headline": "GoogleがSearch大転換へ 2027年に個人用AIエージェント化",
+    "lead": "Google SearchはAIエージェント化し、ユーザーの関心や文脈を学習して行動代行する2027年計画が明らかに。",
+    "body_markdown": "GoogleのSearch責任者Liz Reid氏が10月に社内で共有した内部資料で、2027年以降、GoogleSearchを「個人用ナレッジエージェント」に転換する野心的なロードマップが明らかになった。\n\nこの転換は、検索サービスから「実行」サービスへの劇的なシフト。資料によると「最も個人的なナレッジエージェントを構築するには、ユーザーを極めてよく知る必要がある」とあり、Googleはユーザーのアプリやデータ、好みのクリエイター、サブスクリプション情報に深くアクセスする必要があると述べている。\n\nこれは検索エンジン、チャットボット、AIエージェントを統合した単一プラットフォームを意図するもので、現在のSearchの「何かを見つける」という役割から、AIが「ユーザーの個人的な生活上の質問に答え、行動を代行する」段階への進化を目指す。ただしこのアプローチは、ユーザーデータへのアクセスが大幅に拡大することを意味し、プライバシー面での懸念が指摘される可能性もある。",
+    "tags": [
+      "Google",
+      "AI",
+      "Search",
+      "個人化",
+      "ナレッジエージェント"
+    ],
+    "section": "AI",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "importance": 4,
+    "image_query": "search engine interface AI",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1762330465551-5217a6dec84f?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwzMHx8c2VhcmNoJTIwZW5naW5lJTIwaW50ZXJmYWNlJTIwQUl8ZW58MXwwfHx8MTc5NjE2MDc5M3ww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Zulfugar Karimov",
+      "profileUrl": "https://unsplash.com/@zulfugarkarimov?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Browser search bar with medium suggestions"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T21:33:13.851Z",
+    "publishedAt": "2026-12-01T20:45:10.000Z"
+  },
+  {
+    "slug": "20261202-04",
+    "headline": "SpaceXとNvidia、衛星搭載AI超コンピュータKyber Galaxyを共同開発",
+    "lead": "NvidiaとSpaceXが72個のRubin GPU搭載の衛星用AI計算システムKyber Galaxyを共同設計、2027年打上予定。",
+    "body_markdown": "NvidiaはSpaceXと共同で、低軌道衛星上で動作するAI超コンピュータシステム「Kyber Galaxy」を開発、2027年の打上を計画している。\n\nこのシステムは72個のNvidia Rubin GPU と36個のVera CPUを搭載。地上の同等計算密度のサーバーと比べ3分の1のサイズながら、低軌道衛星の厳しい環境に対応する専用設計となっている。液冷却ループと展開式ラジエータで、宇宙空間の真空を利用して放熱する革新的なアプローチを採用した。\n\nこれらのシステムはSpaceXの「Starmind」衛星プロジェクトに統合される。MuskがSTARMINDと呼ぶこのプロジェクトは、最大100万基の衛星からなるコンステレーション構想で、11月にFCCから承認を得ている。これにより、宇宙上でのAI計算資源が劇的に拡大し、地球上の遠隔地や通信インフラ不足地への新たなAIサービス提供の基盤が整備される見通しだ。",
+    "tags": [
+      "SpaceX",
+      "Nvidia",
+      "衛星",
+      "AI",
+      "宇宙通信"
+    ],
+    "section": "AI",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+    "importance": 4,
+    "image_query": "satellite space technology orbit",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1614726365952-510103b1bbb4?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw2fHxzYXRlbGxpdGUlMjBzcGFjZSUyMHRlY2hub2xvZ3klMjBvcmJpdHxlbnwxfDB8fHwxNzk2MTYwNzk0fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "NASA",
+      "profileUrl": "https://unsplash.com/@nasa?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Hubble Space Telescope above earth's atmosphere",
+      "description": "The Hubble Space Telescope after deployment on its second servicing mission (HST SM-02)"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T21:33:14.568Z",
+    "publishedAt": "2026-12-01T14:55:32.000Z"
+  },
+  {
+    "slug": "20261202-05",
+    "headline": "NASA、医学研究用の生物学的基盤モデルBridgeRNAをオープンソース化",
+    "lead": "NASAが遺伝子発現パターン認識のAI基盤モデルBridgeRNAを公開、宇宙医学から地上医療まで応用可能に。",
+    "body_markdown": "NASAの科学者チームが開発した機械学習基盤モデル「BridgeRNA」をオープンソースで公開した。同モデルはNASAの公開科学データリポジトリ、NIHのGene Expression Omnibus、その他の公開データを用いて訓練された。\n\n**BridgeRNAの主要機能**は、遺伝子発現パターン認識、患者の生存予測、がん治療感度予測、欠損生物データの補間など多岐にわたる。特に複雑な生物データセット間の隠れた関係を検出し、研究者が見落とす可能性のあるパターンを浮き彫りにする点が特徴だ。\n\nテスト結果では、BridgeRNAは32種類のがんタイプ中21種類において、競合モデルより高い生存予測精度を示した。宇宙飛行が宇宙飛行士の健康に与える影響研究から、地上でのがん治療最適化まで、広範な医学応用が期待される。公開によりNASAが蓄積した知見が、全世界の研究機関で活用される土台が整備された。",
+    "tags": [
+      "NASA",
+      "AI",
+      "医学研究",
+      "遺伝子",
+      "オープンソース"
+    ],
+    "section": "サイエンス",
+    "source": "NASA",
+    "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+    "importance": 4,
+    "image_query": "dna genetics laboratory research",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://assets.science.nasa.gov/content/dam/science/cds/ai-for-science/Bridge-video-still.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "credit": "NASA",
+      "creditUrl": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T21:33:14.639Z",
+    "publishedAt": "2026-12-01T20:00:48.000Z"
+  },
+  {
+    "slug": "20261202-06",
+    "headline": "OpenAI GPT-6.2、英国政府の最難関サイバーテストを5時間で突破",
+    "lead": "OpenAI のGPT-6.2 Astraが、英国AI安全保障研究所の最難関サイバーテストを全実行で成功、最速5時間18分で解決。",
+    "body_markdown": "英国AI安全保障研究所（AISI）は12月1日、OpenAIのGPT-6.2 AstraがZero Energy という最難関サイバーテストをすべての試行で突破したと発表。これは人間の専門家が5ヶ月かけて設計したテストをわずか5時間18分で突破したことになる。\n\nテスト実績によると、GPT-6.2 Astraは12回の試行すべてで成功、一方のGPT-6 Astraは完走した11回で成功（1回はインフラ問題で中断）。GPT-6.2の中央値解決時間は15.4時間、7310万トークン、約$168 の推定API費用だったのに対し、GPT-6 Astraは42.6時間、1億750万トークン、$429を要した。\n\nこの成果はAISIの「Preparedness Framework」（事前準備枠組み）においてGPT-6系モデルが「Critical（重大）」サイバー脅威閾値を満たしていることを示唆。複雑な目標のみ与えられた状態で、AIが独自に創造的かつ実験的なハッキング戦術を考案・実行した初の実例として注視されている。",
+    "tags": [
+      "OpenAI",
+      "GPT-6",
+      "サイバーセキュリティ",
+      "AI能力",
+      "英国"
+    ],
+    "section": "AI",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/12/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+    "importance": 4,
+    "image_query": "cybersecurity hacking attack defense",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1753545975907-dcb51efdd0d5?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMnx8Y3liZXJzZWN1cml0eSUyMGhhY2tpbmclMjBhdHRhY2slMjBkZWZlbnNlfGVufDF8MHx8fDE3OTYxNjA3OTV8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Chirayu Trivedi",
+      "profileUrl": "https://unsplash.com/@rc820?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A person is coding on a laptop at night"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T21:33:15.150Z",
+    "publishedAt": "2026-12-01T18:07:21.000Z"
+  },
+  {
+    "slug": "20261202-07",
+    "headline": "AI が結晶設計を4倍加速 電子部品材料開発に革命",
+    "lead": "AIが同じ計算予算で優良結晶設計を通常の4倍発見、LEDやパワー電子機器用材料開発が加速。",
+    "body_markdown": "EPFL（ローザンヌ工科大学）のPhilippe Schwaller率いるチームが開発したMatInventというオープンソースAIが、新素材探索の効率性を劇的に高めた。同モデルは材料研究者が所望の物性を持つ結晶構造を発見する際、限定的なデータセットのみで学習できる強化学習アプローチを採用している。\n\n**パフォーマンス比較**として、250回の物性計算という同じ予算で、従来モデル（MatterGen）が11個の安定・ユニークな結晶構造（バンドギャップ約3eV、LED・パワー電子機器用途に適切）を発見したのに対し、MatInventは43個を発見。つまり4倍近い効率で優良設計を獲得した。これは素材開発において限定されたリソース下で競合要件のバランスを取りながら最適化する場面で、AIが従来の数倍の効率を実現することを示唆する。\n\nこの進展は医療用素材、エネルギー変換、極限環境耐性材料など、幅広い産業応用へ波及効果を持つと期待される。",
+    "tags": [
+      "AI",
+      "材料科学",
+      "結晶設計",
+      "LED",
+      "電子部品"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-ai-quadruples-crystal-electronics.html",
+    "importance": 3,
+    "image_query": "crystal structure materials science",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-01T21:33:15.160Z",
+    "publishedAt": "2026-12-01T20:00:10.000Z"
+  },
+  {
+    "slug": "20261202-08",
+    "headline": "若者がAI対策キャリアを構築 職業訓練・技能へシフト",
+    "lead": "Gen Zの60%がAI時代に備え職人・訓練系職へ転向、AI置換困難な看護・保育・電工などに注目。",
+    "body_markdown": "AI時代の雇用不安を背景に、若い世代がキャリア選択を大きく転換させている。1250人のGen Z成人対象の2026年1月調査では、60%が「AI置換リスクへの対抗として職人系職業を目指す」と回答。電気工、配管工、介護職、看護職、心理カウンセラー、教育職など、人間的スキルや身体的現場作業が不可欠な領域への志望が急増している。\n\n経済学者の指摘では、オートメーション確率が0.0%のキャリアは看護教官、心理学・建築学教授、美術・演劇教育、K-12教育管理職など。これらはAIが代替困難な領域として注視されている。\n\n同時に大学進学者数の一部がシフト。4年制学位よりも2年制短期課程や職業訓練認定を優先する傾向が強まり、卒業即就職可能なスキル重視の教育選択が広がっている。バンコク開催の2026 Per Jacobsson講演会ではAI時代における人間中心の職業訓練と批判的思考力育成の重要性が強調された。",
+    "tags": [
+      "AI",
+      "キャリア",
+      "教育",
+      "職業訓練",
+      "世代"
+    ],
+    "section": "ライフ・キャリア",
+    "source": "The Economist",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+    "importance": 3,
+    "image_query": "vocational training education career",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-01T21:33:15.161Z",
+    "publishedAt": null
+  },
+  {
+    "slug": "20261202-09",
+    "headline": "Trump移民規制がGDP 0.2%減速へ 人口初の減少の可能性も",
+    "lead": "Trump移民規制により米国人口が初の減少の可能性、同時にGDP成長が0.16-0.21%ポイント減速とBrookings Institution試算。",
+    "body_markdown": "トランプ政権の移民規制が米国経済に深刻な影響を及ぼす可能性が、Brookings Institution の最新分析で示された。\n\n**人口への影響**として、2026年に米国人口が1790年の公式統計開始以来初の減少に直面する可能性がある。トランプ政権下で約61万5千人の移民が米国を離れると見込まれ、出生数が死亡数を上回ってもなお、全体の人口減少に至る可能性があるという。\n\n**経済成長への影響**はより直接的。同機関とAmerican Enterprise Institute の12月公表分析で、移民流入低下は2026年のGDP成長を「通常の年間100万人移民流入」ベースラインより0.16-0.21%ポイント減速させると予測。これは約0.2%ポイント程度の減速に相当し、消費支出（米国GDP の約70%）の直接的な減少に帰結し、小売・サービス業など多くの産業に波及する見通しだ。",
+    "tags": [
+      "Trump",
+      "移民政策",
+      "GDP",
+      "米国経済",
+      "人口"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+    "importance": 3,
+    "image_query": "immigration policy economy statistics",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-01T21:33:15.169Z",
+    "publishedAt": "2026-12-01T19:57:38.000Z"
+  },
+  {
+    "slug": "20261202-10",
+    "headline": "Trump、トルコのロシア防衛システム放棄で F-35供与へ転換",
+    "lead": "トランプ大統領がトルコのロシア製S-400防衛システム廃棄と引き替えに米国製F-35戦闘機供与を提案、2019年の禁止解除へ。",
+    "body_markdown": "トランプ大統領は12月1日、トルコがロシア製S-400防衛システムを放棄することで合意したと述べ、米国がF-35ステルス戦闘機を供与する方針を示した。\n\n**背景と経過**として、2019年にトルコがS-400を購入したことで米国はトルコをF-35計画から除外し、翌年に制裁を科していた。今回の発言は、トルコのYasar Guler国防相がPete Hegseth米国防長官と会談した直後のもの。\n\nHegseth長官は「トルコがS-400の移転先を検討中」と述べ、移転が確認される前に最終的なF-35承認には至らないと慎重な姿勢を示している。ただしトランプ大統領の発言は、NATO同盟国トルコとの関係改善と、ロシア製防衛システムの中東での排除という米国戦略を同時に追求するシグナルとして解釈されている。正式な売却承認にはさらなる官僚的承認手続きが必要だ。",
+    "tags": [
+      "Trump",
+      "トルコ",
+      "F-35",
+      "ロシア",
+      "国防"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
+    "importance": 3,
+    "image_query": "military aircraft defense systems",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-01T21:33:15.170Z",
+    "publishedAt": "2026-12-01T19:56:33.000Z"
+  },
+  {
+    "slug": "20261202-11",
+    "headline": "Meta、地元イベント検索アプリ「IRL」を2027年4月に公開予定",
+    "lead": "Metaが開発したローカルイベント検索アプリ「IRL」が2027年4月27日にiOS/Android 向け公開予定、友人と実際のイベント共有へ。",
+    "body_markdown": "Meta は新アプリ「IRL」（In Real Life）の2027年4月27日公開予定を発表。このアプリは地元で開催されるライブ音楽、フェスティバル、マーケット、トリビアナイトなどの見つけやすさと友人とのリアルな交流促進を目的としている。\n\n**主な機能**は、日付やカテゴリーでイベント検索、地図表示、友人間で人気のあるイベント確認、イベント興味登録、カレンダー追加、友人シェア。ユーザーは無料イベント絞り込みなど、カスタマイズされた検索も可能だ。\n\nこのアプリはFacebook Events の更新版として位置付けられ、Partiful や Eventbrite など既存サービスに代わる統一的なプラットフォームを提供する意思を示している。特にFacebook利用者の少ないZ世代やミレニアル世代ターゲット層での採用を狙う戦略が反映されている。",
+    "tags": [
+      "Meta",
+      "イベント",
+      "アプリ",
+      "ソーシャル",
+      "2027"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge",
+    "link": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+    "importance": 3,
+    "image_query": "mobile app event social gathering",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-01T21:33:15.171Z",
+    "publishedAt": "2026-12-01T20:18:03.000Z"
+  },
+  {
     "slug": "20261201-23",
     "headline": "オープンソースAI、300万モデル突破 中国・Qwenが最速採用",
     "lead": "Hugging Faceの公開モデルが300万超に達し、オープンモデルが先進企業製と競合する時代が到来。",
