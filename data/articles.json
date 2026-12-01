@@ -1,5 +1,496 @@
 [
   {
+    "slug": "20261201-23",
+    "headline": "オープンソースAI、300万モデル突破 中国・Qwenが最速採用",
+    "lead": "Hugging Faceの公開モデルが300万超に達し、オープンモデルが先進企業製と競合する時代が到来。",
+    "body_markdown": "AI業界の民主化が加速している。Hugging Faceの2026年秋レポートによると、同プラットフォームの公開モデル数は300万を超え、データセット100万件、開発環境150万件に達した。この10カ月間だけで200万のリポジトリが追加されたという。\n\n注目は、中国製モデルの台頭だ。Qwenの最新版「Qwen3.8-27B」は公開初月で1万3000以上の「いいね」を獲得し、過去最速の採用ペースを記録。オープンソースモデルは先進企業の最先端システムに比べ、わずか2～5カ月の遅れながら、コストは約10分の1で動作するようになった。\n\nコーディングタスクでは、GLM-5.3やKimi K3が約69%のソフトウェアエンジニアリング課題を解決でき、閉鎖型システムと遜色ない性能を発揮している。同時に、ロボティクスデータセットが40位から2位に急上昇し、科学系データセットは前年比4倍に増加。フランス・スイス・韓国など政府主導型のモデル開発も活発化し、オープンソースAIの地政学的な重要性が高まっている。",
+    "tags": [
+      "AI",
+      "オープンソース",
+      "中国テック"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "importance": 5,
+    "image_query": "open source code repository github",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:02.684Z",
+    "publishedAt": "2026-11-30T22:15:02.000Z"
+  },
+  {
+    "slug": "20261201-24",
+    "headline": "日本の書道、ユネスコ無形文化遺産に登録決定",
+    "lead": "筆と墨による日本の伝統的書道がユネスコ無形文化遺産として正式認定され、世界文化遺産の地位を獲得。",
+    "body_markdown": "ユネスコの政府間委員会が12月1日、日本の「書道」を無形文化遺産に登録することを決定した。筆や墨、硯を使い、伝統的な筆遣いや技法で漢字や仮名を手書きする日本の書道が、国際的に文化的価値を認められた形となる。\n\n無形文化遺産への登録は、文化的実践と知識体系の継続性を示す重要な指標として機能する。書道は単なる美術技法ではなく、東アジアの文字文化と美学の結晶であり、日本の教育・精神文化に根ざした伝統である。登録により、ユネスコが認定する文化遺産として世界的認知度が高まり、後進世代への継承促進や国際交流の強化が期待される。",
+    "tags": [
+      "日本文化",
+      "ユネスコ",
+      "伝統芸能"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261201de84167",
+    "importance": 5,
+    "image_query": "Japanese calligraphy brush ink art",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1786244657075-43266f4fd289?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMXx8SmFwYW5lc2UlMjBjYWxsaWdyYXBoeSUyMGJydXNoJTIwaW5rJTIwYXJ0fGVufDF8MHx8fDE3OTYxMTY3NDN8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Ahmet Yüksek ✪",
+      "profileUrl": "https://unsplash.com/@ahmetyuksek?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "An elderly person writing calligraphy with a brush on paper at a desk",
+      "description": "Elderly Man Painting Traditional Calligraphy with Brush"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:03.793Z",
+    "publishedAt": "2026-12-01T08:56:10.000Z"
+  },
+  {
+    "slug": "20261201-25",
+    "headline": "OpenAIのNetomi、エージェント型デジタル体験で顧客関係を再構築",
+    "lead": "Netomiが東OpenAIの推論を活用した自律エージェント型プラットフォームで、企業の顧客体験全体をリアルタイム最適化。",
+    "body_markdown": "スタートアップのNetomiは、OpenAIの最新AI技術を使用した「Agentic Digital Experience（ADX）Studio」を発表した。従来のチャットボット型対話ではなく、企業のウェブサイト・アプリ全体を統合された知能システムとして機能させる新アプローチだ。\n\nADXスタジオは、顧客データの流れを連続的に処理し、マーケティング・商取引・サービスの複数の目標をリアルタイムで調整する。複雑な世界モデル（数百万の商品・コンテンツ・ポリシー）を事前に構築しながら、顧客訪問時に何が変わったかに焦点を絞った推論を行う「プライミング推論」を実装。企業の複数部門の目標競合を自動仲裁し、個々の顧客に対して動的にコンテンツやオファーを調整する。",
+    "tags": [
+      "OpenAI",
+      "AI",
+      "エージェント"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/netomi-2026",
+    "importance": 4,
+    "image_query": "digital experience customer platform interface",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:03.971Z",
+    "publishedAt": "2026-11-30T08:00:00.000Z"
+  },
+  {
+    "slug": "20261201-26",
+    "headline": "小規模企業向けAIアシスタント「dot」がサイバーセキュリティ業務を支援",
+    "lead": "OpenAI製AIアシスタント「dot」が、ミシガンの小規模セキュリティ企業の業務管理と製品開発を並行実行を可能に。",
+    "body_markdown": "デトロイトのサイバーセキュリティ企業・Smart Biz iTは、ChatGPTと自律エージェント型AI「dot」を活用して、クライアント業務と自社製品「SecuriNav」の同時開発に成功している。\n\n創業者のShawn Thorntonは、AI名「Alfred」を「チーフ・オブ・スタッフ」として活用。Alfredは複数クライアントの業務スケジュール、フォローアップ、イシュー追跡を集約し、Shawnが経営判断に集中できる環境を構築している。同社はChatGPTでセキュリティアーキテクチャ設計・コントロール検証・トラブルシューティングを実行。重要なのは、AIが「ノイズをフィルタリングし、本当に必要な事項だけを提示する」という点で、小規模チームが大規模クライアントポートフォリオを管理できるようになった。",
+    "tags": [
+      "AI",
+      "サイバーセキュリティ",
+      "スタートアップ"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "importance": 4,
+    "image_query": "cybersecurity AI automation",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:04.058Z",
+    "publishedAt": "2026-11-30T00:00:00.000Z"
+  },
+  {
+    "slug": "20261201-27",
+    "headline": "ウォルター・アイザックソン、AI時代の創造性は「協調型」と指摘",
+    "lead": "『スティーブ・ジョブズ』著者のアイザックソンがGoogleと対談し、歴史のイノベーション事例からAI時代の人間的思考の価値を論説。",
+    "body_markdown": "伝記作家のウォルター・アイザックソンがGoogleと開催した対話シリーズで、AI時代における創造性の本質について論述している。アイザックソンは「歴史上の大革新はチームスポーツだった」と指摘し、レオナルド・ダ・ヴィンチ、ベンジャミン・フランクリン、エイダ・ラブレスら過去の革新者から得られる教訓を提示。\n\n重要な主張は「情報がポケットに入っている時代だからこそ、好奇心と人間的判断がかつてないほど重要になる」というもの。AIが情報へのアクセスを民主化した今、差別化の軸は情報量ではなく、異分野を組み合わせる洞察力、倫理的判断、共感力といった本質的に人間的な能力へシフトしていく。歴史的な創造的プロセスの分析から、AI補助の時代にも「人間のチームワーク」こそが革新の源泉であることを強調している。",
+    "tags": [
+      "AI",
+      "創造性",
+      "イノベーション"
+    ],
+    "section": "AI",
+    "source": "Google AI",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+    "importance": 4,
+    "image_query": "innovation creativity teamwork",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-1440x810.jpg",
+      "credit": "Google",
+      "creditUrl": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:04.505Z",
+    "publishedAt": "2026-11-19T17:00:00.000Z"
+  },
+  {
+    "slug": "20261201-28",
+    "headline": "AI生成コードの信頼性、自動検証ツールで確保へ",
+    "lead": "Stack Overflowのポッドキャストがコード生成AI時代の品質保証戦略を討論、AIによるバグの検出にはより多くのAIが必要と指摘。",
+    "body_markdown": "AI生成コードの時代、開発チームの直面する課題は「自分たちが書いていないコードをどう信頼するか」という根本的な問題だ。Stack Overflowのエピソードではこの課題について複数の企業が対策を紹介している。\n\nMomentice、Qodo、Zeropesなどの企業は、カスタム検証システム（ソフトウェアファクトリ）、文脈認識型のコード審査、AI駆動型のQAプラットフォームを提供。最も注目すべき指摘は「AI生成バグ対策にはより多くのAIが必要」という一見矛盾したアプローチだ。つまり、単なる人手レビューでは生成コード特有の脆弱性に対応しきれず、AI検証システムが継続的な品質監視の必須要件になることを示唆している。",
+    "tags": [
+      "AI",
+      "ソフトウェア開発",
+      "品質保証"
+    ],
+    "section": "テクノロジー",
+    "source": "Stack Overflow",
+    "link": "https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/",
+    "importance": 4,
+    "image_query": "code review debugging screen",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1523437113738-bbd3cc89fb19?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw2fHxjb2RlJTIwcmV2aWV3JTIwZGVidWdnaW5nJTIwc2NyZWVufGVufDF8MHx8fDE3OTYxMTY3NDV8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Pankaj Patel",
+      "profileUrl": "https://unsplash.com/@pankajpatel?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "programming language",
+      "description": "Well, I took this photo for a post. Though after retouching the photo, found out that it gives a nice feeling of programming even though it is just CSS."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:05.113Z",
+    "publishedAt": "2026-12-01T08:40:00.000Z"
+  },
+  {
+    "slug": "20261201-29",
+    "headline": "日立のHMAX、製造業のAI統合で検索時間を月14時間削減",
+    "lead": "日立がAIと構造化データ統合プラットフォーム「HMAX」で製造業の意思決定を高度化、工程削減率は約50パーセント。",
+    "body_markdown": "日立製作所が新プラットフォーム「設計製造ナレッジプラットフォーム」を提供開始。部門ごとに分散した製造知識を統合オントロジーと生成AIで一元管理し、企業全体の意思決定を高度化させる仕組みだ。\n\nHMAXは「データファブリック」を通じて社内のあらゆるデータソース（生産計画、部品管理、故障分析、過去実績）をリアルタイム接続。生成AIと機械学習でこれらの関連性を複雑に分析し、AIエージェントが複数ビジネスドメイン間の意思決定を自動調整する。従来は関連キーワード検索でしか対応できなかった課題が、相互関連する情報の統合理解を通じて解決される。\n\n日立ハイテクでの実証では、企画・設計サイクルが約14週間短縮、無駄な調達コストが10パーセント削減、計画外ダウンタイム費用は50パーセント減。2027年の「Inspire 2027」戦略推進の一環として、複雑な運用データを管理する企業向けの重要ツールとなる。",
+    "tags": [
+      "AI",
+      "製造業",
+      "日本企業"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+    "importance": 4,
+    "image_query": "manufacturing plant AI automation",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1767966787868-2db51cb84de5?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw1fHxtYW51ZmFjdHVyaW5nJTIwcGxhbnQlMjBBSSUyMGF1dG9tYXRpb258ZW58MXwwfHx8MTc5NjExNjc0NXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Enchanted Tools",
+      "profileUrl": "https://unsplash.com/@enchantedtools?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Man in cafe interacts with a yellow robot",
+      "description": "Meet the Mirokaï — humanoid robots designed to assist, engage, and inspire. Blending utility with wonder, they bring AI to life through seamless interactions, making everyday moments more magical and meaningful."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:05.614Z",
+    "publishedAt": "2026-12-01T07:00:00.000Z"
+  },
+  {
+    "slug": "20261201-30",
+    "headline": "SpaceX AI子会社、コーディングツール「Cursor」を「Grok Build」へリブランド",
+    "lead": "SpaceXSIが買収したCursorを「Grok Build」に改称、全面書き直しで複数エージェントの並行実行に対応。",
+    "body_markdown": "SpaceX Super Intelligence（SpaceXSI）は11月30日、AIコーディングツール「Cursor」を「Grok Build」に改称することを発表した。SpaceXが8月に買収したツールをブランド統合した決定で、実装面でも大規模な改善が加えられている。\n\nデスクトップアプリケーションのウィンドウコードを「イチから書き直した」ことで、ロード時間短縮・メモリ使用量削減・レスポンス改善を実現。最大の進化は「数十～数百のエージェントを並行実行できる」ようになった点だ。\n\n新機能には共有開発プロジェクト、アプリデプロイ・ホスティング、Agents SDK、コンピュータ操作機能、SSH経由のリモートエージェント管理が含まれる。ターミナル版（Grok Build TUI）はAnthropicとGoogleなど第三者のAIモデルに対応。複数ベンダーのAI活用を視野に、開発環境の柔軟性が格段に向上した。",
+    "tags": [
+      "AI",
+      "ソフトウェア開発",
+      "SpaceX"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
+    "importance": 4,
+    "image_query": "code editor programming interface screen",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1607743386760-88ac62b89b8a?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMHx8Y29kZSUyMGVkaXRvciUyMHByb2dyYW1taW5nJTIwaW50ZXJmYWNlJTIwc2NyZWVufGVufDF8MHx8fDE3OTYxMTY3NDZ8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "David Schultz",
+      "profileUrl": "https://unsplash.com/@davidschultz?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Three computer monitors displaying code and music software in a dark room"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:06.241Z",
+    "publishedAt": "2026-12-01T02:24:24.000Z"
+  },
+  {
+    "slug": "20261201-31",
+    "headline": "Google、検索履歴からAI学習利用を除外可能に「保存と学習の分離」実現",
+    "lead": "Googleが検索履歴の保存を維持しながら生成AI学習への利用拒否オプションを提供、プライバシーコントロールを強化。",
+    "body_markdown": "Googleは11月30日、検索履歴とGoogle マップ・ショッピング利用履歴について、**履歴保存を維持したまま生成AIモデルのトレーニング利用だけを拒否できる新設定**を追加することを発表した。これまでは履歴保存を完全に無効化する選択肢のみだったため、プライバシーと利便性のトレードオフが発生していた。\n\n新設定はユーザーのGoogle アカウント設定ページ「検索サービス履歴設定」から利用可能。今後数カ月かけて段階的に世界展開される。電子フロンティア財団（EFF）など複数のプライバシー擁護団体からの指摘を受けた対応で、AIモデル学習への個別データ利用を透明化し、ユーザー側で拒否できる体制を整備した。",
+    "tags": [
+      "AI",
+      "プライバシー",
+      "Google"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
+    "importance": 4,
+    "image_query": "privacy data protection settings",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1758983308742-f4ba1f8c8cb4?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMHx8cHJpdmFjeSUyMGRhdGElMjBwcm90ZWN0aW9uJTIwc2V0dGluZ3N8ZW58MXwwfHx8MTc5NjExNjc0N3ww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Smartupworld",
+      "profileUrl": "https://unsplash.com/@smartupworld?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Facebook profile lock screen on a smartphone"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:07.167Z",
+    "publishedAt": "2026-11-30T22:52:34.000Z"
+  },
+  {
+    "slug": "20261201-32",
+    "headline": "Anthropic、次世代暗号標準に理論脆弱性を発見「即座の脅威なし」",
+    "lead": "Anthropicが米国標準化暗号ML-KEM・ML-DSAの理論的脆弱性を発見、ただし現実的攻撃はコスト困難と判定。",
+    "body_markdown": "Anthropicが11月30日、次世代暗号標準に関する重要な研究成果を発表した。同社のAIモデルClaudeが、米国の post-quantum 暗号化標準「ML-KEM」（Module-Lattice-Based Key-Encapsulation Mechanism）と「ML-DSA」（Module-Lattice-Based Digital Signature Algorithm）に対し、既知の手法より効率的に解く「理論的量子アルゴリズム」を発見したというもの。\n\nただし脅威度は低い。セキュリティ専門家のベン・ムーディーは「この手法は現在の設定下では2つの標準に対して計算コスト的に非現実的」と評価。外部の暗号学者と米国政府に事前共有した結果、同じく「現実的でない」と判定された。Anthropicは責任ある情報開示を遵守し、公開前に外部検証を通じて、パニック防止と技術コミュニティへの適切な情報提供を両立させた形だ。次世代暗号標準は完全ではないが、当面のセキュリティ確保は十分と結論付けられている。",
+    "tags": [
+      "AI",
+      "サイバーセキュリティ",
+      "暗号化"
+    ],
+    "section": "AI",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+    "importance": 4,
+    "image_query": "cryptography encryption security code",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1666071083408-a7acb1a87e5f?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwzfHxjcnlwdG9ncmFwaHklMjBlbmNyeXB0aW9uJTIwc2VjdXJpdHklMjBjb2RlfGVufDF8MHx8fDE3OTYxMTY3NDd8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Joshua Hoehne",
+      "profileUrl": "https://unsplash.com/@joshua_hoehne?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a yellow and black background"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:07.811Z",
+    "publishedAt": "2026-12-01T08:30:14.000Z"
+  },
+  {
+    "slug": "20261201-33",
+    "headline": "韓国輸出、半導体が265パーセント急増「AI基盤ブーム」が牽引",
+    "lead": "韓国11月の輸出が前年比2倍超に、半導体出荷が265パーセント急増してAI投資の恩恵を反映。",
+    "body_markdown": "韓国の輸出が11月に前年同月比2倍以上に増加した。最大の牽引役は半導体だ。同月の半導体輸出は265パーセント急増し、62億9800万ドルを記録。これはこの月の全輸出の半分以上を占めている。\n\nデータセンター向けの高帯域幅メモリ（HBM）と企業用SSDが価格を維持できたことが背景。AI基盤需要の拡大がメモリチップ価格を支えたため、従来の値下げ圧力を逃れることができた。半導体以外の産業へも波及効果が生じており、電気機器輸出が53パーセント増、鋼材が22.8パーセント増、機械が10.1パーセント増加。\n\n更に、対中国・対米国輸出が各々150パーセント以上増加するなど、主要市場への販売が好調。李在明大統領は2027年の半導体投資を大幅増加させる方針を表明し、韓国がAI時代のグローバルサプライチェーンで戦略的地位を強化する意図を示している。",
+    "tags": [
+      "半導体",
+      "経済",
+      "韓国"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+    "importance": 4,
+    "image_query": "semiconductor chip production factory",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1730705788367-dbd288c40ee7?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMXx8c2VtaWNvbmR1Y3RvciUyMGNoaXAlMjBwcm9kdWN0aW9uJTIwZmFjdG9yeXxlbnwxfDB8fHwxNzk2MTE2NzQ4fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "RPWORLD",
+      "profileUrl": "https://unsplash.com/@rpworld?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A factory filled with lots of machines and machinery",
+      "description": "The injection molding process is the most common, most important and economical process for the mass production of plastics, especially high performance engineering plastics. We offer rapid tooling (prototype tooling), trial tooling ( bridge tooling ), hardened tooling, low volume production, high-volume production (mass production) and on-demand production."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:08.294Z",
+    "publishedAt": "2026-12-01T08:27:32.000Z"
+  },
+  {
+    "slug": "20261201-34",
+    "headline": "金正恩、習近平の国賓招待で北京到着 米国との対話背景に",
+    "lead": "北朝鮮の金正恩総書記が習近平国家主席の招きで中国を公式訪問、トランプとの会談意欲を背景に地政学的調整進行中。",
+    "body_markdown": "北朝鮮の金正恩総書記が12月1日、習近平国家主席の招きで国賓として北京に到着した。同総書記の中国公式訪問は数年ぶりとなる。滞在中は首脳会談のほか、高級級の外交会議が予定されている。\n\nこの訪問の地政学的背景は複雑だ。トランプ大統領は金正恩との会談に強い意欲を示しており、北朝鮮・米国間の外交チャネルが一部開かれている状況にある。金正恩の中国訪問は、朝鮮半島をめぐる米国・中国間の影響力競争のなかで、自国の戦略的地位を確保する動きと解釈される。習近平が国賓待遇を提供することで、中国の北朝鮮への求心力を示しつつ、朝鮮半島の不測の事態に対する中国側の発言権を維持する意図が反映されている。",
+    "tags": [
+      "北朝鮮",
+      "地政学",
+      "外交"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
+    "importance": 4,
+    "image_query": "diplomatic meeting summit government",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1760872645554-e163fcf2c338?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyOXx8ZGlwbG9tYXRpYyUyMG1lZXRpbmclMjBzdW1taXQlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTYxMTY3NDh8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Zoshua Colah",
+      "profileUrl": "https://unsplash.com/@zoshuacolah?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Grand sandstone building with domes under a cloudy sky",
+      "description": "The Secretariat Building in New Delhi, comprising the North and South Blocks, houses key ministries of the Indian government, including the Prime Minister’s Office and the Ministry of Finance. Designed by Sir Herbert Baker and completed in 1931, the twin structures exemplify Lutyens-era colonial architecture with red and cream sandstone facades, domes, and colonnades. Standing atop Raisina Hill facing Rashtrapati Bhavan, the buildings symbolize India’s administrative power and the enduring legacy of New Delhi’s early 20th-century design."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:09.007Z",
+    "publishedAt": "2026-12-01T08:47:54.000Z"
+  },
+  {
+    "slug": "20261201-35",
+    "headline": "小鹏汽車、自社開発チップで他企業向けAI販売事業へ転換",
+    "lead": "中国EVメーカー・小鹏がTuringチップと自動運転AIを外部企業に供給、EV以外での利益機会を追求。",
+    "body_markdown": "中国のEVメーカー・小鹏汽車（Xpeng）は10月にAI事業部門「XPENG AI Engineering」を立ち上げ、自社開発の「Turingチップ」と自動運転システムを競合他社を含む外部企業向けにライセンス提供する戦略に転換した。\n\nTuringチップは既にXpengの全車種に搭載されており、フォルクスワーゲン（Xpengの投資家）が中国市場向けモデルで採用している。Xpeng社長ブライアン・グーは「テックスタック中核部分の統制」がコスト効率を高めると説明。今後、他のEVメーカーやロボティクス企業からのライセンス需要を見込んでいる。\n\n更に、Turingチップは自動運転タクシーや人型ロボット「IRON」に搭載される予定。Xpengはロボット販売がEV販売を上回る可能性を示唆しており、2026年内の社内配備、2027年中盤からの一般販売計画を発表している。チップ製造からロボット販売まで、物理AIシステムのエコシステム構築へと事業モデルを転換する動きだ。",
+    "tags": [
+      "中国",
+      "AI",
+      "自動運転"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+    "importance": 4,
+    "image_query": "AI chip robotics autonomous vehicle",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1699602048624-bf6f8d32413f?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxM3x8QUklMjBjaGlwJTIwcm9ib3RpY3MlMjBhdXRvbm9tb3VzJTIwdmVoaWNsZXxlbnwxfDB8fHwxNzk2MTE2NzQ5fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "YAROSLAV SAPRYKIN",
+      "profileUrl": "https://unsplash.com/@yaroslavsaprykin?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "an electric vehicle parked in front of a picnic table",
+      "description": "ai,artificial intelligence,autonomics,autonomous,autonomous driving,autonomous vehicle,autonomy,bot,cleaning,concept,hi tech,road,robot,robotic,robotics,self driving,smart,smart city,smart city concept,street,summer,sweeper,technology,town,traffic,transportation,vehicle"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:09.561Z",
+    "publishedAt": "2026-12-01T06:00:01.000Z"
+  },
+  {
+    "slug": "20261201-36",
+    "headline": "中国、人型ロボット輸出規制を導入 80キロ以上の高性能ロボを対象",
+    "lead": "中国商務省が12月29日から人型ロボットと関連AI技術の輸出ライセンス制度開始、国家安全保障を理由に。",
+    "body_markdown": "中国商務省は、人型ロボットと関連AI技術に対する輸出規制を12月29日から施行すると発表した。規制対象は重量80キロ以上（バッテリー装着時）または65キロ以上（バッテリーなし）の人型ロボット。さらに極限環境対応（零下22度以下、華氏131度以上）、高速移動型、特定関節型のロボットについて、輸出にはあらかじめ商務省の許可が必要となる。\n\nハードウェア規制に加え、ソフトウェア層も対象範囲に含まれている。データ収集・モデル学習システム、脚型ロボット向けOS、器用な手指技術などが規制リストに入った。商務省は「民間・軍事両用途での利用可能性がある」として国家安全保障上の懸念を挙げている。\n\nロボット企業ユニツリーの「R1」は30キロ未満のため対象外だが、同社株価は発表後8パーセント下落。ロボティクス産業全体への波及効果への懸念を示唆している。",
+    "tags": [
+      "中国",
+      "ロボット",
+      "輸出規制"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+    "importance": 4,
+    "image_query": "humanoid robot technology manufacturing",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1786539861548-5a38d4422e4f?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyOHx8aHVtYW5vaWQlMjByb2JvdCUyMHRlY2hub2xvZ3klMjBtYW51ZmFjdHVyaW5nfGVufDF8MHx8fDE3OTYxMTY3NTB8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Enchanted Tools",
+      "profileUrl": "https://unsplash.com/@enchantedtools?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "An orange robot with a circular base on a plain white surface",
+      "description": "Meet the Mirokaï: humanoid robots designed to assist, engage, and inspire. Blending utility with wonder, they bring AI to life through seamless interactions, making everyday moments more magical and meaningful."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:10.052Z",
+    "publishedAt": "2026-12-01T02:56:04.000Z"
+  },
+  {
+    "slug": "20261201-37",
+    "headline": "英国、AI専門家を5地域に配置しサービス連携「ホリスティック行政」へ",
+    "lead": "イギリス政府が5自治体に各250万ポンドを配分、AIデータ科学者を現地配置して医療・住宅・福祉の統合を推進。",
+    "body_markdown": "イギリス政府は、第一書記官ルイーズ・ヘイグの主導下で、AI政策の実装段階へと進む。5つの地域にAI専門家を配置し、公共サービスの統合を促進する「Total Place」型パイロット事業を展開する。各地域には250万ポンドの予算が配分される。\n\nこの取り組みは、医療・住宅・福祉といった複数セクターの情報をAI活用で連携させ、特に脆弱層への支援を高度化させる狙いがある。2009年に導入されたTotal Placeプログラムの手法を応用したもので、AIデータ科学者が各地で現地スタッフと協働し、地域固有の行政課題をAI駆動型で解決する。\n\nこのアプローチは、AI技術を「実装」の段階に進め、一般市民の生活改善に直結させる試みとして評価されている。同時に、政府機関全体でのデータ活用の透明性と説明責任が問われることになる。",
+    "tags": [
+      "AI",
+      "公共政策",
+      "イギリス"
+    ],
+    "section": "政治",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/01/ai-experts-to-be-embedded-england-public-services",
+    "importance": 3,
+    "image_query": "government AI technology public service",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:10.070Z",
+    "publishedAt": "2026-12-01T06:00:15.000Z"
+  },
+  {
+    "slug": "20261201-38",
+    "headline": "11日間で15回の大地震、実は「偶然」 地震予報士が警告を否定",
+    "lead": "米国地震調査所が最近の頻発地震は関連性なき「自然な変動」と判定、大地震の前兆ではないと説明。",
+    "body_markdown": "11日間で15回の有感地震が発生した。その中には10.5時間以内に記録された比較的大きな地震2件も含まれたが、地震学者はこれを懸念の種とは見なさない。\n\nUSGS地震調査所のジェシカ・シガラ氏は「これらの地震はこれらの地域では相当一般的」と述べた。ほぼすべての地震は環太平洋地震帯で発生しており、同地帯は地球全体の90パーセント以上の地震の源。複数の地震が時間的に接近しているにもかかわらず、「それぞれは関連せず、一つが他を引き起こしていない」というのが専門家の見立てだ。\n\nUSGS地震情報センターのポール・アール氏は「この集中は、地球のプレートが自然に動く際の予想される挙動」と強調。頻繁な地震が実際に発生する地域では大規模地震は不可避だが、その「時期と場所は予測不可能」という点が、防災計画の基本姿勢を規定している。",
+    "tags": [
+      "地震",
+      "サイエンス",
+      "防災"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-earthquakes-coincidence-scientists.html",
+    "importance": 3,
+    "image_query": "earthquake seismic activity monitoring",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:10.072Z",
+    "publishedAt": "2026-12-01T08:58:52.000Z"
+  },
+  {
+    "slug": "20261201-39",
+    "headline": "AI健康相談の責任は誰に、研究者が「帰属可能な医療」の必要性を指摘",
+    "lead": "ChatGPTなど健康相談AIの共感的応答が医師的判断と誤認させるため、利用企業への法的責任化を研究者が提案。",
+    "body_markdown": "ChatGPTで病状を相談するユーザーが増えている。頭痛と眩暈が1週間続く。AIは同情的に応じ、複数の可能性を挙げ、対処法を提示する。だが医学的根拠や患者個別の病歴確認はない。\n\nここに問題が潜む。研究によると、医療専門家はAIの健康回答を78.6パーセントの確度で正の評価をしている。ところが、AIは実際には患者の完全な状態を把握していない。その「演じられた共感」が医学的判断と誤認させてしまう。重要な症状の見落としから、必要な医療への接見遅れが生じうる。\n\n研究者らは「帰属可能な医療（Attributable Artificial Care）」の枠組みを提案している。AIを使用する組織や企業に対し、法的責任を明記させるもの。AIの限界を明示するとともに、緊急症状への対応手続き、相談記録の保管、利用者の苦情申し立てと救済手段の整備を義務付ける。免責条項だけで対応できない責任体制への転換を求めている。",
+    "tags": [
+      "AI",
+      "医療",
+      "倫理"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-11-ai-health-advice-accountability.html",
+    "importance": 3,
+    "image_query": "AI healthcare medical consultation",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:10.073Z",
+    "publishedAt": "2026-12-01T04:20:01.000Z"
+  },
+  {
+    "slug": "20261201-40",
+    "headline": "イスラエルの前軍事指導者アイゼンコット、トランプと初対談",
+    "lead": "イスラエル野党の政治家ガディ・アイゼンコットが米トランプ大統領と初めて接触、政権構想と戦略協調を討議。",
+    "body_markdown": "イスラエルの野党勢力で政権樹立を目指すガディ・アイゼンコット前軍事指導者が、米国のドナルド・トランプ大統領と電話で初対談した。アイゼンコット側は、イラン脅威への対抗、ハマスの軍事撤廃、アブラハム合意の拡大、その他の戦略課題について協議したと発表している。\n\nこの接触の政治的背景は複雑だ。アイゼンコットはネタニヤフ首相の政権から権力奪取を目指し、12月6日の期限までに連立政権樹立を進めている。トランプはこれまでネタニヤフを支持してきたが、アイゼンコットとの対話開始は、米国がイスラエル政治の変動に対応する柔軟性を示す動きと解釈される。\n\n米国はイスラエルの主要軍事・経済パートナーであり、政権交代時の米国の態度はイスラエル国内政治に重大な影響を及ぼす。トランプとの直接接触は、アイゼンコット政権構想の国際的正当性を高めるシグナルとなる可能性がある。",
+    "tags": [
+      "イスラエル",
+      "地政学",
+      "米国外交"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government",
+    "importance": 3,
+    "image_query": "diplomatic meeting government leadership",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:10.075Z",
+    "publishedAt": "2026-12-01T07:49:53.000Z"
+  },
+  {
+    "slug": "20261201-41",
+    "headline": "NASAが核動力で火星圏へ、小惑星セレスへの探査ミッション構想",
+    "lead": "米国の宇宙ベテラン研究者がNASAに「セレス・パスファインダー」の核熱推進ミッション案を提案、2038年到着を想定。",
+    "body_markdown": "宇宙開発の元指導者らがNASAに対し、革新的な深宇宙探査プロジェクト「Project CERES（Ceres Earth Resource Exchange System）」を提案している。ただし、現段階ではNASA公式決定ではなく、概念実証段階の提案である。\n\nパスファインダー・ミッションは核熱推進エンジンを用いて、わずか1年強で準惑星セレスに到達できるよう設計されている。想定到着は2038年。軌道船と着陸船を配備し、地表観測と水サンプル採取を計画。セレス内部に存在する豊富な水氷と窒素含有鉱物、有機物に関する科学的疑問の解明が目的だ。\n\nセレスが過去の生命居住可能性を備えていたか判定する上で、採取した氷サンプルは「化学反応以上の生物的痕跡の有無」を明かすことになる。同時に、セレスの資源利用は将来の深宇宙探査における燃料補給地点としての可能性も示唆し、星間ロジスティクス革新への道を拓く。",
+    "tags": [
+      "NASA",
+      "宇宙探査",
+      "サイエンス"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-11-nuclear-pathfinder-mission-ceres-usher.html",
+    "importance": 3,
+    "image_query": "space exploration satellite rocket mission",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:10.076Z",
+    "publishedAt": "2026-11-30T16:40:30.000Z"
+  },
+  {
+    "slug": "20261201-42",
+    "headline": "AI実験室が「因数分解」突破の噂、暗号化に理論的脅威も現実性に疑問",
+    "lead": "フロンティアAIラボが多項式時間での因数分解を達成した可能性が報告される、ただし実装可能性には慎重論。",
+    "body_markdown": "AI研究の最前線で、暗号化の根拠を揺るがす可能性がある数学的突破の噂が広がっている。噂とされるのは、フロンティアAIラボが大きな数値の「因数分解」を多項式時間で実行するアルゴリズムを発見した可能性だ。\n\nなぜこれが重要か。RSA暗号化は、2つの大素数の掛け算を逆算する困難さに依存している。その困難さが多項式時間に削減されれば、RSA暗号は事実上破綻する。各国政府はこのシナリオに備え、現在通信を暗号化して将来の解読に備える「株蔵 stockpiling」戦略を採っている。理論的突破があれば、既存の暗号通信は即座に脆弱化する。\n\nただし、記事は重要な留保を示している。①現時点で噂域を出ない、②仮にアルゴリズムが存在してもコンピュータで実装可能性は不明、③ウェブ通信の一部は既に post-quantum 暗号へ移行済み。MIT Technology Reviewは「暗号化脅威の具体化には、まだ多くの検証段階が必要」と慎重に報告している。",
+    "tags": [
+      "AI",
+      "暗号化",
+      "サイバーセキュリティ"
+    ],
+    "section": "AI",
+    "source": "MIT Tech Review",
+    "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+    "importance": 3,
+    "image_query": "cryptography mathematics security",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-01T09:19:10.077Z",
+    "publishedAt": "2026-11-30T16:40:30.000Z"
+  },
+  {
     "slug": "20261201-01",
     "headline": "Google、エージェントがソフトウェア開発を再構築",
     "lead": "Google Antigravityがエージェント型AIでコード作成・テスト・リファクタを自動化し、開発者の作業効率を根本的に変える。",
