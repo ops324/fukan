@@ -1,5 +1,322 @@
 [
   {
+    "slug": "20261202-12",
+    "headline": "投資の神様ウォーレン・バフェット死去、96歳",
+    "lead": "米国を代表する投資家ウォーレン・バフェットが96歳で死去。バークシャー・ハサウェイを60年にわたり率いた。",
+    "body_markdown": "アメリカの著名な投資家ウォーレン・バフェットが12月1日、96歳で死去した。1930年8月30日生まれの同氏は、投資会社バークシャー・ハサウェイを率いて世界的な成功を収めた。\n\n同氏は「オマハの賢人」と呼ばれ、「買って持つ」という長期投資戦略の代表的な実践者として知られていた。ココ・コーラからIBMまで、多くの企業に投資し、約20年の複合年間リターンを生み出し、S&P500を約2倍上回る成績を残した。バークシャーは纺織会社から出発し、氏の下で保険・金融・エネルギー・製造業など多岐にわたる事業を展開する巨大企業へと成長した。\n\n2019年から日本の総合商社5社に投資した同氏は、市場心理が低迷した時期に買い入れ、逆張り投資で約200億ドルの含み益を生み出した。資産は推定1500億ドルを超え、99%を慈善事業に寄付すると誓った。その投資哲学は多くの世代の資産家に影響を与え、ウォール街を超えた社会的影響力を持つ最後の巨人と評価される。",
+    "tags": [
+      "投資家",
+      "バークシャー・ハサウェイ",
+      "米国経済",
+      "長期投資戦略",
+      "訃報"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261202de84773",
+    "sources": [
+      {
+        "url": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
+        "name": "CNBC"
+      }
+    ],
+    "importance": 5,
+    "image_query": "investment chart graph stock market",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1761587941453-bd1790225d52?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw5fHxpbnZlc3RtZW50JTIwY2hhcnQlMjBncmFwaCUyMHN0b2NrJTIwbWFya2V0fGVufDF8MHx8fDE3OTYyMDM0OTN8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Jakub Żerdzicki",
+      "profileUrl": "https://unsplash.com/@jakubzerdzicki?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Hands holding smartphone showing stock market data",
+      "description": "Cryptocurrency trading analysis mobile chart growth candlesticks. Close-up of hands analyzing bullish candlestick patterns on smartphone"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-02T09:24:53.316Z",
+    "publishedAt": "2026-12-02T08:51:07.000Z"
+  },
+  {
+    "slug": "20261202-13",
+    "headline": "NVIDIAがん原因解明するオープンモデル発表",
+    "lead": "NVIDIAが医療・生物学向けの複数オープンモデル発表。CodonFM 5Bでがんの新たな原因解明が可能に。",
+    "body_markdown": "NVIDIAは12月2日、医療・生物学分野向けの複数のオープンモデルを発表した。最新作「CodonFM 5B」は、微細な遺伝情報を捉えて「がんの新たな原因を解明する」ことを目的としている。パラメータは過去版の5倍に拡張され、既にヘルスケア研究での利用が始まっている。\n\n同時に「Nemotron 4」シリーズも公開。Nemotron 4 Superはコーディングと知識作業向けで、企業が独自データセットを使ってカスタマイズ可能だ。同社初の意思決定モデル「Nemotron 3.5 Decision」は80億パラメータで、業務コスト削減を目指す（12月中旬リリース予定）。金融・小売向けの「Kumo Transaction」は取引パターンの異常検出と需要予測に対応する。\n\nNVIDIAはこれらのツールをエンタープライズ向けカスタマイズに重点を置き、ソフトウェア、金融、ロボット工学、ヘルスケアの各分野で技術的リーダーシップを確立する戦略を推し進めている。",
+    "tags": [
+      "AI",
+      "医療",
+      "オープンモデル",
+      "NVIDIA",
+      "生物学"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
+    "importance": 4,
+    "image_query": "dna laboratory research microscope",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1562789233-495f52b583dd?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMnx8ZG5hJTIwbGFib3JhdG9yeSUyMHJlc2VhcmNoJTIwbWljcm9zY29wZXxlbnwxfDB8fHwxNzk2MjAzNDk0fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Trust \"Tru\" Katsande",
+      "profileUrl": "https://unsplash.com/@iamtru?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "woman looking on microscope inside room",
+      "description": "Observing samples under the microscope "
+    },
+    "mode": "full",
+    "createdAt": "2026-12-02T09:24:54.175Z",
+    "publishedAt": "2026-12-02T07:56:09.000Z"
+  },
+  {
+    "slug": "20261202-14",
+    "headline": "深い研究エージェント DR Tulu 2 公開",
+    "lead": "Hugging Faceがオープンソース研究エージェント DR Tulu 2を発表。シミュレーション環境での効率的な学習を実現。",
+    "body_markdown": "Allen Institute傘下の研究チームがHugging Face上で「DR Tulu 2」を公開した。このオープンソース深い研究エージェントは40億パラメータで、10個の難易度の高いベンチマークのうち9個で最先端の成績を記録している。\n\nDR Tulu 2の最大の特徴は、128,000トークンのコンテキストウィンドウと、1回の試行で150件までのツール呼び出しが可能な能力だ。これはパラメータ数が100倍以上大きい他のシステムとほぼ同等の性能を発揮する。シミュレーション環境での訓練により、実際のウェブ検索と同等か、それ以上の精度を実現した。\n\n研究チームは「DR-Anything」というフレームワークを開発し、ローカル環境から自動的に訓練データを構築。検索コストを$4,548から$17.52に削減した。モデル重み、訓練インフラ、シミュレーション環境がすべて公開され、再現可能な研究と独自環境の開発が可能になった。",
+    "tags": [
+      "AI",
+      "オープンモデル",
+      "エージェント",
+      "研究",
+      "Hugging Face"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "importance": 4,
+    "image_query": "research laboratory ai agent",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-02T09:24:54.747Z",
+    "publishedAt": "2026-12-01T15:56:55.000Z"
+  },
+  {
+    "slug": "20261202-15",
+    "headline": "パナソニック42年ぶり最高益 戦略転換が功奏",
+    "lead": "パナソニックHDが2026年度通期で過去最高益7100億円を見込む。家電から事業転換の成果が顕在化。",
+    "body_markdown": "パナソニックホールディングスは2026年度通期の営業利益が7100億円に達する見通しを発表した。これは1984年度の5757億円を上回り、42年ぶりの過去最高益となる。同社は大型買収と事業転換により、2010年代の赤字体質から劇的に回復した。\n\n利益源泉の変化が明確だ。2024年度の営業利益は4265億円へ拡大。同社は消費者家電から産業・テクノロジーセクターへの転換を加速させている。AIと半導体関連事業が利益貢献を深掘りしており、特に先端産業向けの専用機器と部品で競争力を確保した。\n\n2026年度上半期の利益は3996億円で、通期見通しが7800億円に達する可能性もある。家電事業の苦戦と半導体撤退にもかかわらず、事業ポートフォリオの再構築が成功していることを示唆している。",
+    "tags": [
+      "パナソニック",
+      "決算",
+      "事業転換",
+      "日本企業",
+      "利益"
+    ],
+    "section": "ビジネス",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/02/news020.html",
+    "importance": 4,
+    "image_query": "corporate office company building",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1693471019113-d2837cc9a2cc?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMXx8Y29ycG9yYXRlJTIwb2ZmaWNlJTIwY29tcGFueSUyMGJ1aWxkaW5nfGVufDF8MHx8fDE3OTYyMDM0OTV8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Declan Sun",
+      "profileUrl": "https://unsplash.com/@declansun?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a very tall building with lots of windows",
+      "description": "An office building with a stacked structure"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-02T09:24:55.617Z",
+    "publishedAt": "2026-12-02T08:00:00.000Z"
+  },
+  {
+    "slug": "20261202-16",
+    "headline": "NHS、AI心臓検査で10年先の発作予測可能に",
+    "lead": "NHSが世界初のAI検査CaRi-Heartを導入。心臓発作のリスクを10年前から予測できる可能性。",
+    "body_markdown": "英国のNHS（国民医療制度）が、心臓発作予測のためのAI検査ツール「CaRi-Heart」の採用を決定した。NICE（国立医療技術評価機構）が推奨したもので、世界初の実装となる。\n\nCaRi-Heartはオックスフォード大学の研究チームが開発した。冠動脈周囲の隠れた炎症を検出することで、心臓発作のリスクを最大10年前から予測できる。胸部痛を訴える患者が心臓CT検査を受けた際、約3%が心臓発作または心不全に至るが、CaRi-Heartはこの層を層別化する能力を持つ。\n\n試験結果によると、5000人が検査を受けた場合、心臓死129件、心筋梗塞96件、脳卒中22件、心不全68件の発症を防ぐことが期待される。NHS試験では2000人以上を対象に、医師は患者の半数以上の治療方針を変更し、約半数にスタチン投与の開始または増量を実施した。",
+    "tags": [
+      "AI",
+      "医療",
+      "心臓疾患",
+      "NHS",
+      "予防医学"
+    ],
+    "section": "ライフ・キャリア",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+    "importance": 4,
+    "image_query": "medical heart scan health",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1787338718195-ee70ca40765b?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMXx8bWVkaWNhbCUyMGhlYXJ0JTIwc2NhbiUyMGhlYWx0aHxlbnwxfDB8fHwxNzk2MjAzNDk2fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Navy Medicine",
+      "profileUrl": "https://unsplash.com/@navymedicine?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A portable medical monitor displaying vital signs with a yellow waveform on screen",
+      "description": "A vital sign monitor is utilized during a 2nd Medical Battalion certification exercise at Marine Corps Base Camp Lejeune, North Carolina, August 19, 2026. The certification exercise was conducted by 2nd Medical Battalion to ensure that 2nd Marine Logistics Group’s Marines and Sailors maintain the highest standard of combat readiness and medical capabilities. (U.S. Marine Corps photo by Lance Cpl. Isabella Ramos)"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-02T09:24:56.470Z",
+    "publishedAt": "2026-12-02T06:00:25.000Z"
+  },
+  {
+    "slug": "20261202-17",
+    "headline": "EV販売、欧州でガソリン車を初めて上回る",
+    "lead": "2026年上半期、EUではEVが初めてガソリン車の販売を超えた。12ヶ月で260万台対250万台。",
+    "body_markdown": "欧州連合（EU）でこれまでで初めて、電気自動車（EV）の新規登録がガソリン車を上回った。2026年10月までの12ヶ月間で、バッテリー電気自動車（BEV）は260万台、ガソリン車は250万台。EVが新規登録の23%を占め、ガソリン車は22%となった。\n\nEV登録は前年同期比49%増で、ガソリン車は20%減。6月から10月にかけてはEVが毎月ガソリン車を上回り、9月には記録的な29.7%のシェアを達成した。ドイツとフランスがEV増加の61%を占める。\n\n欧州27ヶ国のうち12ヶ国でEVがガソリン車を上回り、前年の3ヶ国から大幅に増加した。温暖化対策の推進と電池技術の進歩、充電インフラの整備が加速度的に進行している。産業アナリストはこの転換をクリーン車への世界的シフトの重要なマイルストーンと評価している。",
+    "tags": [
+      "EV",
+      "電動車",
+      "欧州",
+      "環境",
+      "自動車産業"
+    ],
+    "section": "ビジネス",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+    "importance": 4,
+    "image_query": "electric vehicle car charging",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyfHxlbGVjdHJpYyUyMHZlaGljbGUlMjBjYXIlMjBjaGFyZ2luZ3xlbnwxfDB8fHwxNzk2MjAzNDk3fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "CHUTTERSNAP",
+      "profileUrl": "https://unsplash.com/@chuttersnap?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "electric vehicle charger plugged into car"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-02T09:24:57.050Z",
+    "publishedAt": "2026-12-02T07:00:23.000Z"
+  },
+  {
+    "slug": "20261202-18",
+    "headline": "俳優マイケル・ケイン、93歳で死去",
+    "lead": "『イタリアン・ジョブ』『ダークナイト』のマイケル・ケイン卿が12月1日に93歳で死去。",
+    "body_markdown": "英国の俳優マイケル・ケイン卿が12月1日、93歳で死去した。家族は「彼が望んでいた通り、自宅で家族に囲まれて穏やかに息を引き取りました」と発表した。\n\nケイン卿は60年以上のキャリアで160本以上の映画に出演した。主演作『アルフィー』『イタリアン・ジョブ』（1969年）から、クリストファー・ノーラン『ダークナイト』シリーズ（2008年・2012年）の重要な役まで、幅広い作品で活躍。アカデミー賞助演男優賞を『ハンナとその姉妹』と『シードル・ハウス・ルール』で受賞した。\n\n身長についての冗談を「褒め言葉に変える」とユーモアを交えた性格で知られ、映画業界で愛された。最後の出演作は2023年の『The Great Escaper』。その後、現役からの引退を表明していた。英国王室や映画業界の著名人から追悼の声が上がっている。",
+    "tags": [
+      "俳優",
+      "訃報",
+      "英国",
+      "映画",
+      "エンタメ"
+    ],
+    "section": "カルチャー",
+    "source": "BBC Arts",
+    "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo",
+    "importance": 4,
+    "image_query": "film movie actor portrait",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1768144163883-039c271e96a5?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw5fHxmaWxtJTIwbW92aWUlMjBhY3RvciUyMHBvcnRyYWl0fGVufDF8MHx8fDE3OTYyMDM0OTd8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Anton Acosta",
+      "profileUrl": "https://unsplash.com/@ottelo?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Man wearing a flat cap with a red background",
+      "description": "Moody close-up portrait of a man lit with dramatic purple and magenta studio lighting against a dark background. The image emphasizes facial texture, skin detail, and emotional intensity, creating a cinematic fine-art portrait that conveys reflection, strength, and character. Ideal for themes of identity, masculinity, creativity, and modern portrait photography."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-02T09:24:57.708Z",
+    "publishedAt": "2026-12-02T06:25:36.000Z"
+  },
+  {
+    "slug": "20261202-19",
+    "headline": "Kong Konnect、AIエージェント管理に6つ新機能",
+    "lead": "API管理プラットフォームKong Konnectが、AIエージェント運用の権限・コスト・可視化管理を統一。",
+    "body_markdown": "API・AI接続管理プラットフォーム「Kong Konnect」が、AIエージェント管理機能を大幅拡充した。複数のAIエージェントやMCPサーバが複雑に連携する環境での運用課題に対応する6つの新機能が追加される。\n\n新機能は「AI Registry」でAIモデル・エージェント・MCPサーバ・ツールを一元登録。「Kong AI Gateway 2.3」がMCPプロトコル対応で、AI交通制御とポリシー実行を管理する。「Kong Identity」で認証を、「Kong Token Vault」で認証情報をセキュア保管する。\n\n最大の課題である「AI Cost Management」は、ユーザー・アプリケーション・エージェント別の利用費を追跡し、予算設定と自動執行を可能にする。「Advanced AI Observability」は各処理段階の問題を検出する包括的監視機能。これらが統一プラットフォームで実現され、AIデプロイメント・リソースアクセス・ポリシー遵守を同時監視できる。",
+    "tags": [
+      "AI",
+      "API管理",
+      "エージェント",
+      "クラウド",
+      "セキュリティ"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+    "importance": 3,
+    "image_query": "cloud dashboard management interface",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-02T09:24:57.711Z",
+    "publishedAt": "2026-12-02T08:00:00.000Z"
+  },
+  {
+    "slug": "20261202-20",
+    "headline": "AWS、オープンモデル Amazon Ergo 発表",
+    "lead": "AWSが1.1兆パラメータのオープンモデル Amazon Ergo を発表。中国AI企業への対抗戦略。",
+    "body_markdown": "Amazon Web Services（AWS）は年次イベント re:Invent 2026で、オープンウェイト大規模言語モデル「Amazon Ergo」を発表した。1.1兆パラメータの専門知識構造（MoE）を採用し、トークンあたり550億パラメータのみ使用、100万トークンのコンテキスト長に対応する。\n\nパフォーマンスではコーディングベンチマーク7項目で米国オープンモデルの最高スコア達成。GPT-6 AstraやClaude Opus 5.5の一部を上回る。処理速度は従来比1.5倍高速、タスクあたりのコスト10%削減。Hugging Faceから無料ダウンロード可能で、微調整と商用利用が許可される。\n\nAWS SVP Peter DeSantisは「オープンモデルへの転換は、主に中国企業が提供する少数のモデルへの依存を意味する」と警告。地政学的対抗として、米国中心のオープンモデルエコシステム構築を目指している。Amazon Bedrockでの利用料は入力トークン100万個あたり1ドル。",
+    "tags": [
+      "AI",
+      "オープンモデル",
+      "AWS",
+      "LLM",
+      "米国戦略"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/",
+    "importance": 3,
+    "image_query": "code programming computer screen",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-02T09:24:57.712Z",
+    "publishedAt": "2026-12-02T05:02:58.000Z"
+  },
+  {
+    "slug": "20261202-21",
+    "headline": "中国共産党、株式市場に過度な信頼 経済実績の差広がる",
+    "lead": "中国指導部が株価を政治的正統性の指標とする傾向。市場と経済実績の乖離が課題に。",
+    "body_markdown": "中国共産党の指導部が株式市場の動向を「業績の正統性」の試験項目として見なす傾向が強まっている。国営通信社・新華社は「株式市場の安定化は期待値の安定化を意味する」と繰り返し表明し、市場と政治を直結させている。\n\n不動産市場では政策介入にもかかわらず、30〜50%の価格下落が続く。規制側は住宅ローン金利引き下げ、購入規制緩和、開発企業への融資支援、地方政府による在庫買い上げなど、あらゆる政策ツールを投入。だが人口減・供給過剰・家計所得低迷が根本的に異なる構造を作り出している。\n\n経済学者・高善文は「実質GDP成長率が公式数字より3ポイント低い」と指摘。市場操作、政策指導、規制調整で短期的に株価を支えることは可能だが、政府の信用が有限である点が懸念される。国際的な価値投資戦略家も、長期的には経済実績と市場を切り離すことはできないと警告している。",
+    "tags": [
+      "中国経済",
+      "株式市場",
+      "政策",
+      "政治経済",
+      "信用"
+    ],
+    "section": "経済・マネー",
+    "source": "The Economist",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+    "importance": 3,
+    "image_query": "stock market chart graph",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-02T09:24:57.714Z",
+    "publishedAt": "2026-12-01T20:29:23.000Z"
+  },
+  {
+    "slug": "20261202-22",
+    "headline": "AWS、AI統合オフィススイート Quick 提供開始",
+    "lead": "AWSが Quick Docs、Quick Sheets、Quick Slides を発表。AIエージェントとの協働で文書作成を効率化。",
+    "body_markdown": "Amazon Web Services（AWS）が、AIネイティブなオフィス製品群を発表した。ワードプロセッサ「Quick Docs」、スプレッドシート「Quick Sheets」、プレゼンテーション「Quick Slides」の3製品で、人間とAIエージェントが文書内で直接協働する。\n\nAIエージェントはメール・チャットなどの業務情報を参照して内容を最新化。ドラフト作成後、ソース引用付きで人間の承認待ちとなり、検証と最終化のワークフローを実装した。AIのカーソルが可視化され、ユーザーはエージェントの動作をリアルタイム追跡できる。\n\n提供時期は Quick Docs が12月2026年プレビュー、Quick Sheets と Quick Slides が1月2027年プレビュー。複数ユーザーによる同時編集とAI統合により、文書作成の効率化と品質管理の自動化を実現。企業の生産性向上を目指している。",
+    "tags": [
+      "クラウド",
+      "AI",
+      "オフィス",
+      "生産性",
+      "AWS"
+    ],
+    "section": "テクノロジー",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
+    "importance": 3,
+    "image_query": "office work document computer",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-02T09:24:57.716Z",
+    "publishedAt": "2026-12-02T06:21:43.000Z"
+  },
+  {
+    "slug": "20261202-23",
+    "headline": "日本、安全保障上の重要土地 取得規制法案が参院で審議入り",
+    "lead": "小型ドローン攻撃への対応を名目に、防衛施設周辺の土地取得規制法案が参院審議入り。",
+    "body_markdown": "安全保障上重要な土地などの取得規制を強化する法案が12月2日、参議院で審議入りした。経済安全保障担当大臣・小野田紀美は、ドローンなどを用いた新たな攻撃形態に対応するための必要な法案と説明した。\n\n法案は自衛隊基地や原子力施設などの周辺約1000メートル以内の「規制区域」と無人国境離島を対象。土地・分譲マンション取得に事前許可制を導入し、外国政府・外国軍人・施設機能を著しく害する可能性がある者への所有権移転を原則禁止する。国籍を問わず許可対象となる。\n\n野党から許可基準の曖昧さ、開示要件、市民の権利侵害懸念の指摘が相次いだ。与党は詳細な判定基準の開示と慎重な運用で対応するとしているが、土地所有の自由と安全保障のバランスをめぐる議論が今後深まる見通し。",
+    "tags": [
+      "安全保障",
+      "土地規制",
+      "防衛",
+      "日本政策",
+      "ドローン"
+    ],
+    "section": "政治",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261202de85013",
+    "importance": 3,
+    "image_query": "military drone facility base",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-02T09:24:57.718Z",
+    "publishedAt": "2026-12-02T06:58:46.000Z"
+  },
+  {
     "slug": "20261202-01",
     "headline": "OpenAI、AWSと提携 Cyber用AIモデル提供開始",
     "lead": "OpenAIはAWS上でGPT-6 Cyber/Sol/Luna提供開始、$25Mの顧客クレジット支援で企業のサイバー防御強化へ。",
