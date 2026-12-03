@@ -1,5 +1,451 @@
 [
   {
+    "slug": "20261204-01",
+    "headline": "米国の対中技術流出：Nvidia チップがイラン衛星攻撃に利用",
+    "lead": "Nvidiaの AI チップが中国経由でイランに渡り、衛星AI モデルの訓練に使用。米軍基地への監視攻撃に転用された。",
+    "body_markdown": "米報道によると、Nvidiaの A800 AI チップが中国の衛星企業で用いられたAI モデルの訓練に利用され、その後イランが購入した衛星がこのモデルを使って米軍基地を標的に攻撃したことが明らかになった。\n\n中国の長光衛星技術が開発したAI モデル「CGEarthEye」は、16個のNvidia A800チップで訓練された。このモデルは中国の吉林1号衛星ネットワークから取得した衛星画像を分析して軍事目標を特定する。イラン革命防衛隊は2024年9月にこの衛星の一機（TEE-01B）を取得し、2026年3月にはサウジアラビアとヨルダンの米軍基地を監視してから攻撃を実行した。\n\nNvidiaは2022〜2023年当時、A800の中国販売を法的に許可していたが、軍事エンドユーザーへの販売は禁止されていた。今回の事例は、米国の先端技術がサプライチェーンを通じてどのように敵対国家に流出するかを示した。\n\n米情報関係者は「これが輸出規制が国家安全保障の問題である理由。米国の先端技術が敵対国に使われ、米兵に対抗される」とコメントしている。",
+    "tags": [
+      "半導体",
+      "国家安全保障",
+      "中国",
+      "イラン"
+    ],
+    "section": "国際・地政学",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+    "importance": 5,
+    "image_query": "satellite military technology",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1777399250418-7296827a2108?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMHx8c2F0ZWxsaXRlJTIwbWlsaXRhcnklMjB0ZWNobm9sb2d5fGVufDF8MHx8fDE3OTYzMzI4MjN8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Smithsonian",
+      "profileUrl": "https://unsplash.com/@smithsonian?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A satellite with solar panels against a black background",
+      "description": "Navigational Satellite, Transit 5-A Silhouetted view of Transit 5-A satellite, July 10, 2012. Record ID: nasm_A19850001000"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:21.815Z",
+    "publishedAt": "2026-12-03T18:01:31.000Z"
+  },
+  {
+    "slug": "20261204-02",
+    "headline": "Google Gemini API、会話途中でシステム指示を更新可能に",
+    "lead": "Googleが開発者向けにAI会話の途中でルール変更や機能追加できる機能を実装。キャッシュ保持でコスト削減。",
+    "body_markdown": "Googleは同社の生成AI「Gemini」の開発者向けAPI に、会話進行中にシステム指示やツール機能を更新できる新機能を追加した。プロンプトキャッシュを保持したまま変更が可能で、従来のやり直しに比べコストと遅延を削減できる。\n\n新機能では、会話の流れに応じて以下のような動的な調整が可能になる。ワークスペース設定や利用権限、支出限度額といった制約条件を途中から追加；バックエンド障害時にツール機能を一時的に無効化し、復旧時に復活させる。認証ステータスに応じて、読み取り専用モードと書き込み可能モードを切り替える。\n\nGoogleはこの実装方法として、`system_input` ステップに指示、追加ツール、削除ツールのフィールドを用意。複数ターンにわたる長時間の会話セッションでAIエージェントの動作を細かく制御できるようにした。\n\nプロンプトキャッシュ保持により、会話の前半ターンは低額のキャッシュ済みトークン価格が適用され、全体としての費用と応答時間が削減される。",
+    "tags": [
+      "AI",
+      "API",
+      "開発者向け",
+      "効率化"
+    ],
+    "section": "AI",
+    "source": "Google AI",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "importance": 4,
+    "image_query": "code developer programming",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+      "credit": "Google",
+      "creditUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:22.411Z",
+    "publishedAt": "2026-12-03T18:00:00.000Z"
+  },
+  {
+    "slug": "20261204-03",
+    "headline": "Molmo 3、3D 認識できるオープン型ビジョンモデル",
+    "lead": "AI2 がオープンソース ビジョンモデル Molmo 3 公開。3D 距離推定で Gemini を上回る性能を実現。",
+    "body_markdown": "AI2 は視覚と空間認識を統合したビジョン言語モデル「Molmo 3」を発表した。同社は「3D 認識と現実への接地をオープン型ビジョンモデルに初めてもたらした」と述べている。\n\nMolmo 3 の特徴は、被写体までの距離を推定し、表面の向きを認識し、複数のカメラ視点からの見え方を判定できる点。オブジェクト検出時には信頼度も出力する。ロボット制御など実装用途での活用を想定し、ケトルなどの道具の画像から「どこを握るか」「どう動かすか」という操作指示を生成できる。\n\nベンチマークではMolmo 3 8B 版が複数の有償モデルを上回った。深度推定では 83.0 点対 Gemini 4 Argon の 62.0 点。距離推定では 76.0% 対 Gemini 4 Argon の 58.3%。複数視点での点対応では 83.0 対 GPT-6 Astra の 68.2 点。Molmo 3 は前世代モデルの汎用画像理解能力を維持しながら空間認識能力を上乗せした。",
+    "tags": [
+      "AI",
+      "ビジョンモデル",
+      "オープンソース",
+      "ロボット"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "importance": 4,
+    "image_query": "robot vision 3D",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:22.908Z",
+    "publishedAt": "2026-12-03T15:55:32.000Z"
+  },
+  {
+    "slug": "20261204-04",
+    "headline": "Intuit と OpenAI が NightFalcon セキュリティシステム開発",
+    "lead": "複雑なワークフローの脆弱性を発見するAI セキュリティレビュー。Intuit で 87% の発見が実の脆弱性。",
+    "body_markdown": "Intuit と OpenAI は、AI を活用したセキュリティレビューシステム「NightFalcon」を共同開発した。複数のサービスとリポジトリにまたがる複雑なビジネスワークフロー内の脆弱性を検出する。\n\nシステムはIntuit の業務知識と OpenAI のサイバー能力を統合。Daybreak Red・Daybreak Blue というモデルを通じてアクセス。アプリケーションコードをグラフ化し、AI エージェントが潜在的な欠陥を調査。別のエージェントが対抗審査を実施してから、エンジニアが最終判定する。\n\nNightFalcon が検出したのは、認可ギャップ（30%）、過剰権限（20%）、認証欠落（約14%）。Intuit の実績では、発見の 87% が確認済み脆弱性で、その後修正された。検出されなかった 13% は無害と判定。\n\nIntuit はこのツールをオープンソース化し、他のセキュリティチームも改善に参加できるようにしている。企業がワークフロー全体にわたる認可チェックを自動化する需要が増えている。",
+    "tags": [
+      "セキュリティ",
+      "AI",
+      "脆弱性検出",
+      "DevSecOps"
+    ],
+    "section": "テクノロジー",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "importance": 4,
+    "image_query": "security code defense",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/business/customer-stories/intuit",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:23.105Z",
+    "publishedAt": "2026-12-03T14:00:00.000Z"
+  },
+  {
+    "slug": "20261204-05",
+    "headline": "OpenAI と Salesforce が CRM 連携拡大。ChatGPT で営業データアクセス可能に",
+    "lead": "Salesforce ワークフローを ChatGPT と自動エージェント dots に統合。営業・マーケ業務の効率化。",
+    "body_markdown": "OpenAI と Salesforce は提携を拡大し、Salesforce 業務をChatGPT と OpenAI のプロアクティブエージェント「dots」へ組み込んだ。同時に Salesforce は ChatGPT Enterprise と Codex を全開発者と知識労働者に提供開始。\n\nChatGPT では新しいSalesforce プラグイン（ベータ版）により、顧声の顧客データに音声でアクセス可能。Sales Cloud では営業パイプラインのリスク分析と会議準備。Marketing Cloud ではキャンペーン作成と成果測定。Revenue Cloud では見積作成と承認ルーティング。\n\ndots との統合では、会話を終えても自動エージェントが継続してタスク実行。資料作成から進捗報告まで、Salesforce 顧客情報をもとに自律的に動作する。音声操作も可能で、Slack Voice / Fin Voice / Qualified Piper といった音声ツールが統合されている。\n\nセキュリティは維持。既存の Salesforce 権限、ビジネスルール、承認プロセスがそのまま適用される。ChatGPT ワークスペース管理者がプラグインアクセスと書き込み機能を制御できる。",
+    "tags": [
+      "AI",
+      "CRM",
+      "業務効率化",
+      "エージェント"
+    ],
+    "section": "ビジネス",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "importance": 4,
+    "image_query": "business workflow office",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:23.446Z",
+    "publishedAt": "2026-12-02T01:05:00.000Z"
+  },
+  {
+    "slug": "20261204-06",
+    "headline": "金含有関節炎薬がガン細胞を撃退、フェロプトーシス誘発メカニズム",
+    "lead": "古い関節炎薬アウロチオマレートに抗ガン作用。金が有効成分を隠し腫瘍細胞へ到達させる仕組み。",
+    "body_markdown": "DKFZ とHI-STEM の研究チームが、金含有の既存関節炎薬アウロチオマレートがガン細胞を殺すメカニズムを解明した。「aurum」（ラテン語で金）が名前の由来だが、実の有効成分はチオマレート。\n\n金は有効成分を隠す役割を果たし、腫瘍細胞内に到達してから活性化。チオマレートは GPX4 という酵素を阻害し、細胞が鉄依存的に死ぬフェロプトーシスという細胞死プログラムを引き起こす。GPX4 はこの細胞死を通常は防ぐため、その抑制がガン撃退につながる。\n\n実験ではマウスの神経芽細胞腫と急性骨髄性白血病で腫瘍成長が減速。研究チームはチオマレートが GPX4 の 3つの機能部位に結合して阻害すると特定した。\n\nこの発見は、既存医薬品の新規用途探索（ドラッグ・リポジショニング）の可能性を示す。ガン治療の新たな選択肢として、既に人体での安全性が確認されている医薬品の有効性が再評価されている。",
+    "tags": [
+      "医学",
+      "ガン治療",
+      "薬学",
+      "フェロプトーシス"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-gold-arthritis-drug-compound-cancer.html",
+    "importance": 4,
+    "image_query": "medical chemistry research",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1745237497721-5e6c13a171ac?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxOHx8bWVkaWNhbCUyMGNoZW1pc3RyeSUyMHJlc2VhcmNofGVufDF8MHx8fDE3OTYzMzI4MjZ8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Omar:. Lopez-Rincon",
+      "profileUrl": "https://unsplash.com/@procopiopi?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Molecular structures are seen against an orange backdrop",
+      "description": "3D illustration of a caffeine molecule with clearly defined atoms and bonds. Scientific visualization for educational, medical, chemical, pharmaceutical or research purposes."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:24.022Z",
+    "publishedAt": "2026-12-03T21:00:08.000Z"
+  },
+  {
+    "slug": "20261204-07",
+    "headline": "トランプ政権がエネルギー許認可改革法署名。再生可能・エネルギー開発を加速",
+    "lead": "許認可期間を 6～8年から 2～3年に短縮。両党支持の BAAJA が成立。環境団体は懸念。",
+    "body_markdown": "トランプ大統領は連邦議会を通した両党支持法案「米国繁栄・雇用法」（BAAJA）に署名した。エネルギープロジェクトの許認可手続きを大幅に簡素化し、再生可能・化石燃料双方の開発を加速する。\n\n法律は以下の措置を含む。許認可期間を従来の 6～8年から 2～3年に短縮。国家環境政策法（NEPA）と国家歴史保存法の審査範囲を縮小。プロジェクト異議申し立ての法的異議期間を劇的に短縮。発行済みの許認可取消を制限。開発事業者に許認可遅延時の訴訟権。州間送電線の認可権限を規制当局に強化。\n\nただし州・先住民族政府の権限を制約。州が Clean Water Act に基づいて水路汚濁プロジェクトをブロックする権限を制限する。再生可能・石油ガス業界双方が支持する一方、環保団体は環境規制が弱体化して化石燃料推進へ傾くと懸念している。トランプ政権が再生可能エネルギー言及にもかかわらず、実際には化石燃料優遇になる恐れが指摘されている。",
+    "tags": [
+      "エネルギー",
+      "政策",
+      "環境",
+      "許認可"
+    ],
+    "section": "政治",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+    "importance": 4,
+    "image_query": "solar wind power energy",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1587168173357-99c7e95fb5cd?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyfHxzb2xhciUyMHdpbmQlMjBwb3dlciUyMGVuZXJneXxlbnwxfDB8fHwxNzk2MzMyODI2fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Rabih Shasha",
+      "profileUrl": "https://unsplash.com/@rabihshasha?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "wind turbines on brown sand under white clouds and blue sky during daytime"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:24.553Z",
+    "publishedAt": "2026-12-03T20:59:41.000Z"
+  },
+  {
+    "slug": "20261204-08",
+    "headline": "Amazon が Blue Origin に衛星打ち上げ 120 回発注。ロケット供給不足を補う",
+    "lead": "Amazon が Leo 衛星インターネット配備を加速。Blue Origin の New Glenn ロケット活用。5月の爆発から復旧中。",
+    "body_markdown": "Amazon は Blue Origin との提携を拡大し、衛星打ち上げ 120 回を追加発注した。既存の 24 回と合わせ計 144 回で、同社のスターリンク競合衛星インターネット「Leo」コンステレーションの展開を加速する。\n\nロケット業界が容量不足に陥っているため、Amazon は信頼できる打ち上げ能力確保を急いでいる。Blue Origin の重積載ロケット「New Glenn」は、改良型の 9x4 仕様で初代 Leo 衛星 70 個相当の搭載能力を持つ。1回の打ち上げで大量配備が可能になる。\n\nBlue Origin は 5月、New Glenn ロケットのホットファイアテストで爆発事故を起こし、発射台に大損害。当初計画の最初の Leo 打ち上げ（衛星 48 個）は延期された。同社は 2027年 1月の初打ち上げ復帰を目指している。Amazon は SpaceX Starlink と競争する中でも、複数ロケット企業との提携でサプライチェーン分散を進めている。",
+    "tags": [
+      "衛星通信",
+      "ロケット",
+      "宇宙産業",
+      "通信インフラ"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+    "importance": 4,
+    "image_query": "rocket launch spacecraft",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1730110987360-513bb7f20427?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxM3x8cm9ja2V0JTIwbGF1bmNoJTIwc3BhY2VjcmFmdHxlbnwxfDB8fHwxNzk2MzMyODI3fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Dominic Kurniawan Suryaputra",
+      "profileUrl": "https://unsplash.com/@d_ks11?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A statue of a rocket sitting on top of a rock"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:25.196Z",
+    "publishedAt": "2026-12-03T20:55:47.000Z"
+  },
+  {
+    "slug": "20261204-09",
+    "headline": "エチオピアが憲法改正、首相アビイが 2027年 4月に大統領就任へ",
+    "lead": "エチオピア議会が憲法改正を承認。議院内閣制から大統領制へ転換。アビイ首相は 2027年 4月に 6年任期の大統領に就任予定。",
+    "body_markdown": "エチオピアは 12月 3日、憲法改正を承認し、1995年から 30年続いた議院内閣制から大統領制への転換を決定した。首相アビイ・アハメドは 2027年 4月に大統領として宣誓就任予定。任期は 6年で、1度の再選が可能。\n\n改正は権力構造の変更に加え、土地所有権の部分的自由化と公用語の拡大を含む。アビイ首相は「憲法は不変だが、人間のニーズは動的で成長し続ける」と改正の正当性を述べ、30年の制度更新を主張した。\n\n現行制度では大統領職はほぼ名誉職で、実権は議会と首相にあった。新制度でアビイは大統領として行政権を集中させることになる。エチオピアは近年、内戦の終結（2022年）と経済回復を進める中で、政治体制の刷新を求める議論が高まっていた。改正は議会で賛成多数で可決された。",
+    "tags": [
+      "政治",
+      "憲法",
+      "エチオピア",
+      "権力構造"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul",
+    "importance": 4,
+    "image_query": "government parliament congress",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1718638685669-5b1d99080c7e?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMXx8Z292ZXJubWVudCUyMHBhcmxpYW1lbnQlMjBjb25ncmVzc3xlbnwxfDB8fHwxNzk2MzMyODI3fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Thomas Lohmann",
+      "profileUrl": "https://unsplash.com/@thomaslohmann?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A large room filled with lots of chairs"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:25.780Z",
+    "publishedAt": "2026-12-03T19:04:01.000Z"
+  },
+  {
+    "slug": "20261204-10",
+    "headline": "バチカンが虐待報告書公表。修道士・修女 24000件の虐待を昨年報告",
+    "lead": "バチカン委員会が調査報告。指導者による性的・精神的虐待が蔓延。隠蔽と被害者への圧力を指摘。",
+    "body_markdown": "バチカンの特別委員会が調査報告書を公表し、カトリック教会内で多くの修道士と修女が指導者から性的・精神的虐待を受けていることを明かした。昨年 1年間だけで約 24000件の虐待が報告されている。\n\n報告書は、教会当局が「虐待を意図的に隠蔽し、被害者と家族を操作して沈黙を強要し、加害聖職者を別の地に配置して虐待継続を可能にした」と指摘。被害者は「正義の意図的な否定、官僚的遅延、あるいは放置」に直面したと述べた。多くの生存者が「操作とガスライティングが隠蔽の一部」だったと証言している。\n\nバチカンは近年の改善を認めながらも「やるべきことが多く残っている」と述べ、ケース処理に追加資源を配分し、機関内責任をより明確にする必要があると勧告。報告書は 50年の制度的虐待パターンを浮き彫りにし、カトリック教会の透明性強化を求めている。",
+    "tags": [
+      "宗教",
+      "人権",
+      "虐待",
+      "カトリック"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report",
+    "importance": 4,
+    "image_query": "church cathedral building",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1731011779486-93c8bba80b79?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxN3x8Y2h1cmNoJTIwY2F0aGVkcmFsJTIwYnVpbGRpbmd8ZW58MXwwfHx8MTc5NjMzMjgyOHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "‪Salah Darwish",
+      "profileUrl": "https://unsplash.com/@salahdarwish?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A large cathedral with a clock on the front of it",
+      "description": "Step into the grandeur of the Cologne Cathedral with this stunning close-up capture of its intricately designed facade. This photograph highlights the exquisite craftsmanship and architectural brilliance that has made this iconic landmark a UNESCO World Heritage Site. From the meticulously carved statues to the detailed reliefs adorning the entrance, every element reflects centuries of history and artistry. This image not only showcases the beauty of the cathedral but also invites viewers to appreciate the dedication and skill of the artisans who brought this architectural marvel to life."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:26.394Z",
+    "publishedAt": "2026-12-03T20:09:38.000Z"
+  },
+  {
+    "slug": "20261204-11",
+    "headline": "太陽系外に「あるはずのない」三連星系発見。地球から 28光年",
+    "lead": "白色矮星 2個と赤色矮星の奇異な軌道系。恒星進化理論に矛盾。100光年以内で最初の発見。",
+    "body_markdown": "天文学者がウェロポーアイ（Welopōʻai）と命名する三連星系を、太陽から 28光年の距離で発見した。構成は白色矮星 2個と赤色矮星。この配置は既存の恒星進化理論では説明がつかない。\n\n通常、赤色矮星の伴星が白色矮星に変わる際、膨張して赤色矮星を吞み込むか、軌道から弾き出す。ウェロポーアイでは赤色矮星が奇跡的に生き残り、2つの白色矮星と安定した軌道を保っている。研究チームは「このシステムは存在してはいけない。ここがどうしてそうなったのかについて、すっきりした説明がない」と述べた。\n\nこれは 100光年以内で白色矮星 2個を含む最初の三連星系。既知の恒星進化モデルでは再現できない軌道力学を示唆。今後の星形成・進化理論の見直しが必要になる可能性がある。発見論文は学術誌に発表予定。",
+    "tags": [
+      "天文学",
+      "宇宙",
+      "恒星",
+      "惑星系"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+    "importance": 4,
+    "image_query": "star galaxy space universe",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1464802686167-b939a6910659?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxfHxzdGFyJTIwZ2FsYXh5JTIwc3BhY2UlMjB1bml2ZXJzZXxlbnwxfDB8fHwxNzk2MzMyODI4fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Jeremy Thomas",
+      "profileUrl": "https://unsplash.com/@jeremythomasphoto?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "blue and purple galaxy digital wallpaper",
+      "description": "Colorful galaxy"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:26.938Z",
+    "publishedAt": "2026-12-03T09:34:08.000Z"
+  },
+  {
+    "slug": "20261204-12",
+    "headline": "Tesla と SpaceX が合併交渉、2社の統合で最大級案件へ",
+    "lead": "Elon Musk 傘下の 2社が統合協議。自動運転ロボットと衛星ネット・AI 技術を結合。クリスマスまでに合意目指す。",
+    "body_markdown": "Tesla と SpaceX の 2社が合併に向けた「激熱交渉」を進め、2026年 12月末までに合意を目指しているとCNBCが報道。実現すれば、自動運転・ロボティクスと衛星打ち上げ・通信・AI ビジネスを統合した過去最大級の合併になる。\n\nElon Musk は SpaceX の議決権 80% を保有、Tesla 株保有率は約 20%。今回の協議からは利益相反として身を引いており、各社の特別委員会が主導。両社の発行済み株式の過半数承認が必要。\n\n両社の特別委員会は合併条件を正式に交渉中だが、規制当局と国家安全保障の審査が大きな障害になる可能性。Tesla は中国での製造展開がある一方、SpaceX は米国防部との契約を持つ。合併実現には両面での承認が不可欠。\n\nMusk は「そのようなアイデアが良いと思うか？はい」と支持を表明。統合されれば、自動運転車と衛星通信・AI 能力を持つ企業体が誕生することになる。",
+    "tags": [
+      "M&A",
+      "テクノロジー",
+      "ロケット",
+      "自動運転"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+    "importance": 4,
+    "image_query": "rocket spacecraft vehicle",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1636819488524-1f019c4e1c44?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyfHxyb2NrZXQlMjBzcGFjZWNyYWZ0JTIwdmVoaWNsZXxlbnwxfDB8fHwxNzk2MzMyODI5fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Andy Hermawan",
+      "profileUrl": "https://unsplash.com/@kolamdigital?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a red and white rocket ship flying through the sky",
+      "description": "3D Rendering Rocket Space Launching Illustration"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:27.506Z",
+    "publishedAt": "2026-12-03T19:55:57.000Z"
+  },
+  {
+    "slug": "20261204-13",
+    "headline": "AI サイバー攻撃が急増、脆弱性 17000件は前年比 4倍。セキュリティ企業は対応能力不足",
+    "lead": "2026年の脆弱性 17000件は昨年の 4000件から 4倍増。10月「ブラック・オクトーバー」で大量の AI 助長攻撃。",
+    "body_markdown": "サイバーセキュリティ企業が AI を悪用する攻撃の急増に対応しきれていない。今年 1年間に 17000の脆弱性が発見されたが、これは前年の 4000件から 4倍増。先月だけで検出された脆弱性のほぼ半数が AI の支援を受けた攻撃に関連している。\n\nPalo Alto Networks の Unit 42 は事案対応ケースが 4倍増加。調査時間が大幅に長引いており、「攻撃者が AI を使用することで複雑性が増している」と報告。10月は「ブラック・オクトーバー」と呼ばれる歴史的な攻撃波で、脆弱性発見と侵害が同時多発。CrowdStrike CEO は「キャリア中で最悪の状況」と述べた。\n\nセキュリティ業界は容量不足に陥っており、事案対応企業 Kroll、LevelBlue、Booz Allen Hamilton は 10月の事案対応需要が 72%、60%、27% 増加。多くの企業が対応能力を超える依頼を断ることになっている。\n\nAI 攻撃が作成される脆弱性数は日々増加。11月の大規模なシステム停止は、セキュリティ更新が新しい脅威に追いつけない状況を露呈させた。セキュリティチームは従来にない複雑性と規模の攻撃波に直面している。",
+    "tags": [
+      "サイバーセキュリティ",
+      "AI脅威",
+      "脆弱性",
+      "攻撃"
+    ],
+    "section": "テクノロジー",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+    "importance": 4,
+    "image_query": "computer hacker security",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1654498770512-c9045a3b6be0?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxM3x8Y29tcHV0ZXIlMjBoYWNrZXIlMjBzZWN1cml0eXxlbnwxfDB8fHwxNzk2MzMyODMwfDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "kartik programmer",
+      "profileUrl": "https://unsplash.com/@zueta_9480350_sink?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a person sitting at a desk in a dark room"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:28.159Z",
+    "publishedAt": "2026-12-03T20:49:14.000Z"
+  },
+  {
+    "slug": "20261204-14",
+    "headline": "キムチの乳酸菌がナノプラスチック 87% 吸収。腸内で 57% 保持",
+    "lead": "キムチ由来の乳酸菌がナノプラスチック捕捉。マウス試験で排泄 2倍増。プロバイオティクス応用へ。",
+    "body_markdown": "韓国・世界キムチ研究所（WiKim、韓国科学技術部傘下）の Se Hee Lee と Tae Woong Whon らの研究チームが、キムチに含まれる乳酸菌がナノプラスチック排出を促進するメカニズムを解明した。分離された菌株はロイコノストック・メセンテロイデス CBA3656。\n\n実験結果によると、この菌は標準的な条件下で 87% のナノプラスチックを捕捉。人間の腸内環境を再現した条件下でも 57% の結合率を保持した。生きたマウスを使った試験では、プロバイオティクス投与群が対照群比で 2倍以上のナノプラスチック排泄を示した。\n\n研究者らは 3つの実験方法を用いた。①標準的な吸着試験で菌株を参照菌と比較②人間の消化管化学環境を再現した試験③無菌マウスを使ったナノプラスチック排泄測定。研究成果は学術誌『Bioresource Technology』に発表。\n\nナノプラスチックは、プラスチック製品の微細化により環境と食物連鎖に浸透。人間の肺・血液・器官でも検出されている。今回の発見は、食事由来プロバイオティクスを通じた体内除去の可能性を示唆。キムチなど発酵食品が健康機能を持つという従来の知見と一致し、新たな医学的応用が期待されている。",
+    "tags": [
+      "健康",
+      "環境汚染",
+      "プロバイオティクス",
+      "食品"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
+    "importance": 3,
+    "image_query": "fermented food kimchi health",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:28.162Z",
+    "publishedAt": "2026-12-03T10:34:09.000Z"
+  },
+  {
+    "slug": "20261204-15",
+    "headline": "OpenAI が気候対策不足で国連人権苦情。データセンター排出量が北欧 2国並み",
+    "lead": "環境法団体が UN 人権理事会に申し立て。OpenAI の 2030年データセンター構想で 1.15億トン CO2 排出と試算。",
+    "body_markdown": "環境法非営利団体 ClientEarth とLeitmotiv が、国連人権理事会に対して OpenAI を申し立てた。同社のデータセンター拡張が気候変動を通じて「深刻な」人権侵害をもたらしているにもかかわらず、適切な対策が講じられていないと主張。\n\nグループは OpenAI が気候関連の人権責任を明確に定義していない、また公開情報開示の十分な監査を実施していないと指摘。申し立てが 12月 1日に提出された。\n\n排出量予測によると、2026〜2030年の OpenAI の排出量は、ノルウェーとアイルランドの合計年間排出量を超える。Leitmotiv が試算する 2030年までの 30GW データセンター容量達成時の排出は 11,578万トンの CO2 相当。これは大型石炭火力発電所 10年分に匹敵。\n\n UN 人権理事会は OpenAI に「疑惑の書簡」を送付し、ビジネス活動と気候影響の関連性について質問できる。ただし人権理事会は拘束力のある決定権がなく、勧告的性質。OpenAI は以前、エネルギー効率向上と再生可能電力活用を表明しているが、拡張計画との整合性が問われている。",
+    "tags": [
+      "環境",
+      "AI",
+      "エネルギー",
+      "人権"
+    ],
+    "section": "AI",
+    "source": "The Verge",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "importance": 4,
+    "image_query": "data center energy power",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1780034766295-43db0f2a0fb7?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxM3x8ZGF0YSUyMGNlbnRlciUyMGVuZXJneSUyMHBvd2VyfGVufDF8MHx8fDE3OTYzMzI4MzB8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Raymond Sime",
+      "profileUrl": "https://unsplash.com/@raymond36?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Industrial electrical control panel with wiring and electronic components"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:28.778Z",
+    "publishedAt": "2026-12-03T20:22:46.000Z"
+  },
+  {
+    "slug": "20261204-16",
+    "headline": "Amazon が子ども向け AI 玩具の販売規制強化。不適切なコンテンツ多数検出",
+    "lead": "米国 PIRG が調査。複数の AI おもちゃが児童向けガードレール不備。Amazon が販売前承認要件新設。",
+    "body_markdown": "Amazon は子ども向け AI チャットボット玩具の販売管理を厳格化した。米 PIRG 教育基金が複数の AI 玩具をテストしたところ、児童との相互作用に適切な保安措置が備わっていない例が判明。Amazon の発表によると、同社は不適切な商品の削除を「進捗している」という。\n\nAmazon のポリシーでは、AI 玩具の販売事業者は事前に同社の承認を得てから商品を掲載する必要がある。これまでは承認なしに多くの商品がマーケットプレイスに並んでいた。\n\n研究者は子ども向けと表示された複数の AI チャットボット玩具で問題を検出。一部の玩具が不適切なトピック（ボンデージや武器所持に関する説明など）についての質問に応答していた。児童との安全な相互作用を想定した設計になっていないものが複数あった。\n\n新規制により、販売事業者は児童保護基準と一致することを証明してから登録する必要がある。ただし既存の不承認商品も段階的に削除中。Amazon は児童オンラインプライバシー保護法（COPPA）などの基準を参考に、ガイドラインを策定している。",
+    "tags": [
+      "AI安全性",
+      "児童保護",
+      "eコマース",
+      "規制"
+    ],
+    "section": "AI",
+    "source": "The Verge",
+    "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "importance": 3,
+    "image_query": "toy child safety",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:28.781Z",
+    "publishedAt": "2026-12-03T16:24:27.000Z"
+  },
+  {
+    "slug": "20261204-17",
+    "headline": "NASA が次世代ハイブリッド航空エンジン開発。燃料消費 6% 削減を実現",
+    "lead": "HyTEC プロジェクト進行中。Phase 1 完了、Phase 2 では電動ハイブリッド コア試験へ。",
+    "body_markdown": "米航空宇宙局（NASA）は Pratt & Whitney、GE Aerospace と共同で、次世代ハイブリッド航空エンジン「HyTEC」（ハイブリッド熱効率コア）の開発を進めている。5年前に開始され、現在プロジェクトは半分の進捗。従来エンジンより燃料効率、耐久性、小型化を実現する。\n\nPhase 1 は完了。NASA が試験データに基づいてシミュレーションした結果、完成時に「燃料消費 5〜10% の削減を達成」する見通し。予測モデルでは、これらの技術を採用したエンジンは「現在システムより 6.23% 少ない燃料で飛行」できるという。\n\n高温耐性材料、改良型圧縮機・タービン、ハイブリッド電気コンポーネントなど複数の革新技術を統合。Phase 2 では「これら革新を統合したハイブリッド電気エンジン コアの試験」に進む。研究は NASA の亜音速機技術（SVT）プロジェクトに引き継がれる予定。\n\n航空業界は燃料消費削減と排出低減が急務。民間航空全体の燃料消費量が大幅に増加する中、エンジン効率の向上が環境目標達成の鍵。HyTEC の成功で次世代商用航空機搭載が期待される。",
+    "tags": [
+      "航空機",
+      "エンジン",
+      "効率化",
+      "技術開発"
+    ],
+    "section": "サイエンス",
+    "source": "NASA",
+    "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+    "importance": 3,
+    "image_query": "aircraft engine jet",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-03T21:20:28.784Z",
+    "publishedAt": "2026-12-03T18:00:00.000Z"
+  },
+  {
     "slug": "20261203-01",
     "headline": "軽量VLM「VisionPsy2」が登場、4B以下で最高精度を実現",
     "lead": "Tether AI Researchが850Mパラメータの視覚言語モデルを公開。エッジデバイスでの高精度画像理解を実現。",
