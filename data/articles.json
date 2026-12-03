@@ -1,5 +1,500 @@
 [
   {
+    "slug": "20261203-01",
+    "headline": "軽量VLM「VisionPsy2」が登場、4B以下で最高精度を実現",
+    "lead": "Tether AI Researchが850Mパラメータの視覚言語モデルを公開。エッジデバイスでの高精度画像理解を実現。",
+    "body_markdown": "Tether AI Researchが新型オンデバイス視覚言語モデル「VisionPsy2」を発表しました。VisionPsy2には850Mパラメータ版と490Mパラメータ版の2つバージョンが用意されています。\n\n850M版は26個のマルチモーダルベンチマークで平均69.30スコアを達成し、同規模以下のVLM（視覚言語モデル）で最高精度です。同等精度の他モデルと比べて1.8～3.9倍高速であり、メモリ効率も優れています。特に文書理解タスク（DocVQA 95.55%）と科学的推論（ScienceQA 88.89%）で優秀な成績を示しています。\n\nこのモデルはローカル・プライベート環境での利用を想定しており、スマートフォンやロボット、エッジサーバーなどオンデバイスで動作させられます。文書・チャート認識、ローカルな視覚質問応答、カメラベースのAIアシスタント機能などの用途が想定されています。\n\nエッジでのAI利用が広がる中、小型・高速・高精度のVLMの需要は高まっています。これまでクラウドに依存していた画像解析処理をローカルで実行できるようになれば、プライバシー保護とレイテンシ低下の両立が可能になります。VisionPsy2はこうした需要に応える選択肢として注目されそうです。Apache 2.0ライセンスで、Hugging Faceで公開されています。",
+    "tags": [
+      "AI",
+      "ビジョンモデル",
+      "エッジAI",
+      "オンデバイスAI"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "importance": 5,
+    "image_query": "neural network computer vision",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:26.295Z",
+    "publishedAt": "2026-12-03T05:01:31.000Z"
+  },
+  {
+    "slug": "20261203-02",
+    "headline": "OpenAI調査：推論モデル需要が3.5倍に急増、技術職が牽引",
+    "lead": "2026年4月から11月にかけて、ビジネスユーザーの推論モデル利用が3.5倍に拡大。エンジニアリング部門が主導。",
+    "body_markdown": "OpenAIの経済研究チームが発表した分析によれば、2026年4月から11月にかけてビジネスユーザーの推論モデルへのリクエストが3.5倍に急増しました。この成長は、全体的なAPI利用増加率（1.4倍）をはるかに上回っています。\n\n推論モデルは、より複雑で時間をかける問題解決に用いられるもので、従来の生成タスクとは異なります。この期間、OpenAIは高性能なモデルファミリーを段階的にリリースしており、4月の「GPT-5.5」、7月の「GPT-5.6」、9月の「GPT-6」がそれぞれ新型機能を追加してきました。これらの新モデルへの移行が、推論モデル利用の急増につながった可能性があります。\n\nセクション別に見ると、技術職・エンジニアリング部門・IT職が最も推論モデルを活用しており、営業や事務職の利用頻度は低い傾向にあります。ベンチマーク性能の向上が大きい部門ほど、推論モデルの利用シェアが伸びているという相関も観測されています。\n\nこの傾向は、複雑な問題解決を要する業務でのAI活用が加速していることを示唆しています。エンジニアリングやコード生成、データ分析など、推論が必要なタスクほど、より高度なモデルへの需要が集中していることが明らかになりました。企業のAI投資が、単なる効率化から戦略的な競争力強化へシフトしていく兆候と言えます。",
+    "tags": [
+      "AI",
+      "ビジネス",
+      "推論モデル",
+      "需要分析"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "importance": 5,
+    "image_query": "data analysis business intelligence",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:26.442Z",
+    "publishedAt": "2026-12-02T20:00:00.000Z"
+  },
+  {
+    "slug": "20261203-03",
+    "headline": "MolmoWeb 2が強化学習で大幅進化、Webタスク成功率75.3%を達成",
+    "lead": "Allen Instituteのビジュアル Webエージェント「MolmoWeb 2」、強化学習により複雑なWeb操作タスクを75.3%成功率で実行。",
+    "body_markdown": "Allen Instituteが発表したビジュアル Webエージェント「MolmoWeb 2」は、強化学習（RL）による性能向上で、複雑なWeb操作タスクを高精度で実行できるようになりました。27Bパラメータモデルの場合、Online-Mind2Webベンチマークで成功率が64.8%から75.3%に向上し、Odysseysでは37.8%から46.0%へ改善しました。\n\nこの進化により、MolmoWeb 2はClaude Opus 4.6（44.5%）を上回る実行率を達成しています。強化学習による反復的な改善が功を奏した形です。MolmoWeb 2は4B、中規模、27Bの3つのサイズで提供され、各レイヤーが異なる用途に対応します。WebVoyagerベンチマークでは94.2%のスコアを記録し、各種Webタスク（情報検索・フォーム入力・複数ステップのワークフロー）に対応しています。\n\n安全性にも配慮が払われており、WebTailBench-Refusalsテストで有害なリクエストの95.5%を正しく拒否します。開発者向けには、モデルの重み、34,000件のブラウジング軌跡を含むトレーニングデータ、推論コードを公開しており、特定ドメインやワークフローへのカスタマイズが可能です。\n\nこれにより、開発者はレストラン予約の自動検索やGitHubのリサーチ、オンライン購入など、多様なタスク自動化を構築できるようになります。Web操作AIの実用段階への進展は、ホワイトカラー業務の自動化を加速させる可能性があります。",
+    "tags": [
+      "AI",
+      "Webエージェント",
+      "強化学習",
+      "自動化"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "importance": 5,
+    "image_query": "web browser automation robot",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:26.685Z",
+    "publishedAt": "2026-12-02T15:59:23.000Z"
+  },
+  {
+    "slug": "20261203-04",
+    "headline": "EVA-Benchが9言語対応へ、AI評価の「英語バイアス」を明らかに",
+    "lead": "ServiceNow AIがマルチリンガル評価ベンチマークを発表。英語での高性能が他言語で必ずしも再現されず、言語固有の課題が浮き彫りに。",
+    "body_markdown": "ServiceNow AIが発表した「EVA-Bench Multilingual」は、エンタープライズAIシステムの多言語評価を行う新しいベンチマークです。英語、フランス語、スペイン語、イタリア語、ドイツ語、オランダ語、日本語、韓国語、ヒンディー語の9言語をカバーし、航空、医療HR、IT サービス管理の3ドメインで評価を実施しています。\n\n調査結果は衝撃的です。全システム平均で、非英語言語の性能は英語から大きく低下します。EVA-Aでは17ポイント、EVA-Xでは11ポイント下降。特に日本語（-35ポイント）と韓国語（-26ポイント）で急落し、ドイツ語がもっとも英語に近い（わずか数ポイント差）結果となりました。\n\nもっと驚くべき発見は、「英語ランキングは他言語で成立しない」ということです。英語ベンチマークで上位のシステムが、特定言語では大きく性能が低下することもあります。最高性能のシステムでさえ、全9言語で一貫した精度を達成しているのは12%に過ぎません。\n\nエラーの主要因は言語固有の問題です。日本語の「キュー」（文字と数字の9）といった同音異字、動詞の性の一致、異なる文字体系（スクリプト）間での識別子変換エラーなどが多く報告されています。これらは英語では一般的でない課題です。\n\nこの研究は、AI評価の「英語バイアス」を明らかにしました。グローバルAI戦略を考える企業は、言語別の実パフォーマンスを改めて検証する必要があります。",
+    "tags": [
+      "AI",
+      "ベンチマーク",
+      "多言語",
+      "評価"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "importance": 5,
+    "image_query": "language translation global communication",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:26.913Z",
+    "publishedAt": "2026-12-02T15:06:47.000Z"
+  },
+  {
+    "slug": "20261203-05",
+    "headline": "AI企業8社が量子耐性暗号への移行を共同声明、NIST基準の採用を加速",
+    "lead": "Amazon・Google・Microsoft・OpenAIら、米国政府ガイダンスに基づき、NIST の量子耐性暗号基準への移行をインターネット全体で推進。",
+    "body_markdown": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社が、量子耐性暗号への移行を促す共同声明を発表しました。この声明は米国政府の政策ガイダンスを支持するもので、将来の量子コンピュータによる暗号解読に備えた安全保障戦略です。\n\n声明は、全組織に対して NIST（米国立標準技術研究所）が定めた量子耐性暗号基準（Post-Quantum Cryptography PQC standards）への移行を推奨しています。量子コンピュータは、現在のRSA・楕円曲線暗号といった暗号体系を原理的に破ることができる可能性があり、今後数十年で実現化すれば、現在の通信記録が事後的に解読される「後で量子化（Harvest Now, Decrypt Later）」攻撃のリスクが生じます。\n\n8社は、この移行が「可能な限り早期に加速される必要がある」と明記しており、単に自社内の対応に留まらず、組織・政府を含むインターネット全体での実装支援を進める方針を掲げています。これは、金融・防衛・医療など重要インフラをはじめ、全セクターが取り組むべき課題と位置付けられています。\n\n量子暗号への移行には数年単位の準備期間が必要とされており、特にレガシーシステムを抱える組織ではその期間がさらに長くなる可能性があります。今回の共同声明は、政府と主要企業が一体となって、この移行を促すシグナルとなります。",
+    "tags": [
+      "セキュリティ",
+      "暗号化",
+      "量子コンピュータ",
+      "政策"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "importance": 5,
+    "image_query": "cybersecurity encryption digital",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:27.033Z",
+    "publishedAt": "2026-12-02T08:00:00.000Z"
+  },
+  {
+    "slug": "20261203-06",
+    "headline": "Leave a Nestが OpenAI Dots導入、44個のAIエージェントで自動運用",
+    "lead": "日本の企業が OpenAI Dots（自律エージェント）44個を配置。スライド検証から利用管理まで、Slack上で完全自動化。",
+    "body_markdown": "日本のプロダクト企業・Leave a Nestが、OpenAIの自律エージェント「Dots」を大規模導入し、社内運用を自動化しています。2026年11月時点で44個の活動中のdotが配置されており、複数の業務を並行処理しています。\n\nCIO・Yoshida氏の事例が象徴的です。東京での Salesforce World Tour 開催前日、彼のdotが Google Slides のスライド37を自動検証し、過去の情報が載ったまま（Slack上で既に修正済み）であることを検出。修正案も提案し、プレゼン直前の事故を防ぎました。Yoshidaは「ask a question, get an answer」とdotとのやり取りを説明しており、人間が指示しなくても問題を見つけて提案する能力が評価されています。\n\nもう1つの活用は ChatGPT 利用限度の管理です。従業員の日々の利用状況を自動集計し Slack に報告。利用限度増加リクエスト、上司レビュー、最終承認のすべてが単一のSlackスレッド内で完結し、メールやチケット管理システムの手間を削減しています。\n\nセキュリティ監視も Dots が担当しており、Yoshidaが属さないチャネルからのデータ漏洩懸念を独立して検出・報告するなど、人間が見落としがちなリスクを捕捉しています。\n\nYoshidaは Codex で開発、Dots で情報集約・整理、両者を明確に役分けしていると述べており、エージェント×API の組み合わせが組織の自動運用層になる段階が来ていることを示唆しています。",
+    "tags": [
+      "AI",
+      "エージェント",
+      "自動化",
+      "業務効率"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/leave-a-nest",
+    "importance": 4,
+    "image_query": "automation workflow business",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:27.153Z",
+    "publishedAt": "2026-12-02T20:00:00.000Z"
+  },
+  {
+    "slug": "20261203-07",
+    "headline": "GoDaddyが OpenAI Daybreak でセキュリティテスト自動化、開発速度を維持",
+    "lead": "GoDaddyがエンタープライズセキュリティを OpenAI Daybreak（Blue/Red）で統合。開発時にセキュリティ脆弱性を自動検出。",
+    "body_markdown": "GoDaddyは OpenAI Daybreak を活用した自動セキュリティテストプラットフォームを構築し、開発スピードとセキュリティのバランスを実現しています。\n\nDaybreakは2つのモデルで構成されています。**Daybreak Blue** は開発者のコード審査サポートに専従し、潜在的なセキュリティ問題を特定して、対応優先度を評価します。**Daybreak Red** はセキュリティチーム向けで、攻撃者の視点から製品の弱点をテストし、実際の攻撃シナリオに基づく検証を行います。\n\nCISO（情報セキュリティ責任者）のSarath Geethakumar氏は、「AIにより製品開発のペースを維持しながら、新たなセキュリティリスク導入を防止できた」とコメントしており、AI導入の効果を明確に示しています。\n\nこれまで、セキュリティ検証は開発フロー外の後工程になりやすく、発見から修正までの遅延が開発リズムを乱していました。GoDaddyはこのプロセスを逆転させ、新製品リリースや大型機能拡張時にセキュリティチェックを組み込みの形に。自動テスト環境を通じて脆弱性を早期に浮き彫りにすることで、修正コストと時間を削減しています。\n\n現在、蓄積したレガシーシステムへも適用を拡大中。システム間の依存関係を理解させることで、単一の脆弱性が及ぼす波及範囲を予測し、優先的に対応する対象を特定できるようになっています。開発組織全体への AI セキュリティ検査の組み込みは、エンタープライズの新しいスタンダードになる兆候を示しています。",
+    "tags": [
+      "AI",
+      "セキュリティ",
+      "自動化",
+      "開発"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/godaddy",
+    "importance": 4,
+    "image_query": "cybersecurity code testing",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/business/customer-stories/godaddy",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:27.255Z",
+    "publishedAt": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "slug": "20261203-08",
+    "headline": "Momenticが AI QA で4.6倍のバグ検出、2,400社以上が導入",
+    "lead": "Momentic の OpenAI 搭載 QA エージェント「Mo」が、3ヵ月で 3.6M+ のテストを実行。UI変更時のテスト更新も自動化。",
+    "body_markdown": "スタートアップ企業 Momentic が OpenAI のモデルを活用した AI QA エージェント「Mo」を提供しており、2026年9月から11月の3ヵ月間で、約2,400+ の組織が導入しています。\n\n成果は顕著です。3ヵ月間で **1.2M件のコミットをテスト**し、**3.6M+ のテスト実行**を処理。15,000+ のセッションが2,400社以上で利用されており、企業向けQA自動化のデファクトスタンダードになりつつあります。\n\nMoの特筆すべき能力は **4.6倍のバグ検出率**（QA Bench ベンチマーク結果）です。従来のテストスイートは事前定義されたシナリオに依存し、UI変更時に古い手順で失敗する「脆いテスト」の問題がありました。Momentic はこれを逆転させ、エージェントが新しいワークフロー構造を自動識別し、テストを自ら更新します。\n\nこの自動化により、エンジニアは「テストの保守」という名目の手作業から解放されます。ログイン画面のレイアウト変更、新しい支払いフロー、機能フラグの導入時など、従来はテスト設定の更新に数時間かかっていた作業が、Moが自動で対応するようになります。\n\nAI コーディングツール（Cursor、Codex等）が開発速度を加速させている中で、検証層も同等のスピードで自動化される必要があるという課題認識が、Momentic の成長を支えています。企業がAI開発を本格化させるほど、AI QA エージェントへの依存度は高まる構図になっています。",
+    "tags": [
+      "AI",
+      "QA自動化",
+      "テスト",
+      "開発"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/momentic",
+    "importance": 4,
+    "image_query": "software testing automation quality assurance",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/business/customer-stories/momentic",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:27.376Z",
+    "publishedAt": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "slug": "20261203-09",
+    "headline": "Nvidia CEO Huang、議会で立場を変更、チップ迂回流用を認める",
+    "lead": "Jensen Huang が連邦議会証言で「Megaspeed によるチップ流用はない」から「流用は起きたが当社関与なし」に。先ほどの否定から反転。",
+    "body_markdown": "Nvidia の CEO・Jensen Huang が米議会の公開・非公開ヒアリングで矛盾した証言を行い、議員から批判を受けています。\n\nHuang は CNBC の取材で「Megaspeed がチップを中国に流用しているとは信じていない」と明言。しかし議員の質問に対しては、先週の非公開会議での証言が異なっていたと指摘されています。Rep. Brian Mast 議員によれば、Huang は先ほど、チップ流用の懸念を「中国のプロパガンダ」と却下していたとのこと。\n\n今回の証言では、流用自体は「起きた」ことを認めながらも、「Nvidia は関与していない」と主張。ただし、Megaspeed の経営幹部である Alice Huang が中国インテリジェンスの資産（エージェント）ではないかという疑惑については、Huang は否定し「彼女と機密情報をシェアしたことはない」とコメントしています。\n\nNvidia は「米国の国家安全保障が最優先」との立場声明を発表し、Megaspeed の活動についての調査継続を表明しています。ただし、CEO の証言の一貫性に関する議会の疑問は払拭されず、Nvidia のコンプライアンス・透明性姿勢が今後の焦点になりそうです。",
+    "tags": [
+      "テクノロジー",
+      "Nvidia",
+      "政策",
+      "国家安全保障"
+    ],
+    "section": "テクノロジー",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+    "importance": 4,
+    "image_query": "semiconductor manufacturing technology",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1581093803931-46e730e7622e?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw1fHxzZW1pY29uZHVjdG9yJTIwbWFudWZhY3R1cmluZyUyMHRlY2hub2xvZ3l8ZW58MXwwfHx8MTc5NjI4OTg2OHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "ThisisEngineering",
+      "profileUrl": "https://unsplash.com/@thisisengineering?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "blue and silver industrial machine",
+      "description": "Testing tennis balls"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:28.283Z",
+    "publishedAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "slug": "20261203-10",
+    "headline": "UAE の Lana Nusseibeh が UN 事務総長に立候補、スーダン紛争を中心に",
+    "lead": "元 UAE 外相が国連事務総長選に出馬。UAE がスーダンの勢力を武装させたという疑惑をかかえつつ、「独立した UN」を主張。",
+    "body_markdown": "UAE の Lana Nusseibeh が国連事務総長の候補者として立候補を表明しており、スーダン紛争を「UN 事務総長の第一の責務」に位置づけています。\n\nNusseibeh は「初日から Sudan ファイルを私のオフィスの中心に置く」と述べており、スーダンの人道危機が次期事務総長の最優先課題だと主張しています。ただし、彼女の出馬をめぐって、複雑な政治的背景があります。\n\n2024年に UN が発表したレポートは、UAE がスーダンの反政府勢力「Rapid Support Forces」に武器を供給したと示唆。Abu Dhabi はこれを否定していますが、Nusseibeh 自身は2026年10月まで UAE の外相を務めており、その前は UN 代表として10年間 UAE を代表していました。つまり、スーダン紛争で疑惑を受ける UAE から、独立した UN 事務総長へ—という転換が、果たして可能か、という問題が生じます。\n\nNusseibeh は「私のオフィスはいかなる政府の代弁もしない。国連憲章に応答するのみ」と独立性を主張し、すべての政府に対して統一的な基準を適用し、UN の独立報告メカニズムを守ると表明しています。\n\nしかし批判も多くあります。スーダンのアドバイザーは、UAE の疑惑に対する十分な説明や責任追及への支持を欠いていると指摘。Nusseibeh の政界からの退出が「遅すぎた」と見なす声もあります。一方、安保理常任理事国の中では彼女への反対が最も少ないと報じられており、暗黙の候補として支持を集める可能性も残っています。",
+    "tags": [
+      "国際・地政学",
+      "国連",
+      "スーダン",
+      "UAE"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/3/lana-nusseibehs-un-bid-puts-sudan-war-and-independence-at-heart-of-un-power",
+    "importance": 4,
+    "image_query": "united nations headquarters diplomacy",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1750074275438-ea58d3025346?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw4fHx1bml0ZWQlMjBuYXRpb25zJTIwaGVhZHF1YXJ0ZXJzJTIwZGlwbG9tYWN5fGVufDF8MHx8fDE3OTYyODk4Njh8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Zoshua Colah",
+      "profileUrl": "https://unsplash.com/@zoshuacolah?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "The united nations headquarters stands tall",
+      "description": "The United Nations Headquarters in New York City, seen from across the East River. The tall, glass-faced Secretariat Building stands prominently, embodying modernist architectural design. At its base lies the General Assembly Building, a horizontal structure where representatives from around the world convene. This iconic complex, situated in Midtown Manhattan, serves as a global hub for diplomacy and international policy. The waterfront view highlights the UN’s presence as both a political and architectural landmark in New York City."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:28.829Z",
+    "publishedAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "slug": "20261203-11",
+    "headline": "スペイン極右 Vox が躍進、33議席から52議席へ、保守政権の形成に影響",
+    "lead": "スペイン11月選挙で Vox が16% 獲得、議席を大幅増加。保守党（PP）はVox支持を必要とし、強硬な排外主義政策が台頭へ。",
+    "body_markdown": "スペインの極右政党 Vox が2026年11月の選挙で著しく躍進しました。得票率16% で、下院議席を33から52へと大幅に増加。保守党（PP）が32% で勝利しましたが、政権を組閣するには Vox の議会支持が不可欠な状況になっています。\n\nVox の政策は単なる政治的主張を超え、スペインの社会構成と「民族文化的継続性」を根本的に変えようとしています。その中核は3つの概念です。\n\n**第一は「国民優先」**：スペイン国民に対する公的資源のアクセスを外国人より優先する政策。住宅申請を見ると、外国生まれの個人の46～52% が残存要件を満たさないのに対し、スペイン生まれは97% が適格になります。これは制度的な排除メカニズムです。\n\n**第二は「規制緩和」**：移民支援に関わる NGO の補助金削減や、多文化主義を推進する機関の廃止。\n\n**第三は「再移民」**：スペインに在住する800万人の外国系人口に対する強制送還を掲げており、事実上、スペインの人口構成を大きく変える政策です。\n\nドイツやフランスの保守主流派は極右との連立に抵抗していますが、スペイン PP は異なる姿勢。既に自治州レベルでは Vox の排外主義的政策の多くを受け入れています。EU 家庭問題担当委員は「国民優先」法がヨーロッパ法に違反すると指摘しており、EU レベルでの紛争も予想されます。",
+    "tags": [
+      "国際・地政学",
+      "スペイン",
+      "極右",
+      "政治"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/opinions/2026/12/3/spains-far-right-turn-is-about-more-than-politics",
+    "importance": 4,
+    "image_query": "parliament politics election europe",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1790848905308-a326e258ccd3?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMHx8cGFybGlhbWVudCUyMHBvbGl0aWNzJTIwZWxlY3Rpb24lMjBldXJvcGV8ZW58MXwwfHx8MTc5NjI4OTg2OXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Krisztian Tabori",
+      "profileUrl": "https://unsplash.com/@ktabori?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "The Hungarian Parliament Building across the Danube river in Budapest at long exposure",
+      "description": "The Hungarian Parliament Building reflected in the smooth waters of the Danube."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:29.532Z",
+    "publishedAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "slug": "20261203-12",
+    "headline": "米ホームステッド法160年、アメリカの土地分配が生み出した風景遺産",
+    "lead": "1862年署名のホームステッド法が配分した270M+ エーカー。ネブラスカ最初の申請から、現在の農地・復元草原へ。",
+    "body_markdown": "1862年、エイブラハム・リンカーン大統領が署名したホームステッド法は、米国史上最大規模の土地再配分プログラムとなりました。政府は270百万エーカー以上の土地を配分し、160万件以上の成功した申請を処理しました。\n\nこの法律は、当時の進取の精神を体現しています。最初の申請は、ネブラスカ州ビアトリス近く。ダニエル・フリーマンが1863年1月1日に法律が発効してから約10分後に、160エーカーの土地を申請。彼の農地は、ホームステッド国立歴史公園として保存されており、現在は「最初の土地申請地」の記念地になっています。\n\n土地分配方式は、当時の調査官・トマス・ジェファーソンが提案した1マイル×1マイルの正方形グリッド制度に基づきました。セクション間の土地は道路用に確保され、この制度が生み出したのが、米国大陸を上空から見たときに見える「チェッカーボード状の風景」です。ネブラスカ州はこの法律を通じて、州内土地の45% を配分し、全参加州の中で最も高い割合となっています。\n\n現在、ホームステッド農地のほとんどはトウモロコシと大豆の栽培地になっています。一方で、フリーマンの農地の大部分は「背の高い草原」（tallgrass prairie）に復元され、農業から自然保護への転換の例となっています。160年を経た今、ホームステッド法が遺した風景は、米国の開拓期の歴史と、現代の環境保全の葛藤を映し出す遺産になっています。",
+    "tags": [
+      "サイエンス",
+      "アメリカ史",
+      "土地利用",
+      "環境"
+    ],
+    "section": "サイエンス",
+    "source": "NASA",
+    "link": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+    "importance": 4,
+    "image_query": "agricultural landscape farm fields drone view",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "credit": "NASA",
+      "creditUrl": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:29.842Z",
+    "publishedAt": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "slug": "20261203-13",
+    "headline": "火星探査ロボット Curiosity、感謝祭休業でも調査継続、49番目のドリル穴を達成",
+    "lead": "NASA の Curiosity が Sol 5084-5090 で複合地質調査。32m のドライブと接触科学分析、有機分子7種を検出。",
+    "body_markdown": "NASA の火星探査ロボット Curiosity が、2026年11月下旬のアメリカ感謝祭期間中も継続的な科学調査を実施しました。Sol（火星日）5084-5090（11月23日を含む1週間）の活動では、複雑な地質調査と段階的な位置移動を組み合わせた運用が行われています。\n\n活動計画は感謝祭の祝日を考慮し、月曜日（11月23日）にオペレーション集約。Curiosity は32メートルの「週末ドライブ」を実行してから観測シーケンスを開始、その後さらに20メートル移動して翌週の調査に備えています。\n\nターゲット地域は複雑な地質学的環境で、明るく粗い岩露頭と暗い物質層が混在しています。主要な調査地点は Kaslo・Grell Cove・Mount Blackadar などで、ChemCam の LIBS 分光法と MAHLI・APXS 接触科学を組み合わせた分析が行われました。Monkhead では暗い離散層を検証、Quesnel と Rossland では砂と浮遊物を分析しています。\n\nCuriosity は今月、**49番目のドリル穴あけに成功**。さらに、過去に検出されなかった有機分子を7種類新たに発見しました。これらの有機化合物は、火星の過去の化学環境と、微生物活動の可能性を探るうえで重要な手がかりになります。\n\n本来は観測縮小が予想される祝日期間でも、Curiosity チームは科学調査を最大化する運用を続けており、火星表面の地層構造・鉱物組成・化学特性の包括的な理解を深めています。",
+    "tags": [
+      "サイエンス",
+      "火星探査",
+      "宇宙",
+      "NASA"
+    ],
+    "section": "サイエンス",
+    "source": "NASA",
+    "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+    "importance": 3,
+    "image_query": "mars rover landscape alien planet",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:29.844Z",
+    "publishedAt": "2026-11-25T00:00:00.000Z"
+  },
+  {
+    "slug": "20261203-14",
+    "headline": "米、2032年までに8900万人の新規雇用見込み、AI技術が仕事を再編",
+    "lead": "グローバル経済が89Mの新規雇用を2032年までに創出見通し。ただし労働者の64%がスキル再取得が必要—AI による職種再編の影響。",
+    "body_markdown": "CNBC の報道によれば、世界経済が 2032年までに約8900万人の正味新規雇用を生み出す見通しです。ただし、同時に労働市場全体が大きく変容し、労働者スキルと職種需要のギャップが深刻化する懸念もあります。\n\n調査では、現在の労働者の64% が、AI による職種再編に対応するため、新たなスキルの習得・再取得が必要になる可能性があると指摘しています。新規雇用が創出される一方で、既存職の自動化・削減が並行して進むため、単純な「雇用増加」の数字だけでは、労働市場の実相は見えません。\n\n新規雇用が多く期待されるセクターは、AI・データサイエンス・クリーン・エネルギー・ヘルスケア・サイバーセキュリティなど、スキルが高度化する領域です。一方、ホワイトカラー業務（データ入力・事務処理・基本的な分析）の一部が自動化の対象になる可能性があります。\n\n企業と政府は、労働者の再スキル化プログラムの投資を加速させる必要があります。個々の労働者も、AI がコンテンツ化できないクリエイティブ・複雑問題解決・対人スキルへの投資を優先する戦略が、2032年の労働市場での競争力を決める分岐点になると考えられています。",
+    "tags": [
+      "ビジネス",
+      "雇用",
+      "AI",
+      "労働市場"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+    "importance": 3,
+    "image_query": "job training workforce development",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:29.844Z",
+    "publishedAt": "2026-12-03T02:44:30.000Z"
+  },
+  {
+    "slug": "20261203-15",
+    "headline": "中東ホルムズ海峡にて原油価格が96ドル/バレルに上昇、タンカー被害で市場混乱",
+    "lead": "ホルムズ海峡のタンカー鉱山被害で原油急騰。中東緊張がエネルギー市場に波及。",
+    "body_markdown": "中東の地政学的緊張が、グローバルエネルギー市場に直接的な影響を与えています。ホルムズ海峡で2隻のタンカーが海上機雷に触接触し、国際原油ベンチマークが1バレルあたり96ドルまで上昇しました。\n\nこれまで数週間は原油価格が下げ基調でしたが、海峡を通過するタンカーへの危害が現実化したことで、市場心理が一転。ホルムズ海峡は世界の原油流通の重要な通路であり、供給途絶のリスクが価格に即座に反映される仕組みになっています。\n\nイラン側の軍事的示唆もあり、地域紛争のエスカレーション懸念が前景化。ただし、実際の原油供給は大きく途絶していないため、現在の96ドル水準は「リスク・プレミアム」の色合いが強い状態です。\n\nエネルギー依存度の高い先進国経済は、この値動きに敏感に反応。製造コスト・輸送費・インフレ圧力へと波及する可能性があり、各国中央銀行の金融政策判断にも影響を与える要因になっています。",
+    "tags": [
+      "ビジネス",
+      "エネルギー",
+      "地政学",
+      "中東"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+    "importance": 3,
+    "image_query": "oil tanker strait shipping maritime",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:29.845Z",
+    "publishedAt": "2026-12-03T05:43:28.000Z"
+  },
+  {
+    "slug": "20261203-16",
+    "headline": "米国がシナ自動車メーカーを市場排除、BYD への経済・技術防衛",
+    "lead": "米国議会、中国自動車メーカー（BYDなど）のアメリカ市場参入を制限する法案を採決へ。地政学的競争が自動車産業へ波及。",
+    "body_markdown": "米国議会が、中国の自動車メーカー（BYD、Li Auto 等）のアメリカ市場参入を制限する法案の採決を準備しています。この法案が成立すれば、世界第2位の自動車市場である米国から、中国メーカーを実質的に排除することになります。\n\n背景にあるのは、電動自動車（EV）市場での競争激化です。中国は EV 製造で急速に進化し、コスト競争力でも北米メーカーを脅かし始めています。同時に、ジオポリティカルな対立（台湾、テクノロジー）の延長として、自動車産業への戦略的規制が強化される流れになっています。\n\nこの措置は「経済・技術防衛」の側面が強く、中国側の報復関税や「逆規制」を招く可能性があります。グローバル自動車産業は、地政学的分断のリスクに直面していることが明確になってきました。北米・ヨーロッパ・アジア で、「誰と取引するか」が政治的に決定される傾向が強まっています。",
+    "tags": [
+      "ビジネス",
+      "地政学",
+      "EV",
+      "米中関係"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+    "importance": 3,
+    "image_query": "electric vehicle automobile manufacturing",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:29.845Z",
+    "publishedAt": "2026-12-03T05:47:02.000Z"
+  },
+  {
+    "slug": "20261203-17",
+    "headline": "パレスチナ紛争が反映：撮影者・Myriam Boulos のベイルート写真「革命の中のキス」",
+    "lead": "フォトグラファー Myriam Boulos が、ベイルートの夜間デモで撮影した「革命のキス」。歴史と日常の対比を表現。",
+    "body_markdown": "フォトジャーナリスト・Myriam Boulos による「革命の中のキス」は、ベイルートで撮影された象徴的なスナップショットです。夜間デモの高揚した雰囲気の中で、2人の女性がキスしている一瞬を捉えたもので、政治的抵抗と個人的自由のいずれもが共存する場面を記録しています。\n\nBoulos は 15歳で写真家を志し、ベイルートの街を夜間に撮影することで知られています。彼女の撮影哲学は「昼間は社会的な仮面が強いられるが、夜間は個人の選択肢が広がる」というもの。夜のベイルートは、表面的な政治・宗教・階級制度が一時的に解除され、個人のアイデンティティが表出する空間だと彼女は述べています。\n\nこの写真は、中東の政治的激動と、その中で息づく人間的つながり・自由への渇望を同時に映し出しています。革命や紛争の報道は往々にして政治・軍事の側面に偏りますが、Boulos の作品は、危機の中の日常性・愛・連帯といった人間的側面を守ることの重要性を提示しています。",
+    "tags": [
+      "カルチャー",
+      "写真",
+      "中東",
+      "人権"
+    ],
+    "section": "カルチャー",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/02/kiss-revolution-beirut-myriam-bouloss-best-photograph",
+    "importance": 3,
+    "image_query": "street photography night city people",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:29.846Z",
+    "publishedAt": "2026-12-02T15:45:58.000Z"
+  },
+  {
+    "slug": "20261203-18",
+    "headline": "OpenAI が Dots をすべての Plus ユーザーに解放、常時稼働エージェントが普及へ",
+    "lead": "OpenAI が自律エージェント Dots を ChatGPT Plus・Pro・Business・Enterprise ユーザーに全面展開。バックグラウンドタスク自動化が一般化へ。",
+    "body_markdown": "OpenAI が、常時稼働する自律エージェント「Dots」の利用を、全サブスクリプションプラン（Plus、Pro、Business、Enterprise）のユーザーに展開しました。これまで Dots は限定的な配信でしたが、今回の拡大により、エージェント自動化が ChatGPT ユーザーベース全体へ波及します。\n\nDots は、ユーザーが指定したタスク（メール返信・スケジュール管理・データ収集・レポート生成など）をバックグラウンドで自動実行するエージェント。ユーザーが明示的に指示しなくても、パターンを学習して能動的に動作します。これにより、ホワイトカラー業務の効率化が一段と加速します。\n\nDots の全面展開は、「AI アシスタント」が「単発タスク処理」から「継続的パートナー」へシフトすることを意味します。ユーザーは ChatGPT に仕事をを「委譲」し、定期的に結果をレビューするモデルになります。これにより、ユーザーの時間が解放される一方で、どの程度の自動化が「望ましい」かという新たな問題も生じています。",
+    "tags": [
+      "AI",
+      "自動化",
+      "エージェント",
+      "ChatGPT"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+    "importance": 3,
+    "image_query": "automation workflow digital assistant",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:29.846Z",
+    "publishedAt": "2026-12-03T01:17:23.000Z"
+  },
+  {
+    "slug": "20261203-19",
+    "headline": "自民党、消費税減税の財源確保へ、省庁基金16兆円の原則返納を提言",
+    "lead": "日本の自民党が食料品の消費税減税に伴う財源確保のため、各省庁の基金16兆円余りの原則返納を求める提言を発表。",
+    "body_markdown": "日本の自民党は、食料品への消費税減税に伴う財源確保の手段として、各省庁が保有する基金合計16兆円余りの国庫への原則返納を求める提言をまとめました。高市総理大臣への提言の形で、財政難の中での重要政策推進のための資源配分方針が示されています。\n\n提言の根拠は、現在の基金が「やむを得ないもの（防災・危機対応基金等）を除き」、原則として国庫に戻すべきという考え方。これにより、政府が消費税減税という政策コストをカバーするための財源を確保する戦略です。\n\n背景には、日本経済の停滞と家計負担軽減への政治的圧力があります。消費税減税は選挙公約でもあり、実行する必要がありますが、同時に財政赤字との関係で、使途不明瞭な基金の集約・返納が焦点になっています。\n\nこの提言が実現すれば、各省庁の事業予定の変更や、政策優先度の再編成が必要になります。特に環境・研究・インフラなど、基金で運用されている長期プロジェクトへの影響が懸念されます。",
+    "tags": [
+      "政治",
+      "財政",
+      "日本経済",
+      "政策"
+    ],
+    "section": "政治",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261203de85650",
+    "importance": 3,
+    "image_query": "government finance budget meeting",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:29.853Z",
+    "publishedAt": "2026-12-03T06:07:00.000Z"
+  },
+  {
+    "slug": "20261203-20",
+    "headline": "レバノンの獄中イスラム指導者が釈放間近、地域権力バランスに波紋",
+    "lead": "投獄されていたレバノンのスンニ派指導者 Ahmed al-Assir の釈放が間近。同国の内政と中東権力図式に影響を及ぼす可能性。",
+    "body_markdown": "レバノンの獄中に投獄されていたスンニ派指導者・Ahmed al-Assir が、まもなく釈放される見通しです。彼の釈放は、レバノン国内の宗派間バランスと、広域の中東権力構図に影響を与える可能性があります。\n\nAl-Assir は2015年に、2013年6月にサイドンの自分のモスク付近で起きた銃撃戦への関与で逮捕・投獄されました。その銃撃戦ではレバノン軍兵士少なくとも18人が死亡しています。長年の獄中生活の後、2026年8月に成立した恩赦法および死刑廃止によって、釈放される運びになっています。\n\nレバノンは複数の宗派（シーア派・スンニ派・キリスト教マロン派など）が権力を分け合う独特の政治構造（コンフェッショナリズム）を持っています。有力指導者の釈放は、各宗派内の力学を変え、隣国シリアおよび地域大国イランとの関係にも波及します。\n\nAl-Assir のような人物の釈放が、スンニ派のアサーション強化の信号なのか、あるいは地域的な権力バランス再調整なのかは、今後のレバノン政治と中東の地政学を読むうえで重要な指標になります。",
+    "tags": [
+      "国際・地政学",
+      "レバノン",
+      "中東",
+      "宗派"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/ahmed-al-assir-lebanons-most-notorious-prisoner-to-be-released",
+    "importance": 3,
+    "image_query": "middle east politics prison release",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-03T09:24:29.854Z",
+    "publishedAt": "2026-12-03T08:09:44.000Z"
+  },
+  {
     "slug": "20261202-12",
     "headline": "投資の神様ウォーレン・バフェット死去、96歳",
     "lead": "米国を代表する投資家ウォーレン・バフェットが96歳で死去。バークシャー・ハサウェイを60年にわたり率いた。",

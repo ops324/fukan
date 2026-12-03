@@ -357,3 +357,7 @@
 {"ts":"2026-12-01T09:06:44Z","type":"draft_lint","flagged":4,"drafts":22}
 {"ts":"2026-12-01T21:00:14.909Z","type":"candidates","total":349,"pool":140,"skippedWeak":10,"skippedIrrelevant":7,"enriched":1}
 {"ts":"2026-12-02T09:00:23.867Z","type":"candidates","total":349,"pool":140,"skippedWeak":8,"skippedIrrelevant":7,"enriched":0}
+{"ts":"2026-12-02T21:13:07.466Z","type":"candidates","total":349,"pool":140,"skippedWeak":12,"skippedIrrelevant":7,"enriched":2}
+{"ts":"2026-12-02T22:42:15.447Z","type":"candidates","total":349,"pool":140,"skippedWeak":9,"skippedIrrelevant":7,"enriched":3}
+{"ts":"2026-12-03T09:00:20.036Z","type":"candidates","total":349,"pool":140,"skippedWeak":7,"skippedIrrelevant":7,"enriched":7}
+{"ts":"2026-12-03T09:12:06Z","type":"draft_lint","flagged":5,"drafts":23}
