@@ -394,3 +394,4 @@
 {"ts":"2026-12-18T21:00:20.380Z","type":"candidates","total":349,"pool":140,"skippedWeak":12,"skippedIrrelevant":9,"enriched":8}
 {"ts":"2026-12-19T22:35:49.043Z","type":"candidates","total":72,"pool":62,"skippedWeak":2,"skippedIrrelevant":0,"enriched":0}
 {"ts":"2026-12-20T09:00:20.132Z","type":"candidates","total":349,"pool":140,"skippedWeak":8,"skippedIrrelevant":9,"enriched":7}
+{"ts":"2026-12-20T21:00:17.964Z","type":"candidates","total":349,"pool":140,"skippedWeak":9,"skippedIrrelevant":9,"enriched":3}
