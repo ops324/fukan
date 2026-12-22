@@ -1,5 +1,530 @@
 [
   {
+    "slug": "20261222-25",
+    "headline": "SpaceX、ロケット完全再利用の第一段を達成",
+    "lead": "SpaceXがStarship第16次試験で、ブースターと上段機の双方を初めて同一ミッション内で回収に成功。再利用可能ロケット実現に向け大きな前進。",
+    "body_markdown": "SpaceXは12月21日、テキサス州Starbaseで実施したStarship第16次試験ミッションで、スーパーヘビーブースターの回収に成功した。発射塔の機械腕「Mechazilla」がブースターを空中で捕捉し、上段機Starshipは軌道上に24基のStarlink V3衛星をデプロイした後、翌日22日に回収される予定。\n\nこれは前回11月の第15次試験での失敗から改善された成果だ。その時はブースターの逆推進バーンが早期に停止し、回収に至らなかった。今回SpaceXは燃料供給量を増加させ、確実なランデブーを実現した。\n\n双方の段の回収に成功すれば、「軌道打上システムの完全初回収」（NASA長官Jared Isaacman評）となり、頻繁で低コストな宇宙輸送の扉を開く。これはNASAのArtemis月面探査とElon Muskの火星有人化構想の両方に不可欠であり、単なる企業の成功ではなく宇宙開発全体のマイルストーンである。",
+    "tags": [
+      "SpaceX",
+      "ロケット",
+      "再利用可能"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+    "importance": 5,
+    "image_query": "rocket launch spacecraft booster",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1541185933-55ad9888f1df?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxNHx8cm9ja2V0JTIwbGF1bmNoJTIwc3BhY2VjcmFmdCUyMGJvb3N0ZXJ8ZW58MXwwfHx8MTc5NzkzMTAyNXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "SpaceX",
+      "profileUrl": "https://unsplash.com/@spacex?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "flying rocket on air at daytime",
+      "description": "SpaceX Bangabandhu Satellite-1 Mission"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:05.636Z",
+    "publishedAt": "2026-12-22T02:11:05.000Z"
+  },
+  {
+    "slug": "20261222-26",
+    "headline": "SAPが30億ドルでPigmentを買収、AI財務ツール強化へ",
+    "lead": "SAPがAIビジネスプランニング企業Pigmentを30億ドルで買収。財務チーム向けのAIエージェント機能で、テック企業の価値喪失に対抗。",
+    "body_markdown": "エンタープライズソフトウェア大手SAPは、AI財務プランニングスタートアップPigmentを30億ドルで買収することに合意した。これはSAP にとって2019年のQualtricsの80億ドル買収以来、最大規模のディールである。\n\nPigmentは財務チーム向けのソフトウェアを提供し、Claude、ChatGPT等のLLMと連携して企業データの分析を高速化する。同社は2025年10月のシリーズEで25億ドルの評価額を得ており、年間1億ドル以上の収益を生成している。Uber、Unileverなどが顧客に名を連ねる。\n\nSAPの2026年株価は約9%下落しており、「レガシーソフトウェア企業」としてのAIによる価値喪失懸念が影響している。今回の買収は同社のAI競争力強化の急務を示す。2027年上半期のクローズ予定で、Pigmentは既存のプランニング製品へ統合される見込みだ。",
+    "tags": [
+      "SAP",
+      "買収",
+      "AI財務"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+    "importance": 5,
+    "image_query": "stock market finance business",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1549421263-5ec394a5ad4c?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyOXx8c3RvY2slMjBtYXJrZXQlMjBmaW5hbmNlJTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5NzkzMTAyNnww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Ishant Mishra",
+      "profileUrl": "https://unsplash.com/@ishant_mishra54?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "smartphone on brown wooden surface"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:06.729Z",
+    "publishedAt": "2026-12-22T08:03:00.000Z"
+  },
+  {
+    "slug": "20261222-27",
+    "headline": "OpenAI、GPT-6.3で財務分析40%効率化——Hebbiaが実証",
+    "lead": "M&A支援AIのHebbiaが、OpenAIの最新モデルGPT-6.3で財務分析のステップ数を40%削減。9ステップが5ステップで完了。",
+    "body_markdown": "M&A支援AI企業Hebbiaは、OpenAIの最新モデルGPT-6.3 Astraを使用して、金融分析の効率化を実証した。従来のOpenAI モデルでは平均9ステップかかった財務分析が、GPT-6.3では約5ステップで完了し、40%の削減を達成した。\n\nHebbiaのHead of Go-to-Market Strategy、Andoni Tsougarakisは「GPT-6.3 Astraはより決定的で、正解に到達するまでのターンが少ない」とコメントした。実例として、ローン契約書、修正条項、現在のコンプライアンス文書を参照して融資比率を再計算し、「クッションが薄くなった正確な四半期」を特定したケースを挙げている。\n\nこの効率化により、ディール チームは数値の収集ではなく戦略分析に時間を割くことができる。銀行家、投資家、コンサルタント、弁護士がHebbiaで財務書類をレビューし、出典に遡及可能な引用を追跡できることから、金融機関でのAI活用の新モデルを示す。",
+    "tags": [
+      "OpenAI",
+      "財務分析",
+      "M&A"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "importance": 4,
+    "image_query": "stock market finance analysis",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:06.930Z",
+    "publishedAt": "2026-12-21T00:00:00.000Z"
+  },
+  {
+    "slug": "20261222-28",
+    "headline": "OpenAI、GPT-6.2 Cyberでゼロデイ脆弱性を自動修復",
+    "lead": "OpenAIがサイバーセキュリティ専用AI「GPT-6.2 Cyber」を発表。エクスプロイト発見から修正まで、ソースコード不要で実行可能。",
+    "body_markdown": "OpenAIは12月21日、自律サイバーセキュリティ研究向けの専用AI「GPT-6.2 Cyber」を発表した。このモデルは「ExploitBench Plus」ベンチマークで82.7%の任意コード実行を達成し、競合モデルを大きく上回る。\n\nGPT-6.2 Cyberの特筆すべき能力は、ソースコードへのアクセスなしにコンパイル済みバイナリやファームウェアを直接分析し、エミュレータを構築して自らの修正をテストできる点だ。研究者は「脅威モデルの説明だけで、重大な脆弱性の発見と機能するパッチの開発が可能」と述べている。\n\nOpenAIは段階的なアクセス制御で誤用を防ぐ。「Daybreak Red」は認可される侵犯セキュリティテスター向け、「Daybreak Blue」は広く研究者に開放される。暗号研究の専用パイロットプログラムも立ち上げた。ディフェンダーが洗練された攻撃者より先に高影響度の脆弱性を見つける環境を整備している。",
+    "tags": [
+      "OpenAI",
+      "サイバーセキュリティ",
+      "AI"
+    ],
+    "section": "テクノロジー",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "importance": 4,
+    "image_query": "code programming security",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:07.042Z",
+    "publishedAt": "2026-12-21T00:00:00.000Z"
+  },
+  {
+    "slug": "20261222-29",
+    "headline": "Google、2026年のAI活用法を70個紹介——生産性から学習まで",
+    "lead": "Googleが年末総括として、Gemini、Photos、Searchなど各サービスのAI活用法70個をまとめて公開。実用的なTipsを網羅。",
+    "body_markdown": "Googleは12月21日、2026年にリリースした70個のAI活用Tipsをブログで公表した。Gemini、Gemini Notebook、AI Mode in Search、Google Photosなど、ユーザーが同社のエコシステム内で実践できる手法を集約している。\n\n生産性面では、Workspaceの音声ディクテーション機能で「下書きを口述し、受信箱から重要な詳細を引き出す」。Gemini Canvasで研究を体系化できる。創作では、Nano Banana 3で「画像の特定部分だけを変更」。旅行計画はAI Mode in SearchとGoogle Mapsの統合で、300百万の場所から飲食店の予約可能性を即座に回答。学習では、Gemini Canvas による自習クイズのカスタマイズ化と、Google Translateの発音フィードバック。\n\nセキュリティではSynthID Detector でAI生成物の検出、Android Family Linkで保護者向けコントロール。開発者向けにはAI Studio、Antigravity、オープンソースGemmaでフルスタック開発が可能。年末のまとめとして、Google が各領域に浸透させたAI投資の実績を示している。",
+    "tags": [
+      "Google",
+      "AI",
+      "Gemini"
+    ],
+    "section": "AI",
+    "source": "Google AI",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "importance": 4,
+    "image_query": "computer screen technology",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-tips-2784x1566.width-1300.jpg",
+      "credit": "Google",
+      "creditUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:07.609Z",
+    "publishedAt": "2026-12-21T16:00:00.000Z"
+  },
+  {
+    "slug": "20261222-30",
+    "headline": "中国で初のMERS感染確認、3例——2015年以来11年ぶり",
+    "lead": "中国ウルムチで初めてMERS感染が確認、1人死亡。ラクダとの接触なく感染経路は不明。WHOは渡航制限を勧告していない。",
+    "body_markdown": "中国・ウルムチで12月初、MERS（中東呼吸器症候群）の感染3例が確認された。2015年以来11年ぶりの事例で、1名が死亡、1名が回復、1名が改善中である。\n\n注目すべき点は、患者がいずれもラクダとの接触を報告していないことだ。ラクダはMERS の典型的感染源だが、今回は接触なし。ウルムチ内で2週間未出国、患者間に明らかな関連性なし。ただし、死亡した女性のウイルスがカザフスタン産ラクダのサンプルと99.87%一致したため、過去のラクダ接触由来の可能性は完全に否定できない。\n\n中国当局は367人の接触者を追跡し、追加感染は検出されていない。MERSは1人当たり37%の致死率（2012年以降967死／2649例）で、65歳以上および慢性疾患者が高リスク。WHO は渡航制限を勧告せず、パンデミックリスクなしと判断。MERS は持続的ヒト間感染を示していない。",
+    "tags": [
+      "MERS",
+      "中国",
+      "感染症"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know",
+    "importance": 4,
+    "image_query": "medical virus laboratory",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1599318142003-2570ff9dda6c?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwzfHxtZWRpY2FsJTIwdmlydXMlMjBsYWJvcmF0b3J5fGVufDF8MHx8fDE3OTc5MzEwMjh8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Prasesh Shiwakoti (Lomash)",
+      "profileUrl": "https://unsplash.com/@lomash_s?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "person holding black and silver pen",
+      "description": "Medical worker working in a laboratory"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:08.047Z",
+    "publishedAt": "2026-12-22T07:55:59.000Z"
+  },
+  {
+    "slug": "20261222-31",
+    "headline": "Meta、Muse Network で複数AIエージェントの連携を実現",
+    "lead": "Metaが個人AIエージェント同士の協業プラットフォーム「Muse Network」をローンチ。家族や職場のスケジュール調整を自動化。",
+    "body_markdown": "Metaは12月21日、Muse Network を発表した。ユーザーの個人AIエージェント同士が信頼できる連絡先のエージェントと通信し、共有タスクを調整する機能だ。\n\n具体的には、「家族、友人グループ、職務チーム」のメンバーのスケジュールを比較して旅行調整や計画の最適化を自動実行。エージェント間で許可ベースのアクセス制御が可能。現在Muse アプリで利用可能で、WhatsApp への統合は予定段階。\n\nプライバシー面での懸念もある。Metaは10月にMuseのチャット共有機能で脆弱性が個人情報を暴露した経験から学び、新しいマルチエージェント通信モデルにセキュリティ対策を組み込んだと述べている。ただし、エージェント間通信そのものが新たなプライバシー考慮事項を招く。",
+    "tags": [
+      "Meta",
+      "AI",
+      "エージェント"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+    "importance": 4,
+    "image_query": "computer screen technology",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1527443195645-1133f7f28990?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw2fHxjb21wdXRlciUyMHNjcmVlbiUyMHRlY2hub2xvZ3l8ZW58MXwwfHx8MTc5NzkzMTAyOHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Quaritsch Photography",
+      "profileUrl": "https://unsplash.com/@quaritsch?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "silver iMac with Apple Magic Keyboard on white sufrace",
+      "description": "This is my workplace (when it’s tidy 😇). Free of distractions so that I can focus on my work and creativity. With some nice tea or coffee. And a computer that just works, has a gorgeous display and no distracting cables."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:08.542Z",
+    "publishedAt": "2026-12-21T23:50:55.000Z"
+  },
+  {
+    "slug": "20261222-32",
+    "headline": "El Niño、今週も各地で豪雨と干ばつ——記録的規模",
+    "lead": "記録的El Niño でエクアドル 19 死、タンザニア 2 死の豪雨被害。フィジーは干ばつ宣言。気候変動との複合効果が指摘。",
+    "body_markdown": "記録的なEl Niño現象が12月第3週も世界各地に甚大な気象被害をもたらしている。エクアドルでは先週金曜から19人が豪雨で死亡。タンザニアでも集中豪雨で2人が死亡。フィジーは深刻な干ばつ宣言を発令。Ba地区は11月に降水がゼロだった。\n\nタイでは例年より温かい冬が報告され、northeast monsoonの弱化が一因。El Niño は1950年以降最強規模と評価され、科学者は「当初予測より激甚化が判明した」と述べている。\n\n気候科学の重要な指摘は、自然サイクル（ENSO）と人為的温暖化の収束である。研究者は「この最強El Niño が、温暖化する地球上でいかに極端な気象をもたらすか」を強調。今後ENSO頻度と激甚度が気候変動に伴ってどう変化するか懸念されている。",
+    "tags": [
+      "El Niño",
+      "気象",
+      "災害"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
+    "importance": 4,
+    "image_query": "storm weather flood",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1761252987176-c450c43f5cbb?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw4fHxzdG9ybSUyMHdlYXRoZXIlMjBmbG9vZHxlbnwxfDB8fHwxNzk3OTMxMDI5fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Aldward Castillo",
+      "profileUrl": "https://unsplash.com/@aldwardcv31?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Cars driving through a flooded street during a storm"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.136Z",
+    "publishedAt": "2026-12-22T07:40:01.000Z"
+  },
+  {
+    "slug": "20261222-33",
+    "headline": "米下院、Death Bets Actを全員一致で可決——予測市場規制へ",
+    "lead": "米議会が戦争、テロ、死亡を対象とした予測市場の取引を禁止する法案を可決。内部情報の悪用を防止。",
+    "body_markdown": "米国下院は12月16日（現地時間）、「Death Bets Act」を全員一致（331-0）で可決し、上院も全会一致で承認した。現在トランプ大統領の署名待機中である。\n\nこの法案はCFTC規制企業に対し、テロ、暗殺、戦争、米軍作戦、またはこれらに類する活動を対象とした取引を禁止するもの。個人の死亡結果に依存する賭けも対象だ。\n\nきっかけは複数の内部情報悪用事件。米兵が機密情報を使用してベネズエラ政治結果に40万ドル利益、ホワイトスタッフがイラン関連賭けで警告を受けた。法案支持者は「戦争と死への賭けは、暴力がインセンティブされる倒錯環境を作る」と主張する。\n\n反対論は「CFTC既存規制で公益違反取引は禁止済み」と指摘するが、実際の内部情報流出事件の頻出に鑑み、明確法制化へ動いた。",
+    "tags": [
+      "米議会",
+      "規制",
+      "予測市場"
+    ],
+    "section": "ビジネス",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
+    "importance": 3,
+    "image_query": "stock market trading",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.139Z",
+    "publishedAt": "2026-12-22T05:00:39.000Z"
+  },
+  {
+    "slug": "20261222-34",
+    "headline": "Anthropic、年末キャンペーンでClaudeの利用枠を2倍に",
+    "lead": "Anthropic が Pro/Max/Ultra ユーザー向けに利用枠 2 倍キャンペーン。新モデル Opus 5.6 と Sonnet 5.6 も同時リリース。",
+    "body_markdown": "Anthropic は12月22日から2027年1月4日にかけ、Claude の有料ユーザーに利用枠を2倍とするキャンペーンを実施する。5時間単位と週単位のレート制限に対してカウント数を半分にする計算で、実質的に利用可能額が倍増する。\n\n対象は Pro、Max、Ultra、Team プランおよびシート型 Enterprise プラン。12月22日午前3時 JST までに登録したアカウントと組織が自動対象。\n\n同時に「Claude Opus 5.6」「Claude Sonnet 5.6」の新モデルをリリース。年末時期にユーザーに新機能を試してもらうための施策と位置付けられている。開発者向けには Claude.ai の開発者アカウント経由で案内している。",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
+    "importance": 3,
+    "image_query": "computer code programming",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.140Z",
+    "publishedAt": "2026-12-22T02:28:52.000Z"
+  },
+  {
+    "slug": "20261222-35",
+    "headline": "FTC、Robloxを訴訟——子どもの安全性で「空約束」と指摘",
+    "lead": "米国FTCがRobloxを提訴。子ども向けサービスとしての安全機能が実効性を欠いていると指摘。チャット・音声制御が不十分。",
+    "body_markdown": "米国連邦取引委員会（FTC）はRobloxに対する訴訟を提起した。同プラットフォームが子どもと保護者に対し「空約束」の安全機能を標榜していると主張している。\n\nFTC の指摘は多面的だ。2024年11月まで、捕食者が子どもに年齢制限なしでアクセス可能なメッセージング機能を通じて接触できた。音声チャットは保護者の許可なしに未成年者が利用でき、テキストと異なり有害情報を濾過できない。\n\nRobloxは2026年1月に年齢確認要件を導入、4月に年齢分層アカウントを実装したと反論。FTC認定の児童プライバシープログラム（COPPA）を保有している。ただしFTCは「9歳以上がデフォルトで特定チャット機能にアクセス可能」と反論。\n\nRobloxは200件以上の法的脅威にさらされており、テキサス、ルイジアナ両州も児童搾取防止不十分で提訴している。",
+    "tags": [
+      "FTC",
+      "Roblox",
+      "児童安全"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+    "importance": 3,
+    "image_query": "computer screen gaming",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.142Z",
+    "publishedAt": "2026-12-22T03:11:41.000Z"
+  },
+  {
+    "slug": "20261222-36",
+    "headline": "北欧の「Total Defense」がNATO同盟国の参考モデルに",
+    "lead": "フィンランド、スウェーデンなどが実践する全社会的防御戦略が、サイバー攻撃の増加受けて欧州各国で採用検討。民間含む一体体制。",
+    "body_markdown": "フィンランド、スウェーデン、ノルウェー、デンマークが伝統的に実践してきた「Total Defense」戦略が、欧州各国のサイバー脅威対策モデルとして注目を集めている。軍・政府・企業・インフラ事業者・市民が一体となり国家安全保障に取り組む全社会的アプローチだ。\n\nフィンランドは冷戦後も防衛戦略を維持。スウェーデンは2025〜2030年計画で7シナリオを設定、サイバーと hybrid threat に対応。デンマーク当局は「一国家や政府だけで対応できない規模。全員が役割を果たす必要」と強調する。\n\n実装レベルでは、市民による72時間分の食糧・水備蓄、企業の重要業務継続計画策定、インフラのデジタル・物理セキュリティ調整。ポーランド、オランダ、ドイツ、英国、バルト諸国が同様の民間備態制度を導入開始。ただし専門家は「直接模倣でなく、各国文脈に適応させるべき」と慎重論を示す。",
+    "tags": [
+      "NATO",
+      "サイバーセキュリティ",
+      "防御"
+    ],
+    "section": "国際・地政学",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+    "importance": 3,
+    "image_query": "security defense military",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.143Z",
+    "publishedAt": "2026-12-22T06:00:01.000Z"
+  },
+  {
+    "slug": "20261222-37",
+    "headline": "NASA、月面基地第1段パイロット機で1.6億ドル契約",
+    "lead": "NASAがVoyager Technologiesに月面基地インフラ実証ミッションLID-1を発注。2029年に月南極圏へ配送予定。",
+    "body_markdown": "NASAは月面基地開発の初期段階として、Voyager Technologiesに「Lunar Infrastructure Demonstration-1（LID-1）」ペイロード配送契約を発注。契約金は約1億6000万ドル。\n\nLID-1はNorthrop Grummanが開発し、月の極限環境（昼夜温度差など）を生き延びるシステムの試験を目的とする。Voyagerの Griffin-1 ミッションは2027年初頭打上予定で、月南極圏近くに1,100ポンド以上のペイロードを運搬。Astrolab の FLIP ロバーは「商業配送では最大」とされている。\n\nNASA は並行して Astrolab、Max Space、Vast に各約1350万ドルを配分し、2030年代の第3段で複数のハビタット・ロジスティクスモジュールを月面で統合接続するシステムの概念検討を実施。月面の可住性に向けた段階的実装が進行中だ。",
+    "tags": [
+      "NASA",
+      "月面基地",
+      "宇宙開発"
+    ],
+    "section": "サイエンス",
+    "source": "NASA",
+    "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+    "importance": 3,
+    "image_query": "moon landing spacecraft",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.144Z",
+    "publishedAt": "2026-12-21T22:06:50.000Z"
+  },
+  {
+    "slug": "20261222-38",
+    "headline": "英国の交通由来NO2汚染が10年で半減——電動化が主因",
+    "lead": "英国とヨーロッパ西部の都市で、交通由来窒素二酸化物が2015〜2025年に5%/年で削減。電動車導入率27%まで上昇。",
+    "body_markdown": "レディング大学の研究チームが、英国および西欧都市の交通由来窒素二酸化物（NO2）が過去10年間でおよそ半減したことを報告した。2015年比で年5%程度の削減率だ。\n\n削減の主要因は車両フリート の近代化。電動車の導入率は2021年の12%から2026年上半期で27%まで上昇。旧来型高排出車が廃止される一方で低排出モデルが普及した。\n\nロンドンは最も急速で年7.5%削減。北イングランド、スコットランド、ウェールズは緩慢。地域の低排出ゾーン（LEZ）政策が削減速度に影響。ただし懸念は、最も汚染度が高い車両が消滅するに伴い、削減ペースが鈍化する可能性だ。\n\nWHOガイドラインはなお多くの英国都市で超過。NO2 は英国で年2万人超の早期死亡に関連。継続的EV導入が不可欠。",
+    "tags": [
+      "環境",
+      "排ガス",
+      "英国"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-traffic-nosub2sub-pollution-halved-uk.html",
+    "importance": 3,
+    "image_query": "air pollution city environment",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.145Z",
+    "publishedAt": "2026-12-22T09:00:02.000Z"
+  },
+  {
+    "slug": "20261222-39",
+    "headline": "チタン触媒でポリエステル廃棄物から原料回収——化学リサイクル新技術",
+    "lead": "東京都市大学がチタン触媒を使用し、PET廃棄物から再利用可能な化学成分を高効率で抽出。テキスタイル混在物にも対応。",
+    "body_markdown": "東京都市大学の研究チームは、チタン触媒を用いてポリエステル廃棄物の化学的分解と再利用化を実現した。ペットボトルやテキスタイルから PET（ポリエチレンテレフタレート）を対象に、均質チタン触媒とアルコール系トランスエステリフィケーションを無触媒・無塩基条件下で実施。\n\nエステル結合の分裂によってテレフタレートとエチレングリコールの2つの再利用可能な化学物質を産出。重要な特性は選択性だ。PET、綿、染料、添加物が混在するテキスタイル廃棄物にも適用でき、綿部分を定量回収しながらポリエステル部分を化学成分へ変換する。\n\n環境面での意義は高い。大多数のプラスチック廃棄物は素材リサイクル（限定的）に依存するが、この方法は化学リサイクル（原料復帰）と高度化学への活用（アップサイクリング）を両立。研究は JACS Au に掲載。グローバルプラスチック・テキスタイル廃棄物管理の循環化へ進展をもたらす。",
+    "tags": [
+      "リサイクル",
+      "環境",
+      "化学"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html",
+    "importance": 3,
+    "image_query": "recycling plastic waste",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.146Z",
+    "publishedAt": "2026-12-22T00:20:05.000Z"
+  },
+  {
+    "slug": "20261222-40",
+    "headline": "Muse がメルカリ連携で出品自動化——AI エージェント決済外は利用不可",
+    "lead": "Meta の AI「Muse」が Mercari コネクタで出品草稿作成・管理機能を実装。ただし決済はメルカリアプリが必須。",
+    "body_markdown": "Meta の AI 出品支援エージェント「Muse」は、フリマアプリ Mercari との統合を展開した。ユーザーは商品情報と写真を提供すれば、Muse が出品草稿を自動作成。最終承認後に Mercari へ登録できる。\n\n機能としては、すでに登録済み商品の停止・再開・編集（商品名など限定的）、価格調整（現行価格の±20%範囲内）、検索・閲覧。ただし購入・決済機能は非対応。ユーザーは Mercari アプリまたはウェブサイトで取引完了させる必要がある。\n\nこれは Mercari の 6月 ChatGPT 統合に次ぐ AI 連携拡大。同社は「Mercari MCP」接続フレームワークで複数 AI パートナーを受け入れる戦略。Muse は決済以外の出品フロー自動化で、ユーザーの手間を削減。",
+    "tags": [
+      "Meta",
+      "Muse",
+      "AI出品"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
+    "importance": 3,
+    "image_query": "computer screen technology",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.147Z",
+    "publishedAt": "2026-12-22T05:06:28.000Z"
+  },
+  {
+    "slug": "20261222-41",
+    "headline": "大塚商会が「AI社員」にエージェント統合——日100件超のメール自動処理",
+    "lead": "大塚商会の営業支援センターが AI エージェントを「AI社員」に組み込み。メール処理・通話分析を完全自動化。",
+    "body_markdown": "大塚商会は営業支援センター業務に AI エージェントを導入。RPA やシステムに社員 ID を割り当てる「AI 社員」構想の第 4 段階として、既存システム連携と AI 社員管理体制を整備した。\n\n効果として、日 100 件超のメール処理と通話分析の自動化を実現。従来は人手で処理されていた定型業務を AI エージェントが継続実行。同社はこの先行実装から得た知見を元に、エージェント開発を進め、既存基幹システムとの統合を図っている。\n\n「AI 社員」ホルダーは管理画面から各ステーション別に監視・制御可能。大塚商会は大規模企業における AI エージェント運用の実践モデルとなりつつある。ただし個人特定情報（PII）処理と監視ログの厳格な管理が課題。",
+    "tags": [
+      "AI",
+      "エージェント",
+      "RPA"
+    ],
+    "section": "ビジネス",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+    "importance": 3,
+    "image_query": "business office computer",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.148Z",
+    "publishedAt": "2026-12-22T02:25:00.000Z"
+  },
+  {
+    "slug": "20261222-42",
+    "headline": "Liquid AI、LFM3 DFlash2 で LLM 推論を 4.5 倍高速化——スマートフォン対応",
+    "lead": "Liquid AI が投機的デコーディング技術でモバイル LLM の推論速度を 3-4.5 倍に加速。エッジデバイス向け新モデル提供開始。",
+    "body_markdown": "Liquid AI は端末向け LLM 高速化で新マイルストーンを達成した。「LFM3 DFlash2」という専用ドラッタモデルにより、投機的デコーディングを実装。\n\nパフォーマンスは劇的だ。Apple M5 Max ラップトップで 1,353 トークン/秒を達成（従来 400 ）。Samsung Galaxy S26 Ultra では 178 トークン/秒（従来 40 ）。ラップトップで 3.4 倍、スマートフォンで 4.5 倍の高速化を実現した。\n\n仕組みは適応的木構造。次 15〜34 トークンを並列候補として生成し、全経路スコアを計算。ターゲットモデルが木全体を単一フォーワードパスで検証する。338.8M パラメータのドラッタは 4 ビット量子化版で学習。Hugging Face の LFM3 Drafters コレクション経由で入手可。Mac・iPhone 用の OSS 実装（lfm3-metal）も提供開始。",
+    "tags": [
+      "LLM",
+      "推論高速化",
+      "モバイル"
+    ],
+    "section": "テクノロジー",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "importance": 3,
+    "image_query": "phone mobile computing",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.151Z",
+    "publishedAt": "2026-12-21T18:12:39.000Z"
+  },
+  {
+    "slug": "20261222-43",
+    "headline": "Google Finance iOS 版がグローバル展開——リアルタイムデータと AI インサイト",
+    "lead": "Google Finance アプリが iOS で全世界対応。リアルタイムマーケットニュース、カスタムウォッチリスト、AI インサイト機能。",
+    "body_markdown": "Google は 12 月 17 日、Google Finance アプリの iOS グローバル版ローンチを発表した。Android 版が 2026 年初に配信されたのに続き、iPhone でも利用可能に。\n\n主要機能は 3 つ。リアルタイムマーケット追跡で、速報ニュースをプッシュ配信し、カスタムウォッチリスト構築が可能。ポートフォリオ管理は、保有銘柄をモバイル・ウェブ間で同期。資産配分と リスク分析も表示。\n\nAI インサイト機能は、ユーザーの金融関連質問に自動回答し、関連ウェブリソースへのリンクを付与。300 百万の場所データと連携する Google Maps 同様、金融情報の統合プラットフォーム化を進める。App Store と Google Play にて配信中。",
+    "tags": [
+      "Google",
+      "金融",
+      "AI"
+    ],
+    "section": "ビジネス",
+    "source": "Google AI",
+    "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "importance": 3,
+    "image_query": "stock market finance",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.152Z",
+    "publishedAt": "2026-12-17T17:00:00.000Z"
+  },
+  {
+    "slug": "20261222-44",
+    "headline": "JR 東日本、新改札システムを 2027 年 3 月導入——キャッシュレス対応へ",
+    "lead": "JR 東日本が Suica・PASMO 加盟 36 事業者と新改札システムを導入。サーバー側で処理集約、柔軟な運賃設定に対応。",
+    "body_markdown": "JR 東日本は 2027 年 3 月 13 日より「新改札・新システム」を導入する。Suica・PASMO 利用可能な 36 路線・事業者が対象。20 年以上続いた現行方式から、サーバー集約型へ移行。\n\nこれまでは個別改札機で IC カード読み取り処理を実施していた。新システムはサーバー側で一元実行。複雑な運賃計算や新しいサービスに柔軟対応が可能になる。バス・電子マネー利用は対象外。\n\nキャッシュレス化が背景。現行システムは新サービス展開に時間・コスト増加が課題。サーバー処理へ集約することで、変更を迅速に反映できる体制が実現。バスや他社連携の複雑な運賃体系にも対応可能に。",
+    "tags": [
+      "鉄道",
+      "改札",
+      "キャッシュレス"
+    ],
+    "section": "ビジネス",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/22/news054.html",
+    "importance": 3,
+    "image_query": "railway station ticket",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.153Z",
+    "publishedAt": "2026-12-22T08:00:00.000Z"
+  },
+  {
+    "slug": "20261222-45",
+    "headline": "南スーダン飢饉が 2027 年 3 月に切迫——730 万人が危機的栄養不良",
+    "lead": "国連警告：南スーダンの 3 県で 2027 年 3 月までに飢饉到達見通し。人口の半数超が深刻な飢餓リスク。",
+    "body_markdown": "国連の飢饉判定委員会は、南スーダンの Jonglei 州の Nyirol、Uror、Akobo West 3 県で、2027 年 3 月まで飢饉が発生すると予測した。\n\n影響規模は壊滅的だ。同国人口の半数以上の 730 万人が深刻な飢餓に直面。220 万人（うち大半が子ども）が急性栄養不良に陥る見通し。子どもと高齢者は既に報告段階で死亡例が発生している。\n\n原因は複合的。政府・野党勢力間の紛争再発で 46.5 万人が今年初以降避難。エルニーニョ関連の干ばつが農業生産を破壊。経済劣化と人道支援削減が重なった。国連食糧計画などが対応中だが、緊急行動が不可欠。",
+    "tags": [
+      "南スーダン",
+      "飢饉",
+      "人道危機"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
+    "importance": 4,
+    "image_query": "humanitarian crisis aid",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1793620662957-ec8a17ac9ed4?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMXx8aHVtYW5pdGFyaWFuJTIwY3Jpc2lzJTIwYWlkfGVufDF8MHx8fDE3OTc5MzEwMjl8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Mohammed Ibrahim",
+      "profileUrl": "https://unsplash.com/@mohammed_ibrahim_mi?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A smiling boy carrying a cardboard box on his head in a camp with tents and damaged buildings",
+      "description": "Gaza - Palestine A child from Gaza expresses joy after receiving a box of biscuits from humanitarian aid, amidst the famine in Gaza."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.856Z",
+    "publishedAt": "2026-12-22T07:43:20.000Z"
+  },
+  {
+    "slug": "20261222-46",
+    "headline": "Instinct AI、Amazon と提携でリスティング統合——第三者エージェント初",
+    "lead": "Instinct AI が Amazon 商品リスティングの提携取得。Amazon は他のマルチエージェント系プラットフォーム（Meta Muse など）を制限。",
+    "body_markdown": "Instinct AI は Amazon との提携で、同プラットフォームの商品情報統合アクセスを獲得した。第三者パーソナル AI アシスタントで Amazon リスティング統合は初。\n\nこれまで Amazon は、プライバシー・セキュリティ懸念からマルチエージェント型プラットフォーム（Meta Muse など）からのアクセス制限を実施していた。Instinct は iMessage・RCS を通じた買い物相談に対し、Alexa for Shopping 経由で商品提案。決済は Amazon アプリ・ウェブサイトで完結。\n\nInstinct は 12 月初アプリローンチで市場参入した比較的新興のパーソナル AI。Amazon パートナーシップは同社への重要な信頼シグナルで、個人 AI アシスタント市場での地位向上を意味する。",
+    "tags": [
+      "Amazon",
+      "AI",
+      "ショッピング"
+    ],
+    "section": "テクノロジー",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+    "importance": 3,
+    "image_query": "computer shopping online",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:09.859Z",
+    "publishedAt": "2026-12-22T02:14:07.000Z"
+  },
+  {
+    "slug": "20261222-47",
+    "headline": "Marsh が AI エージェント導入で開発 1 年前倒し・コスト 60% 削減",
+    "lead": "保険ブローカー大手 Marsh が AI コーディングエージェント導入で、ロンドン市場向けプラットフォーム「Broker WorkBench」の完成を加速。",
+    "body_markdown": "保険ブローカー大手 Marsh は、AI コーディングエージェント導入でロンドン市場向けプラットフォーム「Broker WorkBench」の開発プロセスを全面改革。結果として約 1 年の前倒しと約 60% のコスト削減を実現した。\n\n改革のポイントは、従来の Scrum 開発を廃止。見積もり、スプリント計画、事前タスク組織化は不要に。理由は「AI は単純そうなタスクを何度もやり直し、難しいタスクを一度で終わる。予測が成立しない」。\n\nプロトタイプ優先アプローチへ転換。ドメイン専門家が AI と協働し、サンドボックス環境で実装プロトタイプ構築。AI が要件ドキュメント化する一方、別 AI が実行タスクを抽出。構造品質保証では、暗黙ルール依存から、データベース・プログラムロジックに制約を埋め込んで、人間と AI 両者の逸脱を防止。\n\nエンタープライズ開発の AI エージェント統合の先行事例として注目を集める。",
+    "tags": [
+      "Marsh",
+      "AI",
+      "開発"
+    ],
+    "section": "ビジネス",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+    "importance": 4,
+    "image_query": "office business team",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1758691737568-a1572060ce5a?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxN3x8b2ZmaWNlJTIwYnVzaW5lc3MlMjB0ZWFtfGVufDF8MHx8fDE3OTc5MzEwMzB8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Vitaly Gariev",
+      "profileUrl": "https://unsplash.com/@silverkblack?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Diverse group of people in a modern office meeting",
+      "description": "Men and women multiracial team with to go coffee are discussing business in shared office using laptop in office. Communication, people and lifestyle concept."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T09:17:10.971Z",
+    "publishedAt": "2026-12-22T03:00:00.000Z"
+  },
+  {
     "slug": "20261222-01",
     "headline": "OpenAI Voyager、企業向けに最先端AI早期アクセスプログラムを開始",
     "lead": "OpenAIが次世代AIモデル「GPT-Ada」へのアクセスを提供するVoyagerプログラムを発表。チップ設計から3Dゲーム開発まで複数分野で実績。",

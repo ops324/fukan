@@ -399,3 +399,7 @@
 {"ts":"2026-12-21T09:07:50Z","type":"draft_lint","flagged":3,"drafts":23}
 {"ts":"2026-12-21T21:00:17.320Z","type":"candidates","total":349,"pool":140,"skippedWeak":12,"skippedIrrelevant":8,"enriched":4}
 {"ts":"2026-12-21T21:07:27Z","type":"draft_lint","flagged":2,"drafts":26}
+{"ts":"2026-12-22T09:00:17.513Z","type":"candidates","total":349,"pool":140,"skippedWeak":8,"skippedIrrelevant":8,"enriched":3}
+{"ts":"2026-12-22T09:07:30Z","type":"draft_lint","flagged":6,"drafts":23}
+{"ts":"2026-12-22T09:17:04Z","type":"judge_absent","cause":"verdict_unusable","stage":"guard","exit":0}
+{"ts":"2026-12-22T09:17:04.260Z","type":"judge_absent","cause":"verdict_unusable","stage":"ingest","reason":"不正な JSON です: Expected ',' or ']' after array element in JSON at position 2889 (line 58 column 63)","kept":"data/quality/_review-failed-20261222T091704Z.json"}

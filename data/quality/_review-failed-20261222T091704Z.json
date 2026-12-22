@@ -1,0 +1,267 @@
+[
+  {
+    "link": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+    "headline": "SpaceX、ロケット完全再利用の第一段を達成",
+    "verdict": "pass",
+    "scores": { "faithfulness": 4, "structure": 4, "neutrality": 5, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "ブースター回収・Starlink 24基・Mechazillaによるキャッチ・12月21日の日付はいずれも出典と一致。「燃料供給量を増加」という改善理由はフェッチ結果で確認できず、また NASA長官Isaacman評の引用も出典本文では確認できなかったが、明確な矛盾はなく pass 相当。",
+    "suggestions": [
+      "「燃料供給量を増加させ」という改善要因は出典から確認できなかった。出典に記述があれば引用元を明示するか、なければ削除を検討。",
+      "上段機の回収は「翌日22日に回収される予定」と書くより「22日に回収を試みる予定（安全確認次第）」とするとより正確。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+    "headline": "SAPが30億ドルでPigmentを買収、AI財務ツール強化へ",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "CNBC は robots.txt でボット拒否のため出典本文を取得できず。SAP/Pigment の $3B買収、シリーズE評価額$2.5B、$100M ARR超、顧客にUber/Unileverという具体的財務数値の照合ができていない。RSS summary が無いため faithfulness は保留評価。",
+    "suggestions": [
+      "SAP株価「約9%下落」の出典（CNBC本文外の可能性）があれば sources[] に記録を。",
+      "Qualtricsの買収額「80億ドル」は出典に記載がある場合のみ使用し、なければ削除を検討。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "headline": "OpenAI、GPT-6.3で財務分析40%効率化——Hebbiaが実証",
+    "verdict": "pass",
+    "scores": { "faithfulness": 5, "structure": 4, "neutrality": 4, "headline": 5, "originality": 4, "japanese": 4 },
+    "overall": 5,
+    "critique": "9ステップ→5ステップで40%削減、Andoni Tsougarakisの引用文、ローン契約書の照合例、すべて出典と一致。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "headline": "OpenAI、GPT-6.2 Cyberでゼロデイ脆弱性を自動修復",
+    "verdict": "pass",
+    "scores": { "faithfulness": 5, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "ExploitBench Plus 82.7%、Daybreak Red/Blue の説明、ソースコード不要でのバイナリ解析、暗号研究パイロット、すべて出典と一致。",
+    "suggestions": [
+      "競合モデル（Gemini Titanium 63.5%、Mythos 5.2 36.5%）への言及を加えると読者が性能差を把握しやすい。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "headline": "Google、2026年のAI活用法を70個紹介——生産性から学習まで",
+    "verdict": "pass",
+    "scores": { "faithfulness": 4, "structure": 4, "neutrality": 4, "headline": 4, "originality": 3, "japanese": 4 },
+    "overall": 4,
+    "critique": "70 tips の公開、Gemini Canvas・SynthID Detector・AI Mode in Search の 300 百万拠点・Ask Maps 等は出典で確認。ただし「Nano Banana 3 で画像の特定部分だけを変更」という説明が出典では「Project Genie でワールドとキャラクターをプレビュー・調整」と記述されており、一致を確認できない。",
+    "suggestions": [
+      "Nano Banana 3 の機能説明（「画像の特定部分だけを変更」）は出典の記述と相違が疑われる。出典の "preview and fine-tune your world and character" に合わせて修正を検討。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know",
+    "headline": "中国で初のMERS感染確認、3例——2015年以来11年ぶり",
+    "verdict": "pass",
+    "scores": { "faithfulness": 4, "structure": 5, "neutrality": 5, "headline": 5, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "3例（1死亡・1回復・1改善中）・ウルムチ・ラクダ接触なし・カザフスタン産ラクダとの99.87%一致・367人の接触追跡・WHO渡航制限なしはすべて出典と一致。「37%の致死率（967死／2649例）」は出典フェッチで確認できず、WHO 累計データと思われる。sources[] への記録がないのが軽微な懸念。",
+    "suggestions": [
+      "「37%の致死率（2012年以降967死／2649例）」が出典本文外の数値であれば、WHO等の2次ソースを sources[] に記録する。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+    "headline": "Meta、Muse Network で複数AIエージェントの連携を実現",
+    "verdict": "pass",
+    "scores": { "faithfulness": 4, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "10月の脆弱性によるチャット共有機能無効化、エージェント間のスケジュール調整機能、Muse アプリ対応・WhatsApp は予定段階、すべて出典と一致。lint 指摘の「チャット」「マルチエージェント」はこの記事に正当に登場する語であり偽陽性。",
+    "suggestions": [
+      "「WhatsApp への統合は予定段階」に具体的な時期が出典に記載されていれば追記を。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
+    "headline": "El Niño、今週も各地で豪雨と干ばつ——記録的規模",
+    "verdict": "veto",
+    "scores": { "faithfulness": 1, "structure": 4, "neutrality": 4, "headline": 3, "originality": 3, "japanese": 4 },
+    "overall": 2,
+    "critique": "出典（Phys.org）はタンザニアの死者を7名と報告しているが、本文は「2人が死亡」と記載しており事実誤りがある。エクアドルの19名、フィジーの干ばつ宣言、Ba地区11月降水ゼロ、1950年以降最強規模の評価は一致している。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "出典（phys.org）は「Tanzania reported seven deaths from torrential rains」と記している。本文の「2人が死亡」は7名の誤りである。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
+    "headline": "米下院、Death Bets Actを全員一致で可決——予測市場規制へ",
+    "verdict": "pass",
+    "scores": { "faithfulness": 4, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "法案の禁止内容、兵士の40万ドル利益事件（ベネズエラ）、ホワイトハウスのイラン関連警告はいずれも出典と一致。上院「全会一致」については出典では「bipartisan backing」とのみ記載されており、全会一致かは確認できていない。331-0の票数は出典フェッチ結果に含まれていないが矛盾もない。",
+    "suggestions": [
+      "上院の可決状況は出典では「超党派の支持」とのみ記載。「全会一致」は出典に記述があれば維持、なければ「超党派で可決」に修正を検討。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
+    "headline": "Anthropic、年末キャンペーンでClaudeの利用枠を2倍に",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "ITmedia AI+ はフェッチできないため出典照合不可（sourceFetched=false）。「2倍」と「半分にする計算」は同一概念を2方向から述べたもので lint 指摘は偽陽性。モデル名「Opus 5.6」「Sonnet 5.6」、対象プランの列挙、期間等の具体的な細部は出典でのみ確認可能。",
+    "suggestions": [
+      "「12月22日午前3時 JST までに登録したアカウント」という具体的な締切時刻は、出典に明記があるか確認のこと。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+    "headline": "FTC、Robloxを訴訟——子どもの安全性で「空約束」と指摘",
+    "verdict": "pass",
+    "scores": { "faithfulness": 5, "structure": 4, "neutrality": 4, "headline": 5, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "2024年11月まで制限なしチャットが存在・音声チャット未成年保護者許可不要・2026年1月年齢確認導入・4月年齢分層実装・FTCの「9歳以上がデフォルトでチャット機能にアクセス可能」の指摘・200件超の訴訟・テキサス/ルイジアナ州提訴はすべて出典と一致。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+    "headline": "北欧の「Total Defense」がNATO同盟国の参考モデルに",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 4, "neutrality": 4, "headline": 4, "originality": 3, "japanese": 4 },
+    "overall": 3,
+    "critique": "CNBC は robots.txt でボット拒否のため出典本文を取得できず。北欧 Total Defense 戦略の内容・スウェーデンの2025〜2030年計画・72時間備蓄・ポーランド等での展開等の具体的細部の照合が不可能。",
+    "suggestions": [
+      "スウェーデンの「7シナリオ」という具体数は出典に記載があるか確認のこと。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+    "headline": "NASA、月面基地第1段パイロット機で1.6億ドル契約",
+    "verdict": "veto",
+    "scores": { "faithfulness": 2, "structure": 4, "neutrality": 4, "headline": 4, "originality": 3, "japanese": 4 },
+    "overall": 3,
+    "critique": "出典（nasa.gov）は Astrolab・Max Space・Vast の3社への概念検討契約を「合計で約1350万ドル」と記載しているが、本文は「各約1350万ドルを配分」と記述しており、1社あたりの金額を3倍に過大記載している。Voyager Technologies への1.6億ドル・LID-1の内容・Griffin-1 ミッションはいずれも出典と一致。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "出典（nasa.gov）は「Three companies received concept development contracts totaling approximately $13.5 million」と記している。3社合計で約1350万ドルであり、1社あたり約450万ドル相当。本文の「各約1350万ドル」は「3社合計で約1350万ドル（各約450万ドル）」が正しい。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://phys.org/news/2026-12-traffic-nosub2sub-pollution-halved-uk.html",
+    "headline": "英国の交通由来NO2汚染が10年で半減——電動化が主因",
+    "verdict": "pass",
+    "scores": { "faithfulness": 5, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "年5%削減・EV普及率12%→27%・ロンドンで最大年7.5%削減・WHOガイライン超過継続・年2万人超の早期死亡との関連、すべて出典と一致。lint 指摘の「WHO」「ロンドン」は同記事内に正当に登場する語。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html",
+    "headline": "チタン触媒でポリエステル廃棄物から原料回収——化学リサイクル新技術",
+    "verdict": "veto",
+    "scores": { "faithfulness": 2, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 3,
+    "critique": "出典（Phys.org）の研究機関名は「Tokyo Metropolitan University（東京都立大学）」だが、本文は「東京都市大学」（Tokyo City University、別の大学）と記載しており固有名詞の取り違えがある。JACS Au への掲載・テレフタレートとエチレングリコールの回収・選択的脱重合の仕組みは一致。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "出典（phys.org）は「Tokyo Metropolitan University」と記している。日本語名は「東京都立大学」（東京都市大学=Tokyo City University は別の法人）。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
+    "headline": "Muse がメルカリ連携で出品自動化——AI エージェント決済外は利用不可",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 3,
+    "critique": "ITmedia AI+ はフェッチできないため出典照合不可（sourceFetched=false）。「6月 ChatGPT 統合」「Mercari MCP」「価格調整±20%範囲内」等の具体的細部は出典でのみ確認可能。",
+    "suggestions": [
+      "「価格調整は現行価格の±20%範囲内」という制限の根拠が出典にあるか確認のこと。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+    "headline": "大塚商会が「AI社員」にエージェント統合——日100件超のメール自動処理",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "ITmedia Enterprise はフェッチできないため出典照合不可（sourceFetched=false）。「日100件超のメール処理」「第4段階」「AI社員ホルダー」等の具体的細部は出典でのみ確認可能。構成は明確で中立トーンを保っている。",
+    "suggestions": [],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "headline": "Liquid AI、LFM3 DFlash2 で LLM 推論を 4.5 倍高速化——スマートフォン対応",
+    "verdict": "pass",
+    "scores": { "faithfulness": 4, "structure": 4, "neutrality": 5, "headline": 5, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "M5 Max で1353/400トークン=3.4倍・Galaxy S26 Ultra で178/40トークン=4.5倍・338.8Mパラメータ・木構造の検証はいずれも出典と一致。lint 指摘の「4.5倍/3.4倍」はデバイス別の数値で矛盾なし、「Ultra」はGalaxy S26 Ultra の正当な記述。",
+    "suggestions": [
+      "「次15〜34トークンを並列候補として生成」という記述は、実際には「drafter は1パスで15トークン生成、木のノード数はデバイスにより15または34」という意味。表現を出典に合わせて整理するとより正確。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "headline": "Google Finance iOS 版がグローバル展開——リアルタイムデータと AI インサイト",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 4, "neutrality": 4, "headline": 4, "originality": 3, "japanese": 4 },
+    "overall": 3,
+    "critique": "12月17日のiOSグローバル版ローンチ・主要3機能の説明は出典と一致。ただし「Android 版が2026年初に配信」は出典では「earlier this year（6月）」のため、「初」は不正確。「300百万の場所データと連携するGoogle Maps同様」の300百万という数値は Google Finance の出典ではなく、同回の別記事（Google AI Tips）のAsk Maps説明から来ている。",
+    "suggestions": [
+      "「2026年初」は「2026年6月」または「2026年前半」に修正を。",
+      "「300百万の場所データ」は Google Finance 出典にない数値。Google Maps の規模を示す比喩として使うなら出典（例：Google AI Tips記事）をsources[]に記録するか、削除を検討。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.itmedia.co.jp/business/articles/2612/22/news054.html",
+    "headline": "JR 東日本、新改札システムを 2027 年 3 月導入——キャッシュレス対応へ",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "ITmedia ビジネスはフェッチできないため出典照合不可（sourceFetched=false）。2027年3月13日の導入日、36事業者対象、サーバー集約型への移行という内容は合理的だが、細部の確認不可。",
+    "suggestions": [],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
+    "headline": "南スーダン飢饉が 2027 年 3 月に切迫——730 万人が危機的栄養不良",
+    "verdict": "pass",
+    "scores": { "faithfulness": 5, "structure": 5, "neutrality": 4, "headline": 5, "originality": 4, "japanese": 4 },
+    "overall": 5,
+    "critique": "Jonglei州Nyirol・Uror・Akobo Westの3県・2027年3月まで・730万人・220万人の栄養不良・46.5万人の避難・紛争/干ばつ/支援削減の複合要因、すべて出典と正確に一致。構成も明快。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+    "headline": "Instinct AI、Amazon と提携でリスティング統合——第三者エージェント初",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 3,
+    "critique": "ITmedia AI+ はフェッチできないため出典照合不可（sourceFetched=false）。「Amazonが Meta Muse等のマルチエージェント系プラットフォームのアクセスを制限」「Alexa for Shopping 経由」「12月初ローンチ」等の具体的細部は出典でのみ確認可能。",
+    "suggestions": [
+      "「Amazon は Meta Muse などを制限していた」という主張は、Amazon 側の公式説明か信頼できる報道に基づくか出典で確認のこと。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+    "headline": "Marsh が AI エージェント導入で開発 1 年前倒し・コスト 60% 削減",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 5, "neutrality": 4, "headline": 5, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "ITmedia AI+ はフェッチできないため出典照合不可（sourceFetched=false）。「約1年前倒し」「約60%コスト削減」「Scrum廃止」「プロトタイプ優先」等の具体的数値・内容は出典でのみ確認可能。lint 指摘の「ロンドン」はMarshのロンドン市場向けプラットフォームとして正当に登場。",
+    "suggestions": [],
+    "sourceFetched": false
+  }
+]
