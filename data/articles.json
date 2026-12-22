@@ -1,5 +1,380 @@
 [
   {
+    "slug": "20261223-01",
+    "headline": "SpaceX、ロケット双方の回収に初成功",
+    "lead": "SpaceX がStarship の Super Heavy ブースターと上段機体の同時回収に初成功し、完全再利用可能なロケット実現へ前進。",
+    "body_markdown": "SpaceX は12月21日に行われたStarship の16回目の試験飛行で、ロケット本体と上段機体の両方の回収に初めて成功した。テキサス州の発射場所で、タワーの「メカジラ」と呼ばれるアーム機構が Super Heavy ブースターを空中で捕捉。その後、Starship は衛星軌道に進み、24基の Starlink V3 衛星を配置して通信容量を1テラビット追加した。機体は地球を一周後、大気圏に再突入して着陸に成功。\n\nこの双方回収は、SpaceX が掲げる完全再利用可能ロケット システムの実現に向けた大きなマイルストーン。従来のロケットは打ち上げ後に廃棄されるが、ブースターと上段機体の両方を反復利用できれば、打ち上げコストの劇的な削減が可能になる。Elon Musk CEO はこの達成をロケット開発の重大な転換点と見なしており、今後の火星有人ミッション計画の基礎となる。再利用可能ロケットは民間宇宙産業全体に波及効果をもたらす可能性も高い。",
+    "tags": [
+      "宇宙開発",
+      "SpaceX",
+      "ロケット",
+      "再利用可能"
+    ],
+    "section": "テクノロジー",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+    "importance": 5,
+    "image_query": "rocket launch spacecraft landing",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1457364983758-510f8afa9f5f?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxNHx8cm9ja2V0JTIwbGF1bmNoJTIwc3BhY2VjcmFmdCUyMGxhbmRpbmd8ZW58MXwwfHx8MTc5Nzk3NDM5OXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "SpaceX",
+      "profileUrl": "https://unsplash.com/@spacex?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "photo of network satellite taking off"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T21:19:59.945Z",
+    "publishedAt": "2026-12-22T20:00:00.000Z"
+  },
+  {
+    "slug": "20261223-02",
+    "headline": "OpenAI、ChatGPT 金融版をGPT-6.3 Astraで強化",
+    "lead": "OpenAI が金融プロフェッショナル向けChatGPT をアップデート。新型モデルで投資判断を支援する新機能を追加。",
+    "body_markdown": "OpenAI は12月22日、金融向けサービス「ChatGPT for Financial Services」を GPT-6.3 Astra の搭載により強化したと発表した。新型モデルは投資銀行関連のタスクで内部評価値50.9%を達成し、Claude Fable 5.2 と比較して約70%低いコストで処理できる。\n\nアップデートの主な機能は、企業スクリーニング・ツール、改善された金融検索インデックス、LSEG のコンセンサス予測、Grata Intelligence の非公開企業データの統合。これにより投資家は投資基準を満たす企業を素早く抽出し、パフォーマンス・ドライバーを分析できる。さらにメール統計との連携、Microsoft Office アプリとの連携、決算説明会の録音・文字起こし同期、Datasite との連携を提供。エンタープライズ向けには、データアクセス制御、ロール別権限、コンテンツ保持ポリシー、Amazon Bedrock/Google Cloud インフラの選択肢も用意。金融機関・投資ファームとの共同開発により、実務ニーズに応えた設計になっている。",
+    "tags": [
+      "AI",
+      "金融サービス",
+      "OpenAI",
+      "ChatGPT"
+    ],
+    "section": "AI",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "importance": 4,
+    "image_query": "stock market finance trading screen",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "creditUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:00.123Z",
+    "publishedAt": "2026-12-22T19:00:00.000Z"
+  },
+  {
+    "slug": "20261223-03",
+    "headline": "Google Flow、AI で動画制作を民主化",
+    "lead": "Google が生成AI 動画エージェント「Flow」をプレビュー公開。最長60秒の複数ショット動画を1つのチャット画面で制作可能に。",
+    "body_markdown": "Google は12月15日、AI Ultra 加入者向けに「Google Flow」の実験的プレビューを開始した。Flow は「企画から編集完結まで1つのワークスペースで実行できる」動画編集エージェント。ユーザーが動画コンセプトを自然言語で説明すると、ショットリスト・ビジュアルリファレンス・ストーリーボード要素を自動生成。\n\n機能には、複数ショットの計画策定、ビジュアル生成、参考画像・ロゴ・ブランド資産のアップロード、ナレーション作成と音声同期、背景音楽の合成、ロゴアニメーション・動画テキスト・ダイアグラムのモーショングラフィックス、非破壊編集が含まれる。テキスト変更・ショット入れ替え・ボイスオーバー調整を、全体の再生成なしに実施可能。出力形式は16:9・9:16・1:1 に対応。現在 flow.google.com でデスクトップ web 版が利用可能。動画制作の敷居を大幅に下げ、広告代理店や映像制作会社の作業効率化が期待される。",
+    "tags": [
+      "AI",
+      "動画制作",
+      "Google",
+      "生成AI"
+    ],
+    "section": "AI",
+    "source": "Google AI",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "importance": 4,
+    "image_query": "video editing studio production screen",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png",
+      "credit": "Google",
+      "creditUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:00.689Z",
+    "publishedAt": "2026-12-15T18:00:00.000Z"
+  },
+  {
+    "slug": "20261223-04",
+    "headline": "米議会、Nvidia スキャンダル受け AI チップ輸出規制を強化",
+    "lead": "米下院が輸出規制法案を331対0で可決。Blackwell など先端チップの中国向け販売禁止やトラッキング技術の義務化を決定。",
+    "body_markdown": "米議会は12月22日、AI チップ輸出規制を強化する超党派法案を圧倒的多数で可決した。下院が331対0 で賛成、上院は週末に満場一致で承認。大統領デスクへ提出される見通し。\n\nNvidia のジェンセン・ファン CEO が中国の容疑者と関係を持ち、同社カスタマーの Megaspeed が商務省からブラックリスト化され、先端チップが不正に中国へ流出した事案を契機としている。法案には「AI 監視法」（中国向け高度チップの販売を明示的に禁止・議会への事前通知義務）および「チップ セキュリティ法」（位置確認技術やトラッキング機構の搭載義務）を含む。Blackwell など最先端チップ群が規制対象。トランプ大統領への署名が予定される。規制強化により、米国の対中テクノロジー政策は一段と厳格化。半導体業界の国内集約と安全保障志向が加速する可能性がある。",
+    "tags": [
+      "チップ",
+      "輸出規制",
+      "米国政策",
+      "AI"
+    ],
+    "section": "テクノロジー",
+    "source": "Washington Times",
+    "link": "https://www.washingtontimes.com/news/2026/dec/21/congress-tightens-chip-export-control-laws-wake-nvidia-scandal/",
+    "importance": 4,
+    "image_query": "computer chip circuit board semiconductor",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1675602488512-bdd631490fcb?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw4fHxjb21wdXRlciUyMGNoaXAlMjBjaXJjdWl0JTIwYm9hcmQlMjBzZW1pY29uZHVjdG9yfGVufDF8MHx8fDE3OTc5NzQ0MDF8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Bermix Studio",
+      "profileUrl": "https://unsplash.com/@bermixstudio?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a close up of a computer chip on a printed circuit board",
+      "description": "integrated circuit close up. More of my photos and videos Adobe Stock:http://bit.ly/3RqlciK More of my photos and videos Shutterstock: https://www.shutterstock.com/g/ALEKSANDRBERDYUGIN My email: bermix999@gmail.com"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:01.250Z",
+    "publishedAt": "2026-12-22T15:00:00.000Z"
+  },
+  {
+    "slug": "20261223-05",
+    "headline": "S&P、Nvidia の格付けを1段階引き下げ",
+    "lead": "S&P Global が Nvidia の長期信用格付けを AA から AA- に引き下げ。輸出規制違反と経営統制の欠陥が理由。",
+    "body_markdown": "S&P Global Ratings は12月22日、Nvidia の長期信用格付けを1段階引き下げ AA から AA- へ変更、ネガティブな見通しを付与した。理由は「輸出規制違反の可能性と進行中の調査により、信用リスクが下振れ」「経営層による適切なトーンセッティング欠如と内部報告の段階的エスカレーション不全など、内部統制の重大な弱点」。\n\nNvidia は台湾向け規制製品の一部船舶について見直し中で、連邦・州当局が輸出遵守・経営行動・内部統制を調査中。同社開示資料も経営層による内部統制の物質的な欠陥を示唆。S&P は格付けをさらに引き下げ得るシナリオとして、「調査で重大な輸出規制違反が立証される」「中国エクスポージャー開示が誤解を招くと判明」「調整後 Debt/EBITDA が1.5倍超過」を列挙。同社の事業・財務ファンダメンタルズは堅調なままだが、ガバナンス上の懸念が信用度を圧迫する展開。株価は発表日に4.7%下落。",
+    "tags": [
+      "Nvidia",
+      "格付け",
+      "米国政策",
+      "チップ企業"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+    "importance": 4,
+    "image_query": "stock market finance trading chart",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1616261167032-b16d2df8333b?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMXx8c3RvY2slMjBtYXJrZXQlMjBmaW5hbmNlJTIwdHJhZGluZyUyMGNoYXJ0fGVufDF8MHx8fDE3OTc5NzQ0MDF8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Markus Spiske",
+      "profileUrl": "https://unsplash.com/@markusspiske?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A green line graph showing stock market trends on a digital screen",
+      "description": "Stock trading chart. Made with analog vintage lens, Leica APO Macro Elmarit-R 2.8 100mm (Year: 1993)"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:02.060Z",
+    "publishedAt": "2026-12-22T20:56:26.000Z"
+  },
+  {
+    "slug": "20261223-06",
+    "headline": "三菱重工、月1万5千人が使う社内AI で業務効率97%改善",
+    "lead": "三菱重工が社内AI「AIナレッジスペース」で月1万5千人超が利用、一次回答時間を1/7に短縮、対応工数を97%削減。",
+    "body_markdown": "三菱重工業は12月23日、社内向けAI チャットボット「AIナレッジスペース」の運用成果を公開した。2025年6月の開始から段階的に拡大、2026年10月時点で約1万5000人が月間利用。検索拡張生成（RAG）技術を活用し、社内情報から正確な回答を自動生成。\n\n成果は顕著。従来の対応時間から初回回答を約7分の1 に短縮、事務対応工数を97%削減。全利用者の対応品質に対して97%の満足度を達成している。スモールスタートでの機能拡充に加え、AI エージェントによる一次回答の自動化を構築。増え続ける問い合わせ対応を効率化する設計。たった4人のチームで運用・保守しながら、全社への浸透と継続的機能強化を両立。日本の大手製造業が生成AI を実装し、定着させた実例として、他社の参考事例となる可能性がある。社内デジタルトランスフォーメーションの実践知を示す。",
+    "tags": [
+      "AI",
+      "業務効率化",
+      "日本企業",
+      "生成AI"
+    ],
+    "section": "ビジネス",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/23/news013.html",
+    "importance": 4,
+    "image_query": "office workplace computer screen business",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1790597035365-b25e8726ab9f?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyNHx8b2ZmaWNlJTIwd29ya3BsYWNlJTIwY29tcHV0ZXIlMjBzY3JlZW4lMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk3OTc0NDAyfDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Vitaly Gariev",
+      "profileUrl": "https://unsplash.com/@silverkblack?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A woman typing on a computer in a modern office workspace",
+      "description": "Angry Asian businesswoman is working with computer typing then leaving workplace unhappy with outcome. Business, people and emotions concept."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:02.675Z",
+    "publishedAt": "2026-12-22T20:30:00.000Z"
+  },
+  {
+    "slug": "20261223-07",
+    "headline": "Amazon、AI ショッピングエージェント Instinct に初対応",
+    "lead": "Amazon が外部AI エージェント Instinct に Alexa for Shopping を初公開。AI 同士の連携による買い物支援が実現。",
+    "body_markdown": "Amazon は12月21日、外部AI アシスタント「Instinct」への Alexa for Shopping 推奨機能を公開した。Amazon が外部AI エージェントに店舗アクセスを許可するのは初。Instinct ユーザーが買い物支援を求めると、Instinct は Alexa for Shopping に問い合わせ、モデル・コンテキスト・プロトコル経由で提案を引き出す。\n\nユーザーは Amazon と他店舗の複合提案を受け取れるが、購入完了はできない。注文は Alexa for Shopping アプリまたは Amazon ウェブサイト経由で実施必須。Meta の Muse エージェントを3ヶ月前に排除した Amazon が、Instinct に門戸を開いた背景は不明だが、戦略的な再評価の可能性。AI エージェント同士の連携で、ユーザー利便が向上する一方、プラットフォーム統制とのバランスが今後の焦点。エージェント経済圏の形成に向けた転換点となり得る。",
+    "tags": [
+      "AI",
+      "EC",
+      "Amazon",
+      "エージェント"
+    ],
+    "section": "テクノロジー",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+    "importance": 4,
+    "image_query": "online shopping cart mobile app",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1783700696433-13d2c2f0bcc0?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxOHx8b25saW5lJTIwc2hvcHBpbmclMjBjYXJ0JTIwbW9iaWxlJTIwYXBwfGVufDF8MHx8fDE3OTc5NzQ0MDN8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Umut Hasanoglu",
+      "profileUrl": "https://unsplash.com/@umuthasanoglu?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Small shopping cart with teal handles casting a shadow",
+      "description": "An empty miniature metal shopping cart with a bright cyan plastic handle sits isolated on a plain white background. Strong lighting casts a distinct dark geometric shadow symbolizing retail ecommerce and consumerism."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:03.356Z",
+    "publishedAt": "2026-12-21T12:00:00.000Z"
+  },
+  {
+    "slug": "20261223-08",
+    "headline": "米国、キューバ沖で軍事演習を実施 緊張が高まる",
+    "lead": "米軍がグアンタナモ湾沖でカリブ海演習を実施。トランプ政権の圧力強化を背景に、キューバとの対立構図が先鋭化。",
+    "body_markdown": "米南方軍は12月22日、キューバのグアンタナモ湾周辺で海上・上陸演習を実施していることを発表。訓練内容は「海上阻止・人事回収・負傷者後送」で、米軍が「西半球の全域脅威」に対する能力を強化する狙いを示唆している。\n\n一方、キューバは緊張の最中。キューバ総司令官ロベルト・レグラは国民議会で、2月から12月中旬にかけ、米軍偵察飛行がキューバ上空で増加していると指摘。米政権は「2年以内にキューバで何かが起きる」とトランプ大統領が明言するなど、対キューバ圧力政策を公言。キューバは防衛計画を更新し、軍事準備を強化している。演習は米国の軍事的優位を示す政治的シグナルでもあり、ハバナはこれを脅迫と受け取っている。冷戦後で数十年ぶりの米キューバ軍事対立が、トランプ政権下で再燃する様相を呈している。",
+    "tags": [
+      "米国",
+      "キューバ",
+      "地政学",
+      "軍事"
+    ],
+    "section": "国際・地政学",
+    "source": "US News",
+    "link": "https://www.usnews.com/news/world/articles/2026-12-22/us-military-holds-drills-near-guantanamo-bay-in-cuba-as-tension-rises",
+    "importance": 4,
+    "image_query": "military exercise navy ships training",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1637413977805-b7e7ba8e9051?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw2fHxtaWxpdGFyeSUyMGV4ZXJjaXNlJTIwbmF2eSUyMHNoaXBzJTIwdHJhaW5pbmd8ZW58MXwwfHx8MTc5Nzk3NDQwM3ww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Ian Yates",
+      "profileUrl": "https://unsplash.com/@crete_offthebeatentrack?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a plane flying over a large body of water",
+      "description": "Warship and helicopter, Crete, Greece"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:04.013Z",
+    "publishedAt": "2026-12-22T18:00:00.000Z"
+  },
+  {
+    "slug": "20261223-09",
+    "headline": "ウクライナ、クリミア橋を再度攻撃 一時鉄道寸断",
+    "lead": "ウクライナ軍がプーチンが重視するクリミア橋を再度攻撃。クリスマス休戦わずか一週間前に軍事圧力を強化。",
+    "body_markdown": "ウクライナは12月20日から21日にかけて、ロシア支配下クリミアへの主要補給線「ケルチ海峡大橋」（全長19km）を2度にわたり攻撃した。米国が仲介した12月24-26日のクリスマス休戦わずか1週間前の作戦。北線と南線の一部が一時遮断され、鉄道運行が数時間停止。\n\nウクライナにとってこの橋は、ロシアが南部戦線および東部前線への物資輸送に使う生命線。補給を統ぎ、ロシア軍を消耗させる戦略的狙いが明白。クリミア併合後2018年にプーチンが開通式を行った「プーチンの象徴プロジェクト」への打撃。ロシアはこの攻撃をも、休戦合意を撤回する理由としていない。一方的攻撃が続く中でも，トランプ政権が調整した三日間の休戦期間（クリスマス・新年・正教会クリスマス）は進行中。軍事的カウントダウン の中での停戦模索という緊張感のある構図が展開している。",
+    "tags": [
+      "ウクライナ",
+      "ロシア",
+      "地政学",
+      "戦争"
+    ],
+    "section": "国際・地政学",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+    "importance": 4,
+    "image_query": "bridge military infrastructure damage",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1714982199228-8d40c462872f?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxNHx8YnJpZGdlJTIwbWlsaXRhcnklMjBpbmZyYXN0cnVjdHVyZSUyMGRhbWFnZXxlbnwxfDB8fHwxNzk3OTc0NDA0fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Ben Wicks",
+      "profileUrl": "https://unsplash.com/@profwicks?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "an old bridge with a sign on it",
+      "description": "Broken bridges - the old Flagler Railroad Bridge in Florida"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:04.629Z",
+    "publishedAt": "2026-12-22T15:18:27.000Z"
+  },
+  {
+    "slug": "20261223-10",
+    "headline": "Meta、AI エージェント同士の対話機能「Muse Network」を公開",
+    "lead": "Meta が複数のMuse AI エージェントが相互に通信・協調できるネットワーク機能を導入。WhatsApp でも利用可能に。",
+    "body_markdown": "Meta は12月21日、複数の AI エージェント（Muse）同士が対話・協調する「Muse Network」機能を公開した。個人が自分の Muse を設定し、友人・同僚・家族の Muse と連携させることで、背景で複数エージェントが協調作業を実行可能に。\n\n用途例として、夕食の日程調整や旅行計画の変更が挙げられている。各 Muse 連携には独立した共有ルールが適用される。例えば、夫の Muse はカレンダー全体を妻の Muse に開示するが、他ユーザーの Muse には制限するといった設定が可能。プライバシーと利便性を両立させる設計。Muse Network は Muse アプリおよび WhatsApp で利用可能。個人用AI エージェントが他人のエージェント と対話・協調する新しい使用パターンが実装されることで、パーソナルアシスタント領域が進化。エージェント経済の具体化へ一歩進んだ形態を示している。",
+    "tags": [
+      "Meta",
+      "AI",
+      "エージェント",
+      "通信"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/meta-muses-network-announcement",
+    "importance": 3,
+    "image_query": "smartphone app communication network",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:04.631Z",
+    "publishedAt": "2026-12-21T14:00:00.000Z"
+  },
+  {
+    "slug": "20261223-11",
+    "headline": "Anthropic、脆弱性報告が2.1万件に 修正率は25%",
+    "lead": "Anthropic の OSS Scanner が脆弱性 2.1万件超を報告。メンテナ修正率は25%だが、パッチ付き報告は40%高い修正成功率を達成。",
+    "body_markdown": "Anthropic は12月22日、オープンソースコード脆弱性スキャナー「OSS Scanner」の最新報告書を公開した。12月15日時点で計85,077件の脆弱性報告を送出し、メンテナが修正したのは2.1万件超（21,337件、修正率25%）。12月22日にリリースされた更新版は検出精度をほぼ倍増させ、ベンチマークコードで734件の脆弱性を検出（10月版は369件）。\n\n高・致命的レベルの報告は85,077件中14%（12,253件）で、このうちメンテナが修正したのは36%。重要な点は、Claude が生成したパッチが含まれた報告が、パッチなしより約40%高い修正率を達成したこと。メンテナはパッチを17%はそのまま採用、49%は修正して採用している。同時に Anthropic の調整脆弱性公開（CVD）プログラムでは、718プロジェクトで5,279件の脆弱性を報告し、このうち1,424件（27%）が修正済み。ただし OSS Scanner は2ヶ月間で870万ドルの API コストを消費。セキュリティ向上とコスト効率のバランスが今後の課題。",
+    "tags": [
+      "セキュリティ",
+      "オープンソース",
+      "脆弱性",
+      "AI"
+    ],
+    "section": "テクノロジー",
+    "source": "WIRED",
+    "link": "https://www.wired.com/story/anthropic-open-source-patch-report/",
+    "importance": 3,
+    "image_query": "security code vulnerability scanning",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:04.634Z",
+    "publishedAt": "2026-12-22T10:00:00.000Z"
+  },
+  {
+    "slug": "20261223-12",
+    "headline": "オウムガイも真珠をつくる、科学が初めて立証",
+    "lead": "DNA 分析でオウムガイが真珠を生成する初めての科学的証拠が確認。数百年の伝説が科学的事実に。",
+    "body_markdown": "Current Biology に掲載された研究で、オウムガイ（Nautilus pompilius）が真珠を生成できることが初めて科学的に証明された。これまで真珠はホタテやムール貝が生成すると知られ、オウムガイについては数百年間の言い伝えがあったものの、確実な証拠がなかった。\n\n研究チームは DNA 分析、X 線検査、化学分析、放射性炭素年代測定を実施。決定的だったのは DNA 検査で、オウムガイ由来を示す DNA トレースを検出。真珠は「同心円層を持つ天然形成」で、人工コアがなく、化学分析で塩水起源を確認、放射性炭素年代測定で20世紀後半の形成と特定。生体頭足類（イカ・タコの類）が真珠を生成する初のケースとなる。研究チームは、オウムガイ真珠が生成の仕組みを含めホタテ由来の真珠に類似することを指摘。今後、市場に流通する真珠の出所判定に DNA 検査が活用される可能性。科学的検証の重要性を示す事例。",
+    "tags": [
+      "サイエンス",
+      "海洋生物",
+      "発見",
+      "生物学"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-centuries-unverified-scientists-nautiluses-pearls.html",
+    "importance": 3,
+    "image_query": "nautilus ocean shell pearl",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:04.636Z",
+    "publishedAt": "2026-12-22T20:40:08.000Z"
+  },
+  {
+    "slug": "20261223-13",
+    "headline": "ALICE が charm バリオンの流れを初測定、物質の成り立ちに光",
+    "lead": "CERN の ALICE 実験が charm クォークのバリオン流を初測定。初期宇宙のプラズマ状態の理解が進む。",
+    "body_markdown": "CERN の大型ハドロン衝突型加速器（LHC）での ALICE 実験が、charm バリオン（Λc+）の楕円流を初めて測定した結果が Physical Review Letters に掲載された。鉛原子核衝突で生成される超高温・超高密度物質、クォーク・グルーオン・プラズマ（QGP）の性質解明に前進。\n\nΛc+ バリオンの流れが、同じ charm クォークから形成される D メソンより大きいことが判明。これは charm クォークが QGP の膨張過程で軽いクォークと相互作用し、メソンとバリオンとに再結合する過程を示唆している。charm クォークは衝突初期段階で生成されるため、QGP 全体の時間軸・動力学を探るプローブとなる。QGP は現在の宇宙では極限の実験でしか再現できないが、138億年前の初期宇宙にも存在したと考えられている。charm バリオン測定は、素粒子間の相互作用と粒子形成メカニズム解明への新しい窓口。基礎物理の解明へ重要な一歩。",
+    "tags": [
+      "サイエンス",
+      "素粒子物理",
+      "CERN",
+      "物理学"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-charm-baryon-clues-quarks-plasma.html",
+    "importance": 3,
+    "image_query": "particle physics laboratory research equipment",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:04.638Z",
+    "publishedAt": "2026-12-22T20:50:01.000Z"
+  },
+  {
+    "slug": "20261223-14",
+    "headline": "Linux 8年前の脆弱性が発見、即座に root 奪取可能",
+    "lead": "\"Dirty Wrap\" と命名された Linux カーネル脆弱性が公開。2018年以来のバグで、低権限ユーザーが秒単位で root 権限を奪取。",
+    "body_markdown": "セキュリティ研究者 Juan Agustin Niccolini が12月16日に「Dirty Wrap」（CVE-2026-145930）を公開。Linux 4.20（2018年12月）以来のカーネル脆弱性で、kTLS（カーネル Transport Layer Security）サブシステムの権限昇格バグ。低権限ユーザーが保護ファイルをメモリ内で上書きでき、ディスク上のコピーに触れずに /bin/su（root 権限で実行）を改ざん。次の su 利用が root シェルに変換される。\n\n実験では1秒未満で root 奪取を確認。Ubuntu、Debian、Red Hat Enterprise Linux、Fedora を含む6つの Linux ディストリビューション・ファミリが既定設定で影響を受ける。同時期に別の脆弱性 CVE-2026-52910（ BPF reuseport の use-after-free）も報告されており、同様に root 昇格を可能にする。開示から8年間、多くの企業・ホスティング環境で未パッチの状態が継続している可能性が高い。早急なカーネル更新が推奨される。",
+    "tags": [
+      "セキュリティ",
+      "Linux",
+      "脆弱性",
+      "カーネル"
+    ],
+    "section": "テクノロジー",
+    "source": "Ars Technica",
+    "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+    "importance": 3,
+    "image_query": "computer security vulnerability code",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:04.640Z",
+    "publishedAt": "2026-12-22T20:30:45.000Z"
+  },
+  {
+    "slug": "20261223-15",
+    "headline": "日本、ICC とアメリカ対話へ 新コンタクトグループに参加決定",
+    "lead": "日本が国際刑事裁判所（ICC）と米国の仲介役として新設コンタクトグループに参加。トランプ政権のICC 制裁解除を目指す。",
+    "body_markdown": "日本政府は12月22日、国際刑事裁判所（ICC）締約国が設立した「アメリカとの対話コンタクトグループ」への参加を決定した。南アフリカを含む11ヶ国とともに同グループメンバーとなる。背景には、トランプ大統領が ICC を制裁対象に指定する中、ICC 加盟国がアメリカとの直接対話の道を模索している事情がある。\n\n同グループは12月21日以前の選出で12月末までに始動予定。日本は「アジア太平洋地域の代表」として参加、ICC への大規模資金提供国かつアメリカとの同盟国という立場を活かし、両者の橋渡しを担う。日本外相・茂木敏充は「対話重視の日本の一貫した立場に基づき、適切に対応する」と述べた。ICC は国際人道法違反の訴追機関として存在するが、米国が非加盟であり、トランプ政権は制裁で圧力を強化。来年4月に制裁が本格化する前に、対話による解決を探る戦略。日本の調停役としての存在感が試される。",
+    "tags": [
+      "国際・地政学",
+      "日本",
+      "ICC",
+      "米国政策"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261223de96023",
+    "importance": 3,
+    "image_query": "international diplomacy government meeting",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-22T21:20:04.640Z",
+    "publishedAt": "2026-12-22T20:03:55.000Z"
+  },
+  {
     "slug": "20261222-25",
     "headline": "SpaceX、ロケット完全再利用の第一段を達成",
     "lead": "SpaceXがStarship第16次試験で、ブースターと上段機の双方を初めて同一ミッション内で回収に成功。再利用可能ロケット実現に向け大きな前進。",
