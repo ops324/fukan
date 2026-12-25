@@ -1,5 +1,59 @@
 [
   {
+    "slug": "20261226-01",
+    "headline": "Russia-Ukraine停戦終了へ、戦闘再開が必至",
+    "lead": "クリスマス一時停戦が日本時間26日午前6時に期限終了。双方が違反非難、激戦再開が確実視される。",
+    "body_markdown": "ロシアとウクライナのクリスマス一時停戦は、日本時間12月26日午前6時すぎに期限を迎えて終了します。停戦期間中、キーウではクリスマスのパレードが開催され、市民は数ヶ月ぶりの平穏な時間を過ごしていました。しかしこの平穏は一時的なもので、停戦終了直後の戦闘再開は不可避です。\n\n双方は相互に停戦違反があったと非難しており、戦闘再開直後のエスカレーション懸念が高まっています。停戦期間中に局所的な交火があったと報告されており、砲撃や機械化部隊による作戦が再開される可能性が高いです。ウクライナ側は停戦中に「最大限の平穏な時間」を確保できたと評価しながらも、戦闘再開への警戒を強めており、軍の再配置が進んでいます。\n\n国際社会からは、停戦を延長・拡大させるための外交的努力への期待が高まっています。教皇やロシアの一部勢力からも和平交渉への呼びかけが出ていますが、両国の立場の隔たりは依然として大きく、停戦が継続する可能性は低いと見られています。ウクライナは米国や欧州からの軍事支援を継続して受け、ロシア側は前線での勢力拡大を目指しています。\n\n停戦終了後の戦闘の激化は、2027年初頭の地政学的リスクの中核要因になります。民間人の被害増加、難民危機の悪化、エネルギー供給の混乱など、広範な影響が予想されています。国連はこの停戦終了を重大な懸念材料として注視しており、人道的アクセスの維持が困難になる可能性も指摘されています。",
+    "tags": [
+      "ロシア・ウクライナ戦争",
+      "停戦交渉",
+      "人道的危機"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261226de97922",
+    "importance": 5,
+    "image_query": "war conflict ceasefire",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1522735856-4f1dc00fb0f0?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxfHx3YXIlMjBjb25mbGljdCUyMGNlYXNlZmlyZXxlbnwxfDB8fHwxNzk4MjMzMjc5fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Chuanchai Pundej",
+      "profileUrl": "https://unsplash.com/@haru1?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "soldiers on top of battle tanks",
+      "description": "Military operation"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-25T21:14:40.069Z",
+    "publishedAt": "2026-12-25T20:01:30.000Z"
+  },
+  {
+    "slug": "20261226-02",
+    "headline": "中国、米国チップ法で「グローバル混乱」警告。報復宣言",
+    "lead": "Trump の 2026 年チップ輸出規制法に対し、中国が「サプライチェーン大混乱」と警告。報復検討。",
+    "body_markdown": "中国商務省は、トランプ政権が検討中の「Export Control Modernisation Act of 2026」（チップ輸出規制法）が成立した場合、「国際サプライチェーンに大規模な混乱と混沌をもたらす」と警告しました。トランプ大統領自身も「大規模な貿易戦争、さらに悪くなる」と述べており、グローバル経済への衝撃が懸念されています。\n\n提案法は、チップ輸出の厳格なライセンス化、地理情報トラッキング、半導体製造装置への追加制限を含みます。米国テクノロジー企業も「中国向け販売の減少と米国経済成長への悪影響」を警告。米国内でも規制の経済的コストを巡る議論が高まっています。\n\n中国商務省は「報復措置を検討する」と明言し、米国に対する経済的レバレッジとして機能する可能性が高いです。報復の形態としては、米国企業への取引制限、知的財産権の厳格な運用、あるいは希土類輸出の制限などが考えられています。\n\nこの対立は単なる貿易紛争ではなく、AI覇権を巡る地政学的対抗の表れです。チップ規制が緩和されない限り、グローバルな半導体サプライチェーンの再編は避けられず、各国の自給率向上が急速に進むと見込まれています。日本、韓国、台湾などの半導体関連企業にも大きな影響を及ぼす可能性があります。\n\nAIデータセンターやクラウドインフラの競争は、チップ供給で決まる構図になりつつあり、2027年の地政学的リスク要因として注視されています。規制の発動時期や強度によっては、グローバルなテクノロジー産業全体に波及する可能性も指摘されています。",
+    "tags": [
+      "米国・中国対立",
+      "チップ規制",
+      "グローバル経済"
+    ],
+    "section": "国際・地政学",
+    "source": "複数国際メディア",
+    "link": "https://www.the-star.co.ke/news/world/2026-12-25-china-warns-of-global-economic-chaos-over-us-chip-law",
+    "importance": 5,
+    "image_query": "international trade technology",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1735469157670-1212e570eadc?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyN3x8aW50ZXJuYXRpb25hbCUyMHRyYWRlJTIwdGVjaG5vbG9neXxlbnwxfDB8fHwxNzk4MjMzMjgwfDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Jakub Żerdzicki",
+      "profileUrl": "https://unsplash.com/@jakubzerdzicki?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A man sitting at a desk with two monitors and a laptop",
+      "description": "Cryptocurrency Charts Data Analysis computer"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-25T21:14:40.761Z",
+    "publishedAt": "2026-12-25T00:00:00.000Z"
+  },
+  {
     "slug": "20261225-10",
     "headline": "OpenAI、ゲーム開発の効率化へ最新AIモデル Voyager 提供開始",
     "lead": "OpenAI は GPT-Ada モデルにより、3D ワールド生成やキャラクターアニメーション作成を数時間で実現し、ゲーム開発パイプラインを劇的に短縮。",
