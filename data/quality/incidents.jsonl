@@ -420,3 +420,4 @@
 {"ts":"2026-12-27T09:00:19.464Z","type":"candidates","total":341,"pool":140,"skippedWeak":4,"skippedIrrelevant":7,"enriched":0}
 {"ts":"2026-12-27T09:18:26Z","type":"judge_absent","cause":"verdict_unusable","stage":"guard","exit":0}
 {"ts":"2026-12-27T09:18:26.748Z","type":"judge_absent","cause":"verdict_unusable","stage":"ingest","reason":"不正な JSON です: Expected ',' or '}' after property value in JSON at position 2479 (line 48 column 91)","kept":"data/quality/_review-failed-20261227T091826Z.json"}
+{"ts":"2026-12-27T21:00:15.123Z","type":"candidates","total":341,"pool":140,"skippedWeak":6,"skippedIrrelevant":7,"enriched":0}
