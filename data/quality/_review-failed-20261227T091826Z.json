@@ -1,0 +1,190 @@
+[
+  {
+    "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+    "headline": "履歴書の「隠し文字」で AI 採用システムを騙す：19万6千件調査で明らかに",
+    "verdict": "pass",
+    "scores": { "faithfulness": 5, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "主要数値（196,682件・2030件・約1%）、大学名（UNC チャペルヒル・デューク・UC バークレー）、USENIX Security Symposium 2026 いずれも出典と一致。事実忠実性は高い。",
+    "suggestions": ["手口の3分類（白色テキスト・小フォント・求人要件の丸写し）を本文に含めるとより具体的になる"],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "headline": "IBM の Granite Switch、エンタープライズ AI の「アダプター方式」が実用段階へ",
+    "verdict": "pass",
+    "scores": { "faithfulness": 5, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "ベンチマーク（30B→67.6点・8B→64.4点）、AskIBM の中央値処理時間（3.65秒）、フロンティアモデル（8.5秒）との比較（2倍以上）、3アダプター構成いずれも出典と一致。",
+    "suggestions": ["アダプター名（クイックアクション検出・ルーティング決定・ガードレール）を具体的に挙げるとより正確になる"],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://huggingface.co/blog/smolswarm",
+    "headline": "小型 AI 4 体が大型 16 体に匹敵：「自己蒸留」で協調学習を高速化",
+    "verdict": "pass",
+    "scores": { "faithfulness": 4, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "4体 vs 16体の成果対等という主要事実は確認済み。トークン削減率「1/5」は出典値（4.8倍削減）の近似値（1/4.76≈1/5）であり、許容範囲内。",
+    "suggestions": ["出典の正確値は約4.8倍削減（75,600 vs 360,000トークン）。見出しの「1/5」は近似表現として問題ないが、本文では「約5分の1（4.8倍削減）」と補足するとより正確"],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+    "headline": "日立が語る「フィジカルAI」の20兆円市場：暗黙知の継承がカギ",
+    "verdict": "pass",
+    "scores": { "faithfulness": 4, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "20兆円市場・2030年・阿部副社長のインタビューという主要事実は出典と一致。ジェンスン・フアンが日立を高く評価した点も確認済み。",
+    "suggestions": ["阿部副社長のフルネーム（阿部淳）は出典に記載あり。本文に追加すると正確性が上がる"],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+    "headline": "スーダン東部ガラバット町から5000人が一日で避難：軍とRSFの紛争激化",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 4, "neutrality": 4, "headline": 3, "originality": 4, "japanese": 4 },
+    "overall": 3,
+    "critique": "累計避難者数（5,750人・12月5日以降）は出典と一致。ただし1日の避難者数は出典では「推定4,975人」であり、本文の「5,000人以上」は"以上"の部分が技術的に不正確（4,975 < 5,000）。また出典は「金曜日（12月25日）」に発生とあるが本文は「12月27日」（記事公開日）としており日付が異なる。",
+    "suggestions": [
+      "1日の避難者数は「約5,000人」が正確（出典: 推定4,975人）。「5,000人以上」は「以上」が不正確",
+      "事象の発生日は金曜日（12月25日）。「12月27日」は記事の公開日であり、本文の日付記述を修正すること"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+    "headline": "富士通社長が語る「フィジカルAI」：日本の勝ち筋は産業特化にあり",
+    "verdict": "pass",
+    "scores": { "faithfulness": 4, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "World Model技術・NVIDIAプラットフォーム活用・産業特化AI戦略いずれも出典で確認。富士通の経営トップとして時田隆仁社長（会長兼CEO）への言及は本文で省略されているが誤りではない。",
+    "suggestions": ["時田隆仁社長のフルネームが出典に記載されており、本文に加えると読者の信頼性が高まる"],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "headline": "AI 評価エコシステムの不均衡：アクセス権が西側に集中",
+    "verdict": "pass",
+    "scores": { "faithfulness": 5, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "72組織・31組織・25組織（81%）が米英拠点・商用企業28社中2社のみ両方公開・5アカデミック機関全て公開という主要数値がすべて出典と一致。事実忠実性が高い。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "headline": "Hugging Face がメモシリーズ開始：オープンソース AI の政策提言",
+    "verdict": "pass",
+    "scores": { "faithfulness": 4, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 4,
+    "critique": "第一弾テーマがセキュリティであること、オープン/クローズドモデル双方のリスク比較、2026年のサイバーセキュリティ事件を踏まえた提言という骨子は出典と一致する。",
+    "suggestions": ["出典によれば2026年7月にHugging Face-OpenAI間のサイバー事件が起きており、それが本メモの背景にある。背景を示すと論評の厚みが増す"],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+    "headline": "英国でレコード売上が10%増：ビニール革命が2世紀目へ",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 4, "neutrality": 4, "headline": 3, "originality": 3, "japanese": 4 },
+    "overall": 3,
+    "critique": "約830万枚・ほぼ20年の連続増加・1980年代以来CD超えという主要事実はRSSサマリーと一致。ただしGuardianはbot拒否のため本文未取得であり、2億5千万ポンドの数値と「BPI・ERA集計」の記述は出典本文で未確認。",
+    "suggestions": [
+      "2億5千万ポンドの数値は出典本文が取得できず確認できていない。出典本文で確認のこと",
+      "見出し「2世紀目へ」は連続増加が「ほぼ20年」（約2十年）であることを指すと思われるが、やや誇張気味。「約20年目の成長」等がより正確"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball",
+    "headline": "ラスベガス NBA 拡張フランチャイズ決定：4大リーグが揃う",
+    "verdict": "veto",
+    "scores": { "faithfulness": 2, "structure": 3, "neutrality": 4, "headline": 2, "originality": 3, "japanese": 3 },
+    "overall": 2,
+    "critique": "出典によればMLBアスレティクスのボールパーク開場は2028年であり、2026年現在ラスベガスにはMLBチームはない。しかし本文「北米4大プロスポーツリーグ（NHL、NFL、MLB、WNBA）すべての本拠地を持つ都市となった」はMLBが既に拠点を置いているかのように記述しており出典と矛盾する。また同一文内で「来年（2027年相当）MLBが開場予定（2028年）」と記述が自己矛盾している。さらに伝統的な「北米4大リーグ（Big Four）」はNFL/MLB/NBA/NHLであり、WNBAは含まれない。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "出典（AlJazeera）によればMLBアスレティクスのボールパーク開場は2028年（現在未開設）。2026年時点でラスベガスに拠点があるのはNHL（2017〜）・NFL（2020〜）・WNBA（2018〜）の3リーグのみ。NBA（今回発表）が4番目となる。MLB開場後の2028年以降に主要5リーグすべてが揃う。北米の伝統的「Big Four（4大リーグ）」はNFL/MLB/NBA/NHLであり、WNBAは含まれない。「来年」と「（2028年）」の矛盾（2026年の来年=2027）も修正が必要。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
+    "headline": "ブラジルがクリスマス猛暑で記録更新：サンパウロで最高36.6℃",
+    "verdict": "pass",
+    "scores": { "faithfulness": 5, "structure": 4, "neutrality": 4, "headline": 4, "originality": 4, "japanese": 4 },
+    "overall": 5,
+    "critique": "リオ36.7℃・サンパウロ36.6℃・83年の統計開始以来の最高記録・4,086人搬送・平年比31%増・エルニーニョの関与いずれも出典と完全一致。事実忠実性が非常に高い。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+    "headline": "電通、社内問い合わせを Teams に一本化：約3000件/月を AI が一次対応",
+    "verdict": "pass",
+    "scores": { "faithfulness": 4, "structure": 4, "neutrality": 4, "headline": 4, "originality": 3, "japanese": 4 },
+    "overall": 4,
+    "critique": "月約3,000件・Microsoft Teams・PKSHA AI バックオフィスという主要事実は出典と一致。全社ユーザー数は出典「約2万2,600人」に対し本文「約2万2千人」とやや切り下げて記述している。",
+    "suggestions": [
+      "出典の全社ユーザー数は「約2万2,600人」。「約2万2千人」は切り下げになるため「約2万2,600人」が正確",
+      "対象部門について出典では「経営・事務・法務・総務」と記載（ITmedia）。本文の「IT・経理」はRSSサマリーの表記に従っており、記事本文と微差あり"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+    "headline": "米国大使、キューバ体制を「不安定」と指摘：軍事活動の高まりが注視される",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 3, "neutrality": 4, "headline": 4, "originality": 3, "japanese": 4 },
+    "overall": 3,
+    "critique": "BBCはbot拒否のため出典本文は未取得。ただしRSSサマリーが「国連大使マイク・ワルツがキューバ体制への発言を行い、米国の軍事行動検討の憶測が高まっている」という骨子を確認。本文の核心はサマリーと整合するが、「前例ないレベルの圧力」等の具体的記述はサマリーでは未確認。",
+    "suggestions": ["本文中の「前例ないレベルの圧力」「地政学的な不安定性がカリブ地域全体に波及」等の記述は出典本文が未取得のため確認できていない。事実は出典に戻って確認すること"],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o",
+    "headline": "Harry Potter HBO シリーズが270万人視聴：クリスマス配信で大反応",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 3, "neutrality": 4, "headline": 3, "originality": 3, "japanese": 4 },
+    "overall": 3,
+    "critique": "BBCはbot拒否のため出典本文は未取得。RSSサマリーは英国王のクリスマスメッセージが「フォーカル・ポイント」として少なくとも500万人に視聴されたと報じており、本文の500万人記述と一致。しかしHarry Potterの270万人視聴という見出しの主要数値はRSSサマリーに記載がなく未確認。",
+    "suggestions": [
+      "RSSサマリーでは英国王のクリスマスメッセージが記事の焦点。Harry Potter 270万人の数値は出典本文が取得できず未確認のため、本文では出典への言及を明確にすること",
+      "見出しがHarry Potterを主役にしているが、出典記事は王のメッセージを「focal point」としており、強調の重みが異なる可能性がある"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+    "headline": "キオクシア、AI 需要で急成長：東芝メモリが2026年の注目企業へ",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 3, "neutrality": 4, "headline": 4, "originality": 3, "japanese": 4 },
+    "overall": 3,
+    "critique": "RSSサマリーは「東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長」という骨子を確認。ただしITmedia本文は未取得であり、DRAM/NANDフラッシュの供給不足・価格高騰等の具体的記述は出典本文で未確認。全体的に一般的なAIメモリ市場の動向に沿っており、大きな事実誤りは見当たらない。",
+    "suggestions": ["記事が具体的な財務数値や株価等に踏み込む場合は出典本文での確認が望ましい"],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+    "headline": "イスラエルでプロ・ネタニヤフデモが警察と衝突：複数名が負傷",
+    "verdict": "pass",
+    "scores": { "faithfulness": 3, "structure": 3, "neutrality": 4, "headline": 3, "originality": 3, "japanese": 4 },
+    "overall": 3,
+    "critique": "BBCはbot拒否のため出典本文は未取得。RSSサマリーが「暴徒化した抗議者がバリケードを突破し、テルアビブの主要幹線道路に進出。警察はスタングレネードで対応」と確認。これらは本文と整合するが、「複数の負傷者」の記述はサマリーでは確認できない。",
+    "suggestions": [
+      "「複数の負傷者」の記述はRSSサマリーでは確認できず、出典本文が取得できていないため根拠が不明確",
+      "デモの性質について：「プロ・ネタニヤフ（首相支持派）」がバリケードを突破したというのは稀なケース。RSSサマリーの記述と照合して確認すること"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+    "headline": "フィンランドがロシアの領空侵犯を非難：防空識別圏での不測事態相次ぐ",
+    "verdict": "veto",
+    "scores": { "faithfulness": 1, "structure": 3, "neutrality": 4, "headline": 3, "originality": 2, "japanese": 4 },
+    "overall": 1,
+    "critique": "このリンク（cmn44xd9ndxzo）は下書き13（キューバ）と同一のBBC記事URLを参照しており、RSSサマリーも「国連大使マイク・ワルツのキューバへの発言」について報じている。フィンランドのロシア領空侵犯とは無関係の出典が使われており、本文全体の事実を出典から辿ることができない。また本文中「フィンランドは2024年にNATO加盟を果たし」とあるが、フィンランドのNATO加盟は2023年4月4日であり日付が1年ずれている。記事間のリンク取り違えと考えられる。",
+    "suggestions": [],
+    "fixable": false,
+    "sourceFetched": false
+  }
+]

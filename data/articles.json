@@ -1,5 +1,366 @@
 [
   {
+    "slug": "20261227-25",
+    "headline": "履歴書の「隠し文字」で AI 採用システムを騙す：19万6千件調査で明らかに",
+    "lead": "米国の大学研究チームが、採用試験で AI のみに見える隠し文字を使う手口を19万6千件の履歴書から検出。",
+    "body_markdown": "米ノースカロライナ大学、デューク大学、UC バークレーなどの研究者らが、セキュリティ会議「USENIX Security Symposium 2026」で発表した論文によると、AI を騙す隠し文字入りの履歴書が就活現場で現実に蔓延している。研究チームは19万6682件の履歴書を機械学習で分析した結果、約1%にあたる2030件から採用担当者には見えないが AI 審査システムには認識される隠し文字を検出した。\n\n手口は多様で、文字を背景と同じ白色にしたり、極端に小さなフォントを使ったりする方法が主流。隠された内容は、スキルキーワードの見えない羅列がもっとも多く、次いで虚偽の職歴や求人要件の丸写しが確認されている。これらは「プロンプトインジェクション攻撃」の一種で、AI モデルに入力されるテキストを改ざんして本来の判定を歪める技法だ。\n\nこの研究は、採用 AI システムが一般的に考えられているより脆弱であることを示唆している。同時に、採用試験の公正性を確保するため、テキストベース入力のみに依存するのではなく、多層的な検証やヒューマンレビューの重要性が改めて浮き彫りになった。",
+    "tags": [
+      "AI セキュリティ",
+      "採用試験",
+      "プロンプトインジェクション",
+      "就活"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+    "importance": 5,
+    "image_query": "resume job application screening",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1653038417332-6db0ff9d4bfb?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyfHxyZXN1bWUlMjBqb2IlMjBhcHBsaWNhdGlvbiUyMHNjcmVlbmluZ3xlbnwxfDB8fHwxNzk4MzYzMTA3fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Markus Winkler",
+      "profileUrl": "https://unsplash.com/@markuswinkler?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a typewriter with a job application printed on it",
+      "description": "Job Application"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:27.855Z",
+    "publishedAt": "2026-12-27T03:00:00.000Z"
+  },
+  {
+    "slug": "20261227-26",
+    "headline": "IBM の Granite Switch、エンタープライズ AI の「アダプター方式」が実用段階へ",
+    "lead": "IBM が Granite Switch 4.1.2 を発表。モデルの再学習なしに特定能力を後付けできるアダプター技術で、推論を高速化。",
+    "body_markdown": "IBM が Granite Switch 4.1.2 を発表した。同技術は、AI モデルの基盤は固定したまま、アダプターと呼ぶ小型な「拡張モジュール」を追加することで、推論スピードと精度を両立させる設計だ。再学習が不要なため、企業が独自データで専門能力をカスタマイズできる利点がある。\n\n新版では Decision アダプターの性能が大幅に改善され、判断精度のベンチマークで 30B モデルは67.6点、8B モデルは64.4点を記録した。さらに「AskIBM」という実装例では、3つのアダプターをすべて使用した全処理が中央値で3.65秒で完結。これは一般的なフロンティアモデル（8.5秒）の約2倍以上の速度だ。\n\nアダプターには、問い合わせの意図を明確にするクエリ精緻化機能、幻覚（根拠のない生成）を検知する機能などが組み込まれており、あらゆるモデルと組み合わせられる。エンタープライズ向けの迅速で正確なルーティング判定が必要な場面で、スケーラビリティと効率を両立する道筋を示している。",
+    "tags": [
+      "AI モデル",
+      "エンタープライズAI",
+      "効率化"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "importance": 4,
+    "image_query": "machine learning model training",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:28.395Z",
+    "publishedAt": "2026-12-17T17:52:43.000Z"
+  },
+  {
+    "slug": "20261227-27",
+    "headline": "小型 AI 4 体が大型 16 体に匹敵：「自己蒸留」で協調学習を高速化",
+    "lead": "Hugging Face が SmolSwarm を公開。複数の小型 AI が協力して学習する手法で、トークン消費を1/5に削減。",
+    "body_markdown": "Hugging Face が SmolSwarm という学習手法を発表した。複数の AI エージェントが集団（swarm）として協力し、自己蒸留（self-distillation）という技法を使って協調行動を学ぶアプローチだ。\n\n核心は、AI 自身が「正解の協力事例」を生成してそれを学習データとする点だ。つまり AI が実際に複数エージェントで問題を解き、その過程を記録し、その記録から協力パターンを学び直す。結果、わずか4体の訓練済みエージェントが、訓練を受けていない16体のエージェントと同等の成果を達成しながら、必要なトークン（言語モデルが処理する単位）は1/5に削減される。\n\nこれまで複数 AI の推論力を高めるには「より多くのエージェントを用意する」か「1体の思考時間を延ばす」という手段しかなかった。SmolSwarm は「協力を学ぶ」ことで、同じ計算資源でより高い解答精度を引き出す。推論スケーリングのコスト構造が大きく変わる可能性を示唆している。",
+    "tags": [
+      "AI 協調",
+      "効率化",
+      "マルチエージェント"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/smolswarm",
+    "importance": 4,
+    "image_query": "AI agents collaboration teamwork",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/smolswarm",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:28.647Z",
+    "publishedAt": "2026-12-17T00:00:00.000Z"
+  },
+  {
+    "slug": "20261227-28",
+    "headline": "日立が語る「フィジカルAI」の20兆円市場：暗黙知の継承がカギ",
+    "lead": "日立・阿部副社長が、2030年までに20兆円規模に成長するフィジカルAI市場における同社の強みを語った。",
+    "body_markdown": "日立製作所の阿部副社長へのインタビューで、同社が推進する「フィジカルAI」ビジョンが明らかになった。フィジカルAI とは、センサーやエネルギー変換装置といった物理的資産と AI を組み合わせる技術領域で、2030年までに20兆円規模の市場に成長すると予測されている。\n\n日立の強みは IT 企業にはない「OT（Operational Technology）とフィジカル資産」を並行保有する点だ。阿部副社長は「単なる IT 企業と異なり、センサーから制御、物理動作までを統合できる」と語り、単にソフトウェアを売るのではなく、顧客の現場全体をシステムとして改革する立場を強調した。\n\nもう一つの焦点が「暗黙知の継承」だ。熟練技術者が言語化されない知識・経験を持つ日本の産業現場で、AI を使ってその知識を後進へ引き継ぎ、生産性損失を防ぐ戦略である。NVIDIA CEO ジェンスン・フアンもこの暗黙知の重要性に気づいており、両社の協業を通じて、産業用 IoT と AI が相乗効果を生み出す構図が見えてきている。",
+    "tags": [
+      "フィジカルAI",
+      "日立",
+      "産業AI"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+    "importance": 4,
+    "image_query": "factory automation robots industrial",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1717386255767-52643970d483?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw1fHxmYWN0b3J5JTIwYXV0b21hdGlvbiUyMHJvYm90cyUyMGluZHVzdHJpYWx8ZW58MXwwfHx8MTc5ODM2MzEwOXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Homa Appliances",
+      "profileUrl": "https://unsplash.com/@homaappliances?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a factory with a lot of machines in it",
+      "description": "Industrial production line of a refrigerator manufacturing plant Translation: \"WARNING Danger! Prohibit reach into\""
+    },
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:29.215Z",
+    "publishedAt": "2026-12-26T23:00:00.000Z"
+  },
+  {
+    "slug": "20261227-29",
+    "headline": "スーダン東部ガラバット町から5000人が一日で避難：軍とRSFの紛争激化",
+    "lead": "スーダン軍と民兵組織 RSF の戦闘が東部ガラバット周辺で拡大。国連が1日5000人の避難を確認。",
+    "body_markdown": "スーダン軍と反政府勢力「準国家軍事力（RSF）」の武力紛争が、同国東部のガラバット町付近で激化している。ガラバット はスーダン東部ガダルフ州の境界地域で、隣国エチオピアとの国境に近い。国際移住機関（IOM）の報告によれば、12月27日だけで5000人以上の市民がガラバットから脱出。12月初旬以降の累計避難者は5750人超に達した。\n\nスーダンの政府側はエチオピアが RSF に武器や兵員を供給していると非難し、地域紛争のエスカレーション要因だと主張している。一方エチオピアは関与を否定し、停戦を呼びかけている。ガラバット周辺での戦闘は、スーダンの内戦が従来の活動地から北東へ拡大し、国境地域まで影響を及ぼしていることを示す。地域の安定と人道的危機の深刻化を招く懸念が強まっている。",
+    "tags": [
+      "スーダン",
+      "内戦",
+      "避難",
+      "人道危機"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+    "importance": 4,
+    "image_query": "refugee camp displaced people conflict",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1594841343391-97ac1b9a950e?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyfHxyZWZ1Z2VlJTIwY2FtcCUyMGRpc3BsYWNlZCUyMHBlb3BsZSUyMGNvbmZsaWN0fGVufDF8MHx8fDE3OTgzNjMxMDl8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Julie Ricard",
+      "profileUrl": "https://unsplash.com/@jricard?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "people walking on street during daytime",
+      "description": "Syrian refugee camp in the outskirts of Athens. Over 6.6 million Syrians were forced to flee their home since 2011. Many are still stranded in refugee camps in Turkey and Greece, waiting (and hoping) to be granted asylum in European countries or beyond. According to the United Nations Universal Declaration of Human Rights of 1948, \"everyone has the right to seek and to enjoy in other countries asylum from persecution\". In practice, despite the existence of well-founded fear of persecution, many host countries are not upholding the basic right of asylum."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:29.831Z",
+    "publishedAt": "2026-12-27T08:23:42.000Z"
+  },
+  {
+    "slug": "20261227-30",
+    "headline": "富士通社長が語る「フィジカルAI」：日本の勝ち筋は産業特化にあり",
+    "lead": "富士通が産業・社会向けに特化した AI 開発で、欧米の汎用 LLM との差別化を図る方針を表明した。",
+    "body_markdown": "富士通の経営トップが、同社が2026年に注力する「フィジカルAI」戦略を語った。フィジカルAI とは、物理環境の複雑さをリアルタイムで認識し自律的に行動するロボット技術で、単なるシミュレーションを超えた現実への適応が必須である。\n\nなぜ日本が勝ち得るのか。既存の大規模言語モデル（LLM）は OpenAI や Google が開発済みで後発での追従は困難だ。一方、カスタマイズ可能な産業・社会特化 AI は、各セクターの顧客ニーズに深く根ざしており、汎用モデルのファインチューニングでは対応しきれない領域がある。富士通はこの隙間を攻める戦略だ。\n\n技術基盤として NVIDIA のプラットフォームを活用し、ロボット制御における人との最適相互作用を実現する「World Model」技術を開発中。この「脳」に相当する機能によって、現実の複雑な環境でも予測と判断ができるようになる。産業現場の自動化と効率化が次の一大テーマとなる中、汎用と産業特化の二層戦略が浮き彫りになっている。",
+    "tags": [
+      "フィジカルAI",
+      "富士通",
+      "産業用ロボット"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+    "importance": 4,
+    "image_query": "robot arm factory manufacturing",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1635186646209-962eddb4d094?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw3fHxyb2JvdCUyMGFybSUyMGZhY3RvcnklMjBtYW51ZmFjdHVyaW5nfGVufDF8MHx8fDE3OTgzNjMxMTB8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Maria Teneva",
+      "profileUrl": "https://unsplash.com/@miteneva?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a robot that is sitting on a table"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:30.396Z",
+    "publishedAt": "2026-12-26T23:00:00.000Z"
+  },
+  {
+    "slug": "20261227-31",
+    "headline": "AI 評価エコシステムの不均衡：アクセス権が西側に集中",
+    "lead": "AI 安全性を検証する72の第三者評価機関を分析。企業・地域で情報アクセスに大きな格差。",
+    "body_markdown": "Hugging Face の分析によると、世界的に AI モデルの安全性・セキュリティを事前事後で検証する組織（AI 評価エコシステム）が存在するが、その構造に著しい不均衡がある。\n\n調査対象は第三者評価を行う72組織。うち31組織が企業から本リリース前のアクセスや組み込みアクセス（埋め込み調査）を得ているが、うち25組織（81%）が米国または英国に本部を置いている。消費者保護や地域固有の課題を専門とする評価者は、ほぼアクセスを得られない状況が明らかになった。\n\nさらに透明性の側面でも問題が浮上した。28の商用企業のうち、ベンチマークと評価ツール両方を公開しているのはわずか2社。対照的に、5つのアカデミック機関は全て公開している。つまり、モデルへのアクセス権と研究成果の公開性が逆相関しており、独立した検証を妨げている。AI の安全性判定が一部の特権的機関に集中する危険性が指摘された。",
+    "tags": [
+      "AI 安全性",
+      "評価",
+      "透明性"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "importance": 3,
+    "image_query": "data analysis research evaluation",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:30.398Z",
+    "publishedAt": "2026-12-17T00:00:00.000Z"
+  },
+  {
+    "slug": "20261227-32",
+    "headline": "Hugging Face がメモシリーズ開始：オープンソース AI の政策提言",
+    "lead": "オープンソース AI コミュニティの声を政策決定層へ届けるメモシリーズが始動。初回は AI セキュリティ。",
+    "body_markdown": "Hugging Face が「Hugging Face Memo Series」の公開を開始した。これは、オープンソース AI 開発者の視点が政策立案の場で不足していることに対応する試みだ。シリーズは簡潔な説明、オープンソース関連の知見、そして政策提言を含んでいる。\n\n記念すべき第一弾は「セキュリティ」がテーマ。オープンと閉鎖型の AI モデルがもたらすセキュリティリスクを両面から分析し、両者が「比較可能なリスクと利益を持つ」と主張している。ただしオープンシステムには、防御的能力（セキュリティツールの民主化）とコミュニティ全体の回復力向上という独自の利点があると指摘している。\n\n提言は2026年の複数のサイバーセキュリティ事件を踏まえており、防御 AI ツールへのアクセス民主化、透明性のある安全研究への資金配分、事件対応の開示枠組みの明確化などを求めている。ポリシーメーカーがしばしばクローズドな企業視点のみに依拠する中、オープンコミュニティの集合知を制度化する動きが注目される。",
+    "tags": [
+      "AI ポリシー",
+      "セキュリティ",
+      "オープンソース"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "importance": 3,
+    "image_query": "document policy report memo",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:30.403Z",
+    "publishedAt": "2026-12-16T12:20:44.000Z"
+  },
+  {
+    "slug": "20261227-33",
+    "headline": "英国でレコード売上が10%増：ビニール革命が2世紀目へ",
+    "lead": "英国のビニールレコード売上が10%増見込み。CD を上回るのは80年代以来、ほぼ2十年の成長が続く。",
+    "body_markdown": "英国のレコード市場で歴史的な局面が訪れようとしている。2026年のビニール売上は前年比で最大10%増加し、約830万枚に達する見込みで、推定2億5千万ポンド以上の売上規模になると業界団体 BPI と ERA の集計に基づくイメージングが示している。\n\nこの成長は、1950年代中頃に正式記録が始まって以来、ほぼ2十年間の連続増加に相当する。ビニールレコードはデジタル音楽時代には完全に消滅すると思われていたが、2000年代から回復し、今や CD を上回る売上規模へ復権しようとしている。最後にビニールが CD を抜いた時代は1980年代だ。\n\n背景には、アナログメディアの音質と所有感、ジャケットアートの審美的価値、ストリーミング疲れによる回帰など複数要因がある。このトレンドは単なる懐古ではなく、音楽リテンションの形態が多元化する時代の象徴でもある。",
+    "tags": [
+      "音楽産業",
+      "ビニール",
+      "物理メディア"
+    ],
+    "section": "ビジネス",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+    "importance": 3,
+    "image_query": "vinyl record album music",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:30.406Z",
+    "publishedAt": "2026-12-27T08:00:45.000Z"
+  },
+  {
+    "slug": "20261227-34",
+    "headline": "ラスベガス NBA 拡張フランチャイズ決定：4大リーグが揃う",
+    "lead": "NBA がラスベガスに31番目のチームを設立。130億ドルで、2029年開幕予定。",
+    "body_markdown": "北米バスケットボール協会（NBA）は、ラスベガスへの拡張フランチャイズを正式決定した。フランチャイズ価格は130億ドルで、2029-30シーズンの開幕を目指している。これにより NBA は31チームとなる。\n\n2002年のシャーロット・ボブキャッツ（現ホーネッツ）以来、24年ぶりの NBA リーグ拡張だ。ラスベガスはこれにより、北米4大プロスポーツリーグ（NHL、NFL、MLB、WNBA）すべての本拠地を持つ都市となった。既に NHL のゴールデンナイツ（2017年）、NFL のレイダース（2020年）、WNBA のエース（2018年）があり、来年 MLB のアスレティクスが開場予定（2028年）である。\n\nオーナーシップはウォルマート相続人ナンシー・ウォルトン・ローリーと夫のビルが率いるグループが取得。チーム名はまだ未定だが、ラスベガスはスポーツエンターテインメント都市として急速な変貌を遂げている。",
+    "tags": [
+      "NBA",
+      "スポーツ",
+      "ラスベガス"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball",
+    "importance": 3,
+    "image_query": "basketball arena sports stadium",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:30.409Z",
+    "publishedAt": "2026-12-27T08:54:58.000Z"
+  },
+  {
+    "slug": "20261227-35",
+    "headline": "ブラジルがクリスマス猛暑で記録更新：サンパウロで最高36.6℃",
+    "lead": "ブラジル各地でクリスマスの気温が記録を更新。リオで医療搬送が31%増。",
+    "body_markdown": "クリスマスの2026年12月25日、ブラジルは異常な熱波に襲われた。リオデジャネイロで36.7℃、サンパウロで36.6℃を記録し、特にサンパウロはクリスマスの気温で83年の統計開始以来の最高記録を更新した。\n\nリオ、サンパウロ、ベロホリゾンテ、クイアバなど主要都市が熱波警報を発令。リオだけでも熱中症関連で4086人が医療機関に搬送され、平年比31%上回った。保健当局は冷却ステーション（クーリングセンター）を設営し、市民に日中外出を避けるよう呼びかけた。\n\n気象学者らは、太平洋で発達しつつある「エルニーニョ現象」がこの異常高温の一因だと指摘している。ラテンアメリカの熱波イベントは2026年を通じて頻繁に報告されており、気候変動との関連性が懸念される。",
+    "tags": [
+      "気候",
+      "熱波",
+      "ブラジル"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
+    "importance": 3,
+    "image_query": "heat wave summer hot weather",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:30.411Z",
+    "publishedAt": "2026-12-26T21:10:01.000Z"
+  },
+  {
+    "slug": "20261227-36",
+    "headline": "電通、社内問い合わせを Teams に一本化：約3000件/月を AI が一次対応",
+    "lead": "電通がマイクロソフト Teams で問い合わせ窓口を統合し、AI が初期対応。複数部門の効率化を実現。",
+    "body_markdown": "日本の大手広告会社・電通が、社内のヘルプデスク機能を Microsoft Teams へ一本化し、AI を使った初期対応を本格導入した。きっかけは、IT サービスデスク だけで月約3000件の問い合わせが発生しており、既存ツールのライセンス費用と有人対応の人件費が増加していたことだ。\n\nこれまでは IT、経理、法務、総務など各部門が別々の窓口を運用していた。電通は「PKSHA AI バックオフィス」という自動応答ソリューションを導入し、Teams を統一プラットフォームにすることで、全社約2万2千人のユーザーをサポート体制に統合した。AI が FAQ マッチングで対応できる案件を自動処理し、解決できない複雑な案件のみ専門家へ案件が進む仕組みだ。\n\nこれにより対応時間の短縮、ユーザー満足度の向上、並びに有人コスト削減が期待されている。企業内の「暗黙知」が多くの組織で課題となる中、AI による 24 時間対応と自動エスカレーション機能が、管理部門の生産性向上へのモデルケースになりつつある。",
+    "tags": [
+      "AI 導入",
+      "デジタル変革",
+      "効率化"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+    "importance": 3,
+    "image_query": "office workplace chat communication",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:30.414Z",
+    "publishedAt": "2026-12-26T23:00:00.000Z"
+  },
+  {
+    "slug": "20261227-37",
+    "headline": "米国大使、キューバ体制を「不安定」と指摘：軍事活動の高まりが注視される",
+    "lead": "米国の国連大使マイク・ワルツがキューバ体制は「不安定」と発言。米軍事行動の可能性が浮上。",
+    "body_markdown": "米国の国連大使マイク・ワルツが、カリブ海の隣国キューバの体制は「不安定（shaky）」な状態にあると述べた。この発言は、米国がキューバに対する軍事行動を検討しているのではないかという推測を招いている。\n\nワルツ大使の コメント は、キューバ周辺での米国側の軍事活動の増加と軌を一にしている。キューバ体制側も、米国の圧力が前例ないレベルに達していることを認識し、周辺国との関係調整に迫られている。\n\n米キューバ関係は過去数十年、敵対状態が続いてきたが、ここへきて軍事的な緊張が可視化され始めた。大使の発言は単なる修辞ではなく、米国の対キューバ政策が新たな段階に入った可能性を示唆している。地政学的な不安定性がカリブ地域全体に波及する可能性も指摘されている。",
+    "tags": [
+      "キューバ",
+      "米国",
+      "地政学"
+    ],
+    "section": "国際・地政学",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+    "importance": 3,
+    "image_query": "military ship political tension",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:30.415Z",
+    "publishedAt": "2026-12-27T08:33:11.000Z"
+  },
+  {
+    "slug": "20261227-38",
+    "headline": "Harry Potter HBO シリーズが270万人視聴：クリスマス配信で大反応",
+    "lead": "HBO の新作 Harry Potter シリーズがクリスマスに放映され、英国で270万人が視聴。",
+    "body_markdown": "ワーナー・ブラザース傘下の HBO が配信した新作『Harry Potter』シリーズが、クリスマス当日の配信で大きな反応を呼んだ。英国での初放映で270万人の視聴者を集め、同日のテレビ業界内でも注目の数字となった。\n\n従来、クリスマスは地上波テレビが最大視聴者数を獲得する時間帯だが、このシリーズの登場によってその構図が変わりつつある。同日には英国国王のクリスマスメッセージも放映され、少なくとも500万人が複数チャネルを通じて視聴した。\n\nこの新作は『ハリー・ポッターと賢者の石』を映像化し、各シーズンで原作の一冊を一季に充てるという「書籍に忠実な適応」を標榜している。配信とテレビ放映の併行による多元配信戦略が、今年のクリスマスコンテンツ市場で顕著なトレンドになっている。",
+    "tags": [
+      "テレビ",
+      "エンタメ",
+      "配信"
+    ],
+    "section": "カルチャー",
+    "source": "BBC Arts",
+    "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o",
+    "importance": 3,
+    "image_query": "television movie streaming fantasy",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:30.416Z",
+    "publishedAt": "2026-12-26T16:34:51.000Z"
+  },
+  {
+    "slug": "20261227-39",
+    "headline": "キオクシア、AI 需要で急成長：東芝メモリが2026年の注目企業へ",
+    "lead": "旧東芝メモリのキオクシアが AI ブーム で躍進。メモリ不足と高騰の恩恵を受け、業界リーダーに。",
+    "body_markdown": "日本の半導体大手キオクシアが2026年、メディア・投資家から大きな注目を集めた。同社の起源は東芝の半導体メモリ事業で、長年の経営課題の中で分社化され、現在は独立企業として存在する。\n\n2026年の躍進の背景は、AI 大型言語モデルの学習と推論に必要な DRAM・NAND フラッシュメモリへの爆発的需要だ。生成 AI ブームに伴うデータセンターの急速な拡張で、メモリ製造業者全体に増産圧力がかかった。その結果、メモリの供給が不足し、価格が大幅に上昇した。キオクシアはこのメモリ不足局面で安定供給能力を示し、顧客からの引き合いが殺到した。\n\nかつての経営危機から、AI 時代の勝ち組へと転換したキオクシアの成功は、産業トレンド の急速な変化と、タイミング次第で企業の運命が劇的に変わることを象徴している。今後も AI インフラ需要の持続性が企業業績の最大変数になるとみられている。",
+    "tags": [
+      "半導体",
+      "メモリ",
+      "AI 需要"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+    "importance": 3,
+    "image_query": "computer chip circuit board semiconductor",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:30.417Z",
+    "publishedAt": "2026-12-26T23:00:00.000Z"
+  },
+  {
+    "slug": "20261227-40",
+    "headline": "イスラエルでプロ・ネタニヤフデモが警察と衝突：複数名が負傷",
+    "lead": "テルアビブでネタニヤフ首相支持派のデモが暴力化。警察が放水と音響爆弾で対応。",
+    "body_markdown": "イスラエルのテルアビブで、ネタニヤフ首相支持派による大規模デモが警察との衝突に至った。複数の負傷者が報告されている。\n\nデモ隊は主要道路のバリケードを突破し、市街地へ進出。警察は放水砲と音響爆弾（スタン グレネード）で対抗し、群衆制御を試みた。この衝突は、イスラエル国内政治の分裂がより可視的になっていることを示す。\n\nネタニヤフ首相をめぐっては、司法問題と政治姿勢について国内で根深い対立がある。デモとその警察対応は、社会的亀裂の深さを物語っており、今後の政治的安定性が問われている。",
+    "tags": [
+      "イスラエル",
+      "デモ",
+      "政治"
+    ],
+    "section": "国際・地政学",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+    "importance": 3,
+    "image_query": "protest demonstration police riot",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-27T09:18:30.418Z",
+    "publishedAt": "2026-12-27T07:45:52.000Z"
+  },
+  {
     "slug": "20261227-01",
     "headline": "ナイジェリア クリスマス ギフト配布で群衆事故、21人死亡",
     "lead": "クリスマスの食糧・ギフト配布イベント中に群衆事故が発生、北部バウチ州で少なくとも21人が亡くなった。",
