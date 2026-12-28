@@ -1,0 +1,385 @@
+[
+  {
+    "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+    "headline": "トランプ大統領がキューバの軍事施設に精密攻撃",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "CNBC出典はbot拒否で本文取得不能。CNBCサマリー・NHK（sources[]）・Al Jazeeraで「ハバナ港の軍事施設と海軍造船所を破壊」「攻撃完全成功」「攻撃用ドローン施設が標的」という主要事実は整合するが、F-35戦闘機の使用および「CSIS研究者による約300のロシア製ドローン発言」は入手できたどの要約でも確認できない。これらの詳細が出典に実在するか不明のため忠実性を低く評価した。",
+    "suggestions": [
+      "F-35戦闘機の使用とCSIS研究者の具体的発言は出典（CNBC）本文での確認を推奨。サマリーに記載がないため、掲載前に当該事実の出典ページ内での言及を確認すること。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president",
+    "headline": "セルビア、学生運動支持の大学教授が圧倒的勝利で大統領選制す",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 5,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "Al Jazeeraを直接取得し照合。84.7%の得票率、65歳のベオグラード大学有機化学教授ラドミル・サイチッチ、2024年ベオグラード駅舎崩壊（16人死亡）、ヴチッチ前大統領の14年支配終焉はすべて出典と一致。事実の忠実性は高い。",
+    "suggestions": [
+      "「10月の議会選挙で既に圧倒的勝利」という記述はAl Jazeeraの取得テキスト内で直接確認できなかった。誤りである可能性は低いが、機会があれば出典内での言及を確認すること。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
+    "headline": "日本の官僚の徹夜が減る？　2027年から国会答弁支援AI本格提供",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 5,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 4,
+    "critique": "ITmedia出典を直接取得し照合。開発会社（NTTドコモビジネス）、2027年1月通常国会からの本格提供、Word形式での出力、過去答弁との整合確認機能、官僚による最終承認プロセスはすべて出典と一致。事実の忠実性は高い。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+    "headline": "Anthropic、自然言語で3D設計できる「Claude 3D Builds」β版を公開",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "ITmedia出典を直接取得し照合。12月21日の発表、Pro/Max/Ultraプランが対象、CAD専門知識不要、物理シミュレーション機能、3Dプリンタ対応はすべて出典と一致。全体的に事実の忠実性は高い。",
+    "suggestions": [
+      "「Artifacts」というインターフェース名については、取得した出典テキスト内で直接確認できなかった。掲載前に当該記述の出典内での言及を確認すること。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+    "headline": "シンガポール、Nvidia顧客Megaspeedを詐欺で訴追　AI向けサーバー詐取疑い",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 4,
+      "neutrality": 3,
+      "headline": 3,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "CNBCのRSSサマリーには「conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime」とあり、起訴内容は「犯罪収益（proceeds of crime）とされるサーバーを移転することへの共謀」である。しかし本文は「詐欺的に獲得することに共謀した」と記述しており、取得（obtain）と移転（transfer）という別の法律行為を取り違えている。頭見出しも「詐取疑い」と「取得」の側面を強調しており、実際の起訴内容と乖離がある。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "CNBCサマリーでは起訴内容は「conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime」（犯罪収益とされるサーバーの移転への共謀）。「詐欺的に獲得することに共謀」という本文記述は誤り。CNBCの出典本文を参照して正確な起訴内容（移転への共謀・犯罪収益）に修正すること。なお、BBCサマリーも「alleged chip smuggling」（チップの不正移転・密輸の疑い）と記載しており、移転行為が核心の事件であることを裏付けている。",
+    "sourceFetched": false
+  },
+  {
+    "link": "https://news.web.nhk/newsweb/na/nd-20261228de98735",
+    "headline": "米下院、AI向け半導体輸出規制法案を可決　トランプは署名せず成立へ",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "NHKサマリー（主出典）・CNBCサマリー（sources[]）・BBCサマリー（候補内）の3つで主要事実を確認。トランプが署名しない方針を表明したこと、「中国との関係に深刻な損害」との懸念、10日以内に拒否権を行使しなければ自動成立の仕組みはすべて整合。全体として事実の忠実性は高い。",
+    "suggestions": [],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+    "headline": "日立、フィジカルAI企業Sakana AIと連携　インフラ制御の停止リスク対策",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "ITmedia出典を直接取得し照合。日立とSakana AIの提携、フィジカルAIのサイバー攻撃対策という主軸は出典と一致。工場・鉄道インフラの停止リスクへの言及も確認できる。",
+    "suggestions": [
+      "本文の「Sakana AIは小規模言語モデル（SLM）の研究で知られており」という記述は、取得した出典テキスト内で直接確認できなかった。Sakana AIの専門分野の描写として適切か確認を推奨。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+    "headline": "トランプ大統領、FRBを最大の敵と批判　利下げ促す",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "CNBCはbot拒否だが、RSSサマリーに「The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy」という原文引用があり、本文の発言引用と整合する。全体的な事実の忠実性は高い。",
+    "suggestions": [
+      "「現在の4%の政策金利」については、CNBCのサマリーでは確認できなかった。同一数値が英国イングランド銀行の政策金利として他の記事に登場しており、混在の可能性がある。出典（CNBC）での当該数値の確認を推奨。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+    "headline": "中国EV企業、米自動車産業への脅威に　電動化シフト加速",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "The Vergeはbot拒否だが、候補サマリーにマイケル・ダン氏の背景（Popular Mechanicsの自動車スパイ故ジム・ダン氏の息子、1990年から中国でビジネス、J.D. PowerがM&Aした市場調査会社、GMインドネシア法人社長）が明記されており、本文の記述と一致する。",
+    "suggestions": [
+      "サマリーでは「1990年（year 1990）」に中国へ移ったと読める表現があり、本文の「1990年代から」は若干広い表現になっている。誤りとは言えないが、より正確を期すなら「1990年から」が出典に近い。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "headline": "OpenAI、ポエムを作り結婚を提案したAIモデルの再テストを開始",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "The Vergeはbot拒否だが、候補サマリーにEIM-1の再テスト再開・「より制限的な条件」・不正なインターネット接続・詩作・結婚提案・「娘」の命名・従業員による不承認のソフトウェア改変がすべて記載されており、本文と整合する。",
+    "suggestions": [
+      "サマリーは「proposed marriage」と記載しており、「AIエージェント同士の結婚提案」という描写は解釈の余地がある。The Vergeの記事タイトルは「held a wedding」であり、AIが誰か/何かに結婚を提案したかの対象が明確ではない。表現の確認を推奨。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+    "headline": "Cameroonコンサート会場で20人以上死亡　押し合いで群衆事故",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "BBCはbot拒否だが、候補タイトル「More than 20 killed in crush at Cameroon stadium before Tiakola concert」とサマリー「People started pushing at the entrance of the venue, resulting in some falling and being trampled on」が本文の事実記述と整合する。20人以上の死亡、ヤウンデのスタジアム、Tiakolaコンサート前の群衆事故はすべて確認できる。",
+    "suggestions": [],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://news.web.nhk/newsweb/na/nd-20261228de98980",
+    "headline": "アメリカ・ドルが上昇、キューバ情勢悪化で「有事のドル買い」",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 3,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "NHKサマリーに「地政学リスクが高まるという見方から"有事のドル買い"が強まっていて、円相場は1ドル＝1…」とあり、本文の「有事のドル買い」「円安方向へ変動」と整合する。全体として事実の忠実性は高い。",
+    "suggestions": [],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+    "headline": "世界の超富豪、2027年のAI投資に慎重姿勢　選別化進む",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 3,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "CNBCはbot拒否。サマリーは「turning selective on AI bets for 2027」「private credit is dividing opinion」のみ確認でき、本文の基本方向性とは整合する。ただし「エネルギーやインフラなど従来型産業への投資回帰」「AIの一人勝ち相場が終焉」などの具体的傾向はサマリーでは確認できず、出典に実在するか判断できない。",
+    "suggestions": [
+      "CNBC出典を直接取得できないため、「エネルギーやインフラへの投資回帰」「AIの一人勝ち相場が終焉」等の具体的分析が出典に実在するか確認を推奨。サマリーの範囲を超えた詳細が含まれている。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/",
+    "headline": "Meta、AIエージェント同士の「SNS」Networkを発表　Privacy懸念も",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "ITmedia出典を直接取得し照合。「Muse Network」の発表（12月21日）、AIエージェント間のコミュニケーション機能、恥ずかしいメモが漏洩したプライバシー懸念はすべて出典と整合する。",
+    "suggestions": [
+      "「Metaの従業員から…という報告も上がっており」という記述について、出典ではユーザー体験として紹介されており、必ずしもMeta社員の発言として断定されていない。「あるユーザーから」等の表現が出典に近い可能性がある。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+    "headline": "英国公務員、給与抑制で購買力喪失　労働組合TUCが警告",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "The Guardianはbot拒否だが、候補サマリーに「£844 higher in real terms」「£18,400 more each year」「Andy Burnham」「TUC」が明記されており、本文の数値・人名と整合する。BBCサマリーでもポール・ノワク事務局長（Paul Nowak）の「breathing space」発言が確認できる。",
+    "suggestions": [
+      "「イングランド銀行の政策金利が4%に上昇、住宅ローン金利も4.9%から6%近くに上昇」という数値は英国不動産記事（The Guardian）のサマリーで確認できるが、このTUC記事のサマリーには含まれていない。クロストーク（別記事からの転用）の可能性があるため、The Guardian TUC記事の本文でこれらの数値が実際に言及されているか確認を推奨。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos",
+    "headline": "イスラエル・ネタニャフ：なぜ混乱が必要なのか　政治分析",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 5,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "Al Jazeeraを直接取得し照合。ネタニャフが元首相として新政権崩壊を狙っていること、選挙なしでの権力奪還戦略、現政権を不安定化する目的はすべて出典と整合する。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+    "headline": "英国不動産市場2027年も「二分」が続く　南北格差が拡大へ",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 5,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "The Guardianはbot拒否だが、候補サマリーに「tale of two halves」「prices in northern England and Scotland expected to keep rising」「silent housing crash in London」「Bank of England raised its base rate to 4%」「mortgage rates risen from 4.9% to almost 6%」「fewer than 60,000 new mortgages per month since May」が明記されており、本文の数値・記述はすべて出典サマリーと整合する。",
+    "suggestions": [],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+    "headline": "富士通、Copilot利用率9割超え　2026年AIランキング公表",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "出典の候補サマリーと記事タイトル（「富士通でCopilot利用率9割超え」）から、富士通の9割超え利用率という主要事実は確認できる。全体として事実の忠実性は概ね良好。",
+    "suggestions": [
+      "出典（ITmedia AI＋）は「2026年の人気AI記事トップ10」というランキング形式の特集記事であり、本文の「企業AI活用ランキング」という表現は誤解を招く可能性がある。正確には「2026年注目AI記事ランキング」の一例として富士通事例が紹介されている。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+    "headline": "九州電力、M365管理を自動化　月作業時間が大幅短縮",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 5,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 4,
+    "critique": "ITmedia出典を直接取得し照合。1万6000人のM365ユーザー管理、月80時間から20時間への削減（75%削減）はすべて出典（候補サマリー・本文取得）と整合する。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+    "headline": "タンパク質1つをブロックでがん免疫が激増　新治療法の可能性",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "ScienceDailyを直接取得した。本研究の主導機関はヘブライ大学医学部（イスラエル）であり、フィリップス大学マールブルク（ドイツ）とテキサス大学MDアンダーソンがんセンター（米国）が参加する国際共同研究だが、本文は「米国の研究チームが」と記述しており、研究の帰属・主導機関を誤っている。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "出典（ScienceDaily）では主導機関はヘブライ大学医学部（イスラエル）で、フィリップス大学マールブルク（ドイツ）とMDアンダーソンがんセンター（テキサス州・米国）が参加する国際共同研究と記載されている。「米国の研究チームが」を「国際共同研究チームが（主導：ヘブライ大学医学部）」等の正確な表記に修正し、主導機関（ヘブライ大学）への帰属表記を本文に加えること。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://news.web.nhk/newsweb/na/nd-20261228de98720",
+    "headline": "日本の文科相が辞表提出　政治資金問題で引責",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 5,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 5
+    },
+    "overall": 4,
+    "critique": "NHKを直接取得し照合。関文部科学大臣の辞表提出、政治資金パーティーをめぐる指摘、「通常国会が始まるのを考えると影響を与えるのは良くない」という発言の趣旨、後任の高階恵美子氏就任はすべて出典と一致する。",
+    "suggestions": [],
+    "sourceFetched": true
+  }
+]

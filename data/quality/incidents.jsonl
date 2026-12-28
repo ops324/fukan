@@ -421,3 +421,7 @@
 {"ts":"2026-12-27T09:18:26Z","type":"judge_absent","cause":"verdict_unusable","stage":"guard","exit":0}
 {"ts":"2026-12-27T09:18:26.748Z","type":"judge_absent","cause":"verdict_unusable","stage":"ingest","reason":"不正な JSON です: Expected ',' or '}' after property value in JSON at position 2479 (line 48 column 91)","kept":"data/quality/_review-failed-20261227T091826Z.json"}
 {"ts":"2026-12-27T21:00:15.123Z","type":"candidates","total":341,"pool":140,"skippedWeak":6,"skippedIrrelevant":7,"enriched":0}
+{"ts":"2026-12-28T09:00:18.328Z","type":"candidates","total":341,"pool":140,"skippedWeak":6,"skippedIrrelevant":7,"enriched":0}
+{"ts":"2026-12-28T09:07:16Z","type":"draft_lint","flagged":1,"drafts":21}
+{"ts":"2026-12-28T09:19:05Z","type":"judge_absent","cause":"verdict_unusable","stage":"guard","exit":0}
+{"ts":"2026-12-28T09:19:05.280Z","type":"judge_absent","cause":"verdict_unusable","stage":"ingest","reason":"不正な JSON です: Expected ',' or '}' after property value in JSON at position 7875 (line 218 column 45)","kept":"data/quality/_review-failed-20261228T091905Z.json"}
