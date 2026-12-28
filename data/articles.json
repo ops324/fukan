@@ -1,5 +1,363 @@
 [
   {
+    "slug": "20261229-01",
+    "headline": "米国がAIチップ輸出制限法を承認、Nvidia Blackwell禁止へ",
+    "lead": "米国議会は中国へのAIチップ輸出を厳しく制限する法案を全会一致で可決。Nvidia最新鋭チップの販売禁止に加え、遠隔アクセスや製造装置の規制も強化される。",
+    "body_markdown": "米国議会が可決した2026年輸出管理近代化法（Export Controls Modernization Act）は、AI覇権競争の新局面を開く。トランプ大統領は「誤った判断」と批判しつつも法律化を認める形で、米国内のAI産業と国家安全保障の綱引きが続く。\n\n法案の骨子は三つ。第一に、Nvidia Blackwell等の最先端AIチップの中国向け輸出を禁止。第二に、クラウド経由のAIチップ利用に対して、ロシアやイランなど特定国への遠隔アクセスを認可制にする。第三に、チップ製造装置の対中規制を、同盟国を含めて強化し、150日以内に各国が米国に合わせた統制を導入できなければ、米国製技術を使う外国製造装置の対中輸出も制限する。\n\nこれまでAIチップ規制は大統領令の形で段階的に実施されてきたが、法制化により恒久的な枠組みが成立した。法案への賛成票は圧倒的だったが、背景には先月のNvidia CEO Jensen Huangと中国スパイ容疑者の関係報道による政治的プレッシャーもあった。\n\n一方、市場反応は瞬時だった。Nvidiaは5%以上下落、同業のAMDと製造装置メーカーのASMLも急落。長期的には米国AI産業の競争力と中国のAIシステム開発速度のいずれかが制約される構図が避けられない。ただし米国側は、同盟国との統制を整えることで「技術覇権を保ちながら国家安保を両立できる」と主張している。",
+    "tags": [
+      "AI政策",
+      "米中競争",
+      "輸出規制"
+    ],
+    "section": "AI",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "importance": 4,
+    "image_query": "computer chip circuit",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1631375937044-6dd5beac01d2?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxNXx8Y29tcHV0ZXIlMjBjaGlwJTIwY2lyY3VpdHxlbnwxfDB8fHwxNzk4NDkyNjgyfDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Vishnu Mohanan",
+      "profileUrl": "https://unsplash.com/@vishnumaiea?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a close up of a computer motherboard in the dark",
+      "description": "A PCB is held in front of a light source, revealing the tracks."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:02.641Z",
+    "publishedAt": "2026-12-28T15:13:10.000Z"
+  },
+  {
+    "slug": "20261229-02",
+    "headline": "監視カメラが低所得・少数民族地区に集中、カリフォルニア大学の調査で明らかに",
+    "lead": "約10万7千台の自動ナンバープレート認識カメラを分析した結果、黒人コミュニティへの設置密度が他地域の2倍であることが判明。富裕層は『仮想ゲート』で囲まれ、貧困",
+    "body_markdown": "デジタル監視の不公正さが数で証明された。カリフォルニア大学リバーサイド校の研究チームが実施した大規模調査は、自動ナンバープレート認識（ALPR）カメラ約10万7千台の地理的分布を分析。黒人住民が人口の30～40%を占める地域では、黒人が5%未満の地域と比べてカメラ密度がほぼ2倍に達していることが判明した。\n\n監視の矛盾はさらに深い。大型ホームセンターなどの商業施設周辺に高密度で設置される傾向が確認された一方で、ヒューストンのウェスト・ユニバーシティ・プレイスなど富裕住宅地では、全出入口に監視カメラを配置して『仮想ゲート』を形成。高級地は防衛され、低所得・少数民族コミュニティは監視を通じた犯罪抑止という名目で、実質的な行動制限を受けている。\n\n研究者は『誤認識』と『スタッキング』の潜在的悪用を警告する。ALPR は顔認識より精度が高いとされるが、民族や経済格差による配置の非対称性は、法執行の格差をテクノロジーで増幅させるリスクを象徴している。プライバシー権とセキュリティのバランスは、設置位置の地理的公正性こそが問われるべき基準だという指摘が強まっている。",
+    "tags": [
+      "監視社会",
+      "人種問題",
+      "プライバシー"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-surveillance-cameras-focused-diverse-communities.html",
+    "importance": 4,
+    "image_query": "surveillance camera street",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1776330152499-fc25aab51682?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw3fHxzdXJ2ZWlsbGFuY2UlMjBjYW1lcmElMjBzdHJlZXR8ZW58MXwwfHx8MTc5ODQ5MjY4M3ww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Pavel Boltov",
+      "profileUrl": "https://unsplash.com/@ulyssuk?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Security cameras mounted on a pole outside building",
+      "description": "\"Watchful Iron Sentinels\" - a multi-camera surveillance pole stands before a minimalist brutalist building, captured on 35mm film photography."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:03.324Z",
+    "publishedAt": "2026-12-28T20:28:43.000Z"
+  },
+  {
+    "slug": "20261229-03",
+    "headline": "北米地政学を揺さぶる、トランプの対カナダ自動車関税50%引き上げ宣言",
+    "lead": "トランプ大統領は1月1日からカナダ産自動車・部品への関税を現在の25%から50%に倍増する方針を発表。ホンダやトヨタは業界全体にとって『壊滅的』と警告。USM",
+    "body_markdown": "北米自動車産業が激震に襲われた。トランプ大統領は、2027年1月1日からカナダ産自動車およびカナダ製自動車部品への関税を現在の25%から50%へ倍増する方針を発表。8月の Truth Social 投稿で期限を明示していたが、交渉が停滞する中での強行実施が濃厚になった。\n\n背景は米国・メキシコ・カナダ協定（USMCA）の再交渉要求。北米の自動車サプライチェーンは3国で統合されており、単国による関税引き上げは産業全体に波及する。ホンダ幹部は『産業全体にとって壊滅的だ』と声明。トヨタも懸念を表明した。\n\nしかしトランプ政権は『チャイナ・ファースト』の対外経済政策の一貫として、USMCA 再編を視野に入れているもようだ。カナダは過去数ヶ月、米国との二国間取引を望んでいるが、業界側は『より包括的な三国間合意』の方が重要だと主張。国内産業の圧力と政治判断のズレが深まっている。\n\n1月1日の施行予定は、北米自動車業界と投資家にとって X デーとなる。交渉の進捗がない場合、供給チェーン再編と価格転嫁の波乱が避けられない。",
+    "tags": [
+      "米国",
+      "関税",
+      "カナダ"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+    "importance": 4,
+    "image_query": "car manufacturing factory",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1797954011323-3f23b2e4b347?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyOHx8Y2FyJTIwbWFudWZhY3R1cmluZyUyMGZhY3Rvcnl8ZW58MXwwfHx8MTc5ODQ5MjY4M3ww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Andreas Conrad Conrad",
+      "profileUrl": "https://unsplash.com/@frontrowsociety_net?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A car chassis on an assembly line in a large industrial manufacturing factory"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:03.882Z",
+    "publishedAt": "2026-12-28T13:00:41.000Z"
+  },
+  {
+    "slug": "20261229-04",
+    "headline": "重力レンズがダークマターの正体を暴く、宇宙光の歪みから新たな証拠",
+    "lead": "香港大とペキン師範大の天体物理学者が、波状ダークマターが遠方の光にもたらす歪みを初めて3次元シミュレーション。クェーサーの複数像精密観測が、宇宙最大の謎解きの",
+    "body_markdown": "宇宙の正体に一歩近づく可能性が開かれた。香港大学と北京師範大学の天体物理学者チームが、波状ダークマターが遠方の天体からの光に与える影響を初めて3次元シミュレーションで予測する成果を発表した。\n\n宇宙全体の質量の約85%を占めると推定されながら、100年以上その正体が謎のままだったダークマター。今回の研究は『ファジーダークマター』（超軽量ダークマター）が、重力レンズ現象を通じてクェーサーからの光をどのように歪ませるかを示唆している。\n\nシミュレーション結果は、既知のクェーサーの複数像の位置を従来モデルより正確に再現した。つまり、高精度の重力レンズ観測がダークマターの真の性質を調査する強力な新手段となる可能性が示唆されたのだ。\n\n背景にあるのは、ダークマターの候補物質の多さ。WIMPs（弱く相互作用する素粒子）やニュートラリーノ、ボソン型のダークマターなど仮説は多数あるが、観測的証拠に乏しい。重力レンズの詳細な観測は、異なる質量スケールのダークマター粒子の識別につながる可能性があり、次世代望遠鏡による大規模観測と組み合わされば、ダークマターの候補を絞り込めるかもしれない。",
+    "tags": [
+      "ダークマター",
+      "天文学",
+      "宇宙物理"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+    "importance": 3,
+    "image_query": "space telescope galaxy",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:03.885Z",
+    "publishedAt": "2026-12-28T16:53:48.000Z"
+  },
+  {
+    "slug": "20261229-05",
+    "headline": "サムスンがOLED業界の壁を破る、1,100Hz駆動ディスプレイを発表",
+    "lead": "サムスンディスプレイが CES2027 で初公開する27インチQD-OLEDパネルは、OLED 業界初の1,100Hz リフレッシュレートを実現。従来の最高7",
+    "body_markdown": "液晶業界の頂点が更新される。サムスンディスプレイが2027年1月の CES で発表する27インチQD-OLEDパネルは、OLED モニターとして初めて1,100Hz という極限のリフレッシュレートを実現。これは従来最高の720Hz比で約53%の高速化を意味する。\n\n技術的には『デュアルモード』設計で対応。高解像度モード（600Hz）と高リフレッシュレートモード（1,100Hz）の切り替えが可能で、用途に応じた柔軟性を提供する。同時に VESA DisplayHDR True Black 600認証を取得、より深い黒表現と高いピーク輝度を実現している。\n\nゲーミングモニター市場ではすでに360Hz や480Hz が浸透しているが、1,100Hz はゲーマーの知覚限界をさらに超えるもの。用途としてはフレームレート競争が激しいウルトラ高速ゲーム（格闘ゲーム・シューティングゲーム）やプロフェッショナルなビデオ編集・画像処理に特化する見通し。\n\n価格やリリース日はまだ未発表だが、OLED モニターの高性能化トレンドはディスプレイ戦国時代の到来を示唆している。",
+    "tags": [
+      "ディスプレイ技術",
+      "ゲーミング",
+      "OLED"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/",
+    "importance": 3,
+    "image_query": "computer monitor display panel",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:03.887Z",
+    "publishedAt": "2026-12-28T17:24:27.000Z"
+  },
+  {
+    "slug": "20261229-06",
+    "headline": "NASA＆Artemis Accords陣営が月探査で結束強化、79ヶ国が国際",
+    "lead": "NASA が率いる月探査の国際協力枠組み Artemis Accords に79ヶ国が署名。世界人口の40%相当の国々が参加、科学データ共有とデブリ軽減ルール",
+    "body_markdown": "宇宙探査における多国間ガバナンスが急速に拡大している。NASA が率いる Artemis Accords（アルテミス協定）に、2026年末時点で79ヶ国が署名。これは世界の国家総数の約40%に当たり、1967年の外宇宙条約の締約国の約3分の2がすでに Artemis Accords にも加わったことを意味する。\n\n本年は記録的な拡大の年となった。新たに20の国が協定に署名し、月面基地計画への参加機会や国際ワークショップへの参画が提供された。実践的な成果としては、アルゼンチン、ドイツ、サウジアラビア、韓国の4ヶ国による CubeSat（小型衛星）が Artemis II ミッションに搭載される予定。\n\n枠組みの中核は『透明性・平和・責任・安全』の原則。5月にペルーで、10月にトルコで主要国会議が開催され、40以上の大臣・宇宙機関指導者が参集。月軌道上および月面でのデブリ軽減に関する共同勧告が採択され、科学データ共有と相互運用性の推進が合意された。\n\nこれまで宇宙探査は米国とソ連（後のロシア）の二極体制が支配していたが、Artemis Accords はこの地政学的構図を多極化させるモデルになりつつある。技術移転とルール作りの主導権を握る国々が、2030年代の月面基地建設と資源採掘ルールの国際標準を事実上決定する可能性が高い。",
+    "tags": [
+      "宇宙政策",
+      "月探査",
+      "国際協力"
+    ],
+    "section": "サイエンス",
+    "source": "NASA",
+    "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+    "importance": 4,
+    "image_query": "moon landing rocket space",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg",
+      "credit": "NASA",
+      "creditUrl": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:03.967Z",
+    "publishedAt": "2026-12-28T20:58:44.000Z"
+  },
+  {
+    "slug": "20261229-07",
+    "headline": "ロシア、スロバキアを懐柔しEU結束に亀裂、天然ガス禁輸を前に政治カード",
+    "lead": "プーチン大統領がフィツォ首相と会談、EUの1月ロシア産ガス禁輸決定を前にスロバキアの懸念に応じる外交展開。エネルギー依存が政治的分断を深刻化させ、ウクライナ情",
+    "body_markdown": "ロシアはエネルギー政治で欧州を分断している。プーチン大統領がスロバキアのロベルト・フィツォ首相と会談し、EU が1月から段階的に開始するロシア産天然ガス輸入禁止政策への懸念を直接聞き取った。ロシアはスロバキアを『懸念国』として認識し、政治的対話を深めることで EU 結束の綻びを広げようとしている。\n\n背景は複雑なエネルギー情勢だ。スロバキアは歴史的にロシア産ガスに依存してきた。ウクライナ情勢でロシアの供給が不安定化する中、スロバキアは『エネルギー安保』を名目にロシアとの関係維持姿勢を崩さない。EUは団結してロシアへの経済制裁を強化する方針だが、スロバキアのようなエネルギー依存国は、EU 指令より実利を優先する誘因が働く。\n\nプーチン・フィツォ会談は、この対立構図を象徴している。ロシア側はスロバキアを『合理的な交渉相手』として扱い、EU 内での政治分裂を醸成する戦略を明確にしている。ウクライナ情勢をめぐるヨーロッパの統一性は、エネルギー依存国の経済的脆弱性が逆さえを握るという地政学的現実を示唆している。",
+    "tags": [
+      "ロシア",
+      "EU",
+      "エネルギー政策",
+      "地政学"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261229de99154",
+    "importance": 4,
+    "image_query": "natural gas pipeline energy",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1782281851517-901af84b6e3e?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMnx8bmF0dXJhbCUyMGdhcyUyMHBpcGVsaW5lJTIwZW5lcmd5fGVufDF8MHx8fDE3OTg0OTI2ODR8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Fer Troulik",
+      "profileUrl": "https://unsplash.com/@fertroulik?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Green utility box with no smoking sign and yellow pipe",
+      "description": "Natural gas infrastructure at a greenhouse facility. The utility connection and pipeline system illustrate themes of energy supply, industrial infrastructure, and the ongoing transition away from fossil fuels."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:04.618Z",
+    "publishedAt": "2026-12-28T20:28:44.000Z"
+  },
+  {
+    "slug": "20261229-08",
+    "headline": "AI が採用戦を変える、CV 自動生成ツールが応募価値を蝕む",
+    "lead": "エコノミスト誌が報告：AI 生成簡歴の氾濫により、採用スクリーニングでの AI ツール信頼性が低下。企業 HR は『古い才能探索法』へ回帰を余儀なくされ、採用",
+    "body_markdown": "AI が逆説的に採用の効率性を奪っている。エコノミスト誌の分析によると、Chat GPT などの AI ツールで自動生成された履歴書（CV）が爆発的に増加した結果、採用企業の AI スクリーニングツールの判別精度が急速に低下。企業 HR 部門は、機械学習による自動選別ではなく『古い才能探索手法』（人手による面接、紹介ネットワーク、実績確認）に回帰を余儀なくされている。\n\n課題の本質は『真正性の喪失』だ。従来、CV は求職者自身が作成したものと仮定されていたため、記載内容の質や表現の一貫性が、当人の素質の指標になった。しかし AI 生成 CV の氾濫により、その前提が崩壊。企業は『AI が生成した可能性のある CV から真の人材を識別する』という新たなフィルタリングコストを負担する羽目になった。\n\n結果として、採用プロセスの『AI 化』は逆転。大企業は採用業務に人手を増やし、中小企業は採用ネットワークに依存する傾向が強まっている。皮肉にも、AI 導入が『人手による確認』の必要性を增加させるという、効率化の逆説が発生している。",
+    "tags": [
+      "AI",
+      "HR",
+      "採用",
+      "経済"
+    ],
+    "section": "経済・マネー",
+    "source": "The Economist",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+    "importance": 4,
+    "image_query": "job interview office",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1758520144437-f068ecaf0d83?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxfHxqb2IlMjBpbnRlcnZpZXclMjBvZmZpY2V8ZW58MXwwfHx8MTc5ODQ5MjY4NHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Vitaly Gariev",
+      "profileUrl": "https://unsplash.com/@silverkblack?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Woman in glasses interviews man at office desk",
+      "description": "🎬 FULL 4K VIDEO for this still is in my bio link! ⬇️ Friendly young businesswoman in glasses and suit is interviewing a male candidate for job in office. People are talking asking and answering questions, girl is writing."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:05.213Z",
+    "publishedAt": "2026-12-28T18:44:36.000Z"
+  },
+  {
+    "slug": "20261229-09",
+    "headline": "『筆跡の信頼は壊れた』、2026年が AI 文章時代を決定づけた年に",
+    "lead": "Verge 誌が指摘：2026年、AI 生成コンテンツが出版社・文学賞・ブログを侵食。Pangram など AI 検出ツール成長の陰で、読者の『筆跡への信頼』",
+    "body_markdown": "2026年は、印刷文字への信頼が壊れた年として記録されるだろう。Verge 誌のルポによれば、AI 生成テキストがあらゆる出版場面に氾濫。ファンフィクション・ニュースサイト・小型文芸誌から大型新聞の論説ページまで、ジャンル区別なく AI 製作テキストが混在。その結果、『このテキストは人間が書いたか』という根本的な疑問が、読者の日常的な認識負荷になった。\n\n文学的コミュニティは混乱状態だ。文学賞の応募作に AI 生成が疑わしいものが混在。出版社は著者の信頼性を再調査。一方、AI 検出ツール『Pangram』が台頭し、『AI か否か』の二値判定ビジネスが成長。ただし Pangram 自体も精度論争を抱えており、AIツールと検出ツールの『軍備競争』が展開している。\n\nパラドックスは、AI 検出ツールの成功がかえって『信頼喪失の可視化』を招いたこと。『この記事は AI か』と常に問われる世界では、テキスト自体の価値が低下する。結果として、読者は『原著者の顔が見える情報』（動画・ポッドキャスト・生ライブ）へ回帰。印刷メディアの信頼構造が、2026年に決定的に変わった。",
+    "tags": [
+      "AI",
+      "メディア",
+      "信頼",
+      "出版"
+    ],
+    "section": "AI",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "importance": 3,
+    "image_query": "writing desk laptop",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:05.216Z",
+    "publishedAt": "2026-12-28T12:30:00.000Z"
+  },
+  {
+    "slug": "20261229-10",
+    "headline": "Meta の内部文書流出、『AI が出版社から交通を奪う』と明白に",
+    "lead": "Entrepreneur 誌との訴訟で開示された Meta 内部メール：従業員が『我々は出版社のコンテンツで利益得つつ、彼らから交通を奪っている』と明記。AI",
+    "body_markdown": "Meta の内部メールが、出版社被害を Meta 自身が認識していたことを証拠づけた。Entrepreneur 誌と Meta の著作権侵害訴訟で提出された非開示解除文書によれば、Meta の複数の従業員が、AI モデルが出版社トラフィックを奪うリスクを明確に議論していた。\n\n流出メールの核心的な引用：『我々は彼らのコンテンツから利益を得ている一方で、利益を共有していない』『我々は出版社のリンクから交通を逸脱させている』『ユーザーへの価値は出版社への価値と相反している』。\n\nこれらのメールは Meta が、自社 AI システムが出版社の経済に負の影響を与えることを、開発段階で既に認識していたことを示唆。訴訟代理人 Jason Kint の分析によれば、Meta の『AI 導入』判断は、出版社への被害を『既知のコスト』として折り込んだ可能性がある。\n\n法的争点は『知っていたか、無視したか』。Meta が事実を認識しつつ AI 展開を進めた場合、故意による不正競争と見なされる可能性がある。欧米のメディア団体からは『AI 企業が出版社から無許可搾取する時代に終止符を打つべき』との声が強まっている。",
+    "tags": [
+      "Meta",
+      "AI",
+      "著作権",
+      "出版社"
+    ],
+    "section": "AI",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "importance": 4,
+    "image_query": "office computer desk",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1683701251422-912fe98f2b5e?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxOHx8b2ZmaWNlJTIwY29tcHV0ZXIlMjBkZXNrfGVufDF8MHx8fDE3OTg0OTI2ODV8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Matthew Job Estacio",
+      "profileUrl": "https://unsplash.com/@masutamat?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a computer keyboard, mouse, and a laptop on a desk",
+      "description": "My old study/office desk space"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:05.720Z",
+    "publishedAt": "2026-12-24T13:08:03.000Z"
+  },
+  {
+    "slug": "20261229-11",
+    "headline": "Amazon Bedrock で OpenAI エージェント統合、マルチ AI",
+    "lead": "AWS が OpenAI モデルを Bedrock 上で直接動作させるサービスを開発。エンタープライズが OpenAI と AWS を統合利用可能に。クラウド",
+    "body_markdown": "クラウド AI サービスの競争が激化している。Amazon Web Services（AWS）が『Amazon Bedrock Managed Agents for OpenAI』をプレビューで発表。これにより、エンタープライズ顧客が OpenAI のモデルを AWS 環境内で直接実行できるようになった。\n\nサービスの意義：従来、企業が OpenAI モデルと AWS インフラを組み合わせるには、複数の開発を必要とした。新サービスは、この統合を『マネージド方式』で提供。推論と セッション状態を AWS 上で処理しながら、ツール実行を企業側で制御できる柔軟性を持つ。\n\n技術的背景：Amazon Bedrock はマルチモデル対応のクラウド AI プラットフォーム。これまで Claude（Anthropic）や自社の Titan モデルが中心だったが、OpenAI との統合により『API プロバイダー依存』から『クラウド基盤への統合』へ転換。企業は単一契約で複数 AI モデルを利用可能になり、コスト最適化とモデル比較検証が容易化する。\n\n業界的には、Microsoft Azure と OpenAI の独占体制に対する『開かれた選択肢』を AWS が提示した形になり、エンタープライズ AI 市場の競争激化を示唆している。",
+    "tags": [
+      "AWS",
+      "AI",
+      "クラウド",
+      "OpenAI"
+    ],
+    "section": "テクノロジー",
+    "source": "AWS ML Blog",
+    "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+    "importance": 3,
+    "image_query": "cloud computing server",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:05.723Z",
+    "publishedAt": "2026-12-28T17:08:11.000Z"
+  },
+  {
+    "slug": "20261229-12",
+    "headline": "高度な AI ガバナンスへ、大学のオンライン教育に責任ある AI 枠組み",
+    "lead": "フェニックス大学の研究が示唆：高等教育機関が AI 導入する際、単なる効率化でなく『倫理的枠組み』が必須。教学設計・教員育成・評価・制度方針に統一基準。",
+    "body_markdown": "高等教育現場での AI 利用は、急速に拡大している一方で、ガバナンスの不備が懸念されている。フェニックス大学の研究チームが、オンライン高等教育機関における『責任ある AI 利用枠組み』を学術論文として発表。その主旨は『AI 導入は『効率化ツール』ではなく『教育倫理に基づいた意思決定』であるべき』ということだ。\n\n提言の要素：教学設計段階での AI 利用の目的明確化、教員育成とリスキリング、AI 支援を受けた評価の透明性確保、制度方針での倫理基準の明記。これらが統合されることで、学生個人の学びを保障しながら AI 導入のメリットを享受できる。\n\n背景の必要性：大学が生成 AI（ChatGPT など）を無制限に利用可能にしたとき、カンニングが蔓延し、一方で『AI に依存した思考の浅化』が起きる。責任ある枠組みは、AI を『補助手段』として位置付け、批判的思考と倫理的判断を育成することを目指している。\n\nこの研究は、単なる大学向けではなく、企業研修・職業教育での AI 利用の『倫理的基準』の設定にも波及する可能性がある。",
+    "tags": [
+      "AI教育",
+      "高等教育",
+      "倫理"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-framework-responsible-generative-ai-online.html",
+    "importance": 3,
+    "image_query": "classroom education students",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:05.725Z",
+    "publishedAt": "2026-12-28T20:20:01.000Z"
+  },
+  {
+    "slug": "20261229-13",
+    "headline": "プライベート・クレジット市場が『悪年』を脱出、デフォルト急増の懸念は継続",
+    "lead": "エコノミスト誌：2026年は非伝統的な融資市場『プライベート・クレジット』の試験年。予想より悪くなかったが、デフォルト増加への警告が残り、次のサイクルへの不安",
+    "body_markdown": "金融市場の『裏舞台』であるプライベート・クレジット（非公開債権）セクターが、2026年の『悪年』（annus horribilis）を何とか切り抜けた。エコノミスト誌の分析によれば、市場予想より倒産が少なく、流動性危機を回避できたが、根本的なリスク要因は依然として残っている。\n\nプライベート・クレジットの性質：銀行融資と異なり、個人・ファンドが直接企業に融資する市場。規制が緩く、利回りが高い一方で、流動性が低く、企業財務が悪化したとき『突然の資金流出』が起きやすい。2026年は複数の大型企業がデフォルト（返済不能）に直面し、市場が『次のサイクルの危機』を警戒する展開になった。\n\n懸念事項：金利上昇環境でのデフォルト多発、相互связanされた融資案件での連鎖破綻、規制当局による『プライベート・クレジット市場への監視強化』。エコノミスト誌は『2027年はさらに厳しくなる可能性がある』と警告している。\n\n結論は『悪い選択肢の中から、相対的にましな選択肢を選んだ』という状況。市場の根本的な脆弱性は解消されていない。",
+    "tags": [
+      "金融",
+      "プライベート・クレジット",
+      "経済"
+    ],
+    "section": "経済・マネー",
+    "source": "The Economist",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+    "importance": 4,
+    "image_query": "stock market finance money",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1565514158740-064f34bd6cfd?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMnx8c3RvY2slMjBtYXJrZXQlMjBmaW5hbmNlJTIwbW9uZXl8ZW58MXwwfHx8MTc5ODQ5MjY4Nnww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "rupixen",
+      "profileUrl": "https://unsplash.com/@rupixen?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "gray pen beside coins on Indian rupee banknotes"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:06.270Z",
+    "publishedAt": "2026-12-21T13:45:56.000Z"
+  },
+  {
+    "slug": "20261229-14",
+    "headline": "インド人が家族の黄金を担保に借金、金融包摂の新形態か資産流出か",
+    "lead": "エコノミスト誌：インドで『家族の黄金を担保にした融資』が急増。金融包摂の前向きな側面と、資産喪失リスクの危険性が併存。",
+    "body_markdown": "インドの伝統的な資産である『黄金』が、金融の最前線に浮上している。エコノミスト誌が報告するところによれば、インド人、特に農村部や低所得層が『家族代々の黄金を担保にした融資』を利用する動きが急増。金融機関もこの『新しい担保形態』を積極的に受け付けている。\n\n背景の複雑性：インドは『金を蓄積する文化』を持つ国。農民や小商人は、銀行口座ではなく『黄金の形で資産を保有』してきた。急速な金融デジタル化の中で、黄金を『金融的な担保資産』に転換する選択肢が、低所得層の『緊急資金調達手段』になった。\n\n積極面：銀行口座を持たない人々が『黄金を使って正式な融資市場にアクセス』できる。これは『金融包摂』の進展と見なされる。\n\n懸念：黄金価格の変動で担保割れが起きたとき、家族資産を失う可能性。また、『伝統的な資産蓄積方法』から『金融市場への依存』へのシフトは、イン ド農村部の経済的脆弱性を増加させるかもしれない。\n\n結論は『金融包摂と資産喪失の綱引き』。急速な金融化は便利さと引き換えに、リスク露出を増やしている。",
+    "tags": [
+      "インド",
+      "金融",
+      "経済"
+    ],
+    "section": "経済・マネー",
+    "source": "The Economist",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
+    "importance": 3,
+    "image_query": "gold jewelry money",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:06.273Z",
+    "publishedAt": "2026-12-17T09:35:00.000Z"
+  },
+  {
+    "slug": "20261229-15",
+    "headline": "AWS が WEX と共同開発、エンタープライズ向け MCP ゲートウェイを実装",
+    "lead": "AWS と企業 WEX が、ID 認証付き『モデル・コンテキスト・プロトコル』ゲートウェイを共同開発。6,500人の従業員と AI エージェントが Jira・",
+    "body_markdown": "エンタープライズ AI 導入の『統治層』が整備されている。AWS Professional Services と企業 WEX が共同開発した『ID 認証付き MCP ゲートウェイ』は、Amazon Bedrock AgentCore 上で動作。6,500人の従業員と急速に増加する AI エージェントが、Jira・GitHub・Splunk などの企業内ツールへ『認可されたアクセス』を得られる仕組みだ。\n\nMCP（Model Context Protocol）とは：LLM（大言語モデル）が外部システムにアクセスするための標準的なプロトコル。これまでは各企業が独自にカスタマイズしていたが、AWS と WEX は『統一的で認可ベースの枠組み』を実装した。\n\n技術的意義：すべての行動が『名前付きユーザーまたはエージェント』に帰属可能。セキュリティ監査、コンプライアンス対応、異常検知が容易化する。さらに Okta による認証統合で、エンタープライズディレクトリ（Active Directory など）との同期も自動化。\n\n波及的効果：単なる『AI ツール接続』ではなく『統治層付き AI 自動化』を実現。今後、大型企業の AI 導入は『このレベルの統治フレームワーク』を必須要件とする可能性が高い。",
+    "tags": [
+      "AWS",
+      "エンタープライズAI",
+      "セキュリティ"
+    ],
+    "section": "テクノロジー",
+    "source": "AWS ML Blog",
+    "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+    "importance": 3,
+    "image_query": "enterprise software integration",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-28T21:18:06.275Z",
+    "publishedAt": "2026-12-28T18:05:17.000Z"
+  },
+  {
     "slug": "20261228-14",
     "headline": "トランプ大統領がキューバの軍事施設に精密攻撃",
     "lead": "トランプ米大統領は、攻撃用ドローンプログラムを標的に、キューバのハバナ港の軍事施設への精密攻撃を発表。米軍は完全な成功と主張。",
