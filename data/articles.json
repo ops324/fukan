@@ -1,5 +1,347 @@
 [
   {
+    "slug": "20261229-16",
+    "headline": "キューバ攻撃、国際法違反と批判 トランプ政権は「脅威排除」と主張",
+    "lead": "米国がキューバの軍事施設を爆撃。トランプ大統領は「完全成功」と述べたが、国連と国際社会は違法性を指摘。",
+    "body_markdown": "米国がキューバの首都ハバナにある軍事施設と海軍造船所を爆撃した。トランプ大統領は32発の誘導爆弾を投下した作戦について「完全に成功した」と述べ、キューバの無人機とミサイル計画を排除したと主張した。\n\n一方、国連安全保障理事会はロシアと中国の要請により緊急会議を開催。ロシア、中国、EUなど多くの国が「国際法違反」と批判している。英国外相エド・ミリバンドは「国際法上の正当化根拠を見ていない」とコメント。\n\n米国側は作戦が限定的であり「さらなる攻撃は計画していない」と説明し、キューバ当局者に事前通知したと述べた。しかしトランプ大統領は会見で「キューバが攻撃的な動きを示せば、さらに強力で深刻な攻撃が加えられる」と警告し、今後のさらなる軍事行動を示唆。\n\nこれは1961年の豚湾事件以来、米国がキューバに直接仕掛けた最大級の軍事作戦。米国内でも民主党などから事前協議がなかったことへの批判が出ている。キューバ首脳は「降伏しない」と対抗姿勢を示している。",
+    "tags": [
+      "米国・キューバ関係",
+      "国際紛争",
+      "トランプ政権"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+    "importance": 5,
+    "image_query": "military aircraft bombing strike",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1497499940380-8fdb660bbe6a?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMHx8bWlsaXRhcnklMjBhaXJjcmFmdCUyMGJvbWJpbmclMjBzdHJpa2V8ZW58MXwwfHx8MTc5ODUzNTg2N3ww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Andrew Palmer",
+      "profileUrl": "https://unsplash.com/@ampalmer?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "panning photography of flying blue and white biplane",
+      "description": "Aircraft in smoke and clouds"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:48.021Z",
+    "publishedAt": "2026-12-29T05:34:15.000Z"
+  },
+  {
+    "slug": "20261229-17",
+    "headline": "日本企業、世界最大のTenstorrent チップ在庫を保有",
+    "lead": "2024年創業の日本発AI企業がAI半導体チップの大量確保に成功、NVIDIA 一極集中から脱却へ。",
+    "body_markdown": "2024年8月に創業した日本のAI企業ai&が、カナダの半導体メーカーTenstorrentのプロセッサで「世界最多」の在庫を確保していることが判明した。\n\nai&のCEOは、NVIDIA との競争が激化する中で、AI インフラ市場でのアルテナティブ供給源として Tenstorrent との提携を推進。同社の最高経営責任者は AMD での経験を持ち、Tenstorrent 創業者ジム・ケラーとの直接的な関係から、大量チップ調達を実現した。\n\n同社は企業向けにエッジAI プラットフォームを運営。データセンター全体のAI インフラを管理し、推論能力を提供している。NEC など大型企業がクライアント。同社は約3000億円のインフラ投資計画を掲げている。\n\n業界全体が AI コンピューティング能力の需要増加に直面する中、NVIDIA への依存を減らすための供給多角化が進行中。ai& の戦略は、日本企業が次世代AI インフラにおける重要なプレイヤーとなる可能性を示唆している。",
+    "tags": [
+      "AI-半導体",
+      "日本企業",
+      "供給多角化"
+    ],
+    "section": "テクノロジー",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+    "importance": 4,
+    "image_query": "computer chip circuit board",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1645395758741-c23bb12d9d6b?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyM3x8Y29tcHV0ZXIlMjBjaGlwJTIwY2lyY3VpdCUyMGJvYXJkfGVufDF8MHx8fDE3OTg0NDk1NDh8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Michael Dziedzic",
+      "profileUrl": "https://unsplash.com/@lazycreekimages?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a close up of a computer circuit board",
+      "description": "Circuit Board. More Technology Images can be seen on Unsplash here: https://unsplash.com/collections/wNQnqhzWsmo/technology---by-lazy-creek"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:48.053Z",
+    "publishedAt": "2026-12-28T23:00:00.000Z"
+  },
+  {
+    "slug": "20261229-18",
+    "headline": "Claude アプリの端末情報収集、Anthropic が削除・謝罪",
+    "lead": "Anthropic のデスクトップアプリが無許可で端末情報を収集していた問題、開発者の指摘で発覚・対応。",
+    "body_markdown": "Anthropic は、Claude デスクトップアプリにおいて事前説明なしに端末情報を収集していた不正利用防止テストを12月27日に終了し、関連コードを削除したバージョンをリリースした。\n\n外部の開発者が「Umber Finch」と名付けたシステムスキャンモジュールを発見。モジュールは153個のシステム照会を実行し、136個のデータポイントを含むレポートを生成。収集対象は、デバイス識別子、ハードウェア仕様、IP アドレス、DNS設定、セキュリティソフトウェアの状態など多岐にわたっていた。\n\nテスト期間は12月15日～27日。Free/Pro/Max/Ultra プランの利用者10%未満が対象。Team/Enterprise プラン、API、ターミナル版 Claude は除外されていた。Anthropic は不正販売やアカウントファーム検出を目的だったと説明。チャット内容やキーストロークは記録していないと明言。\n\nバージョン20.3155.2で全関連コードが削除され、収集済みデータの削除プロセスが開始された。Anthropic の開発者オスマニ氏は「透明性向上の必要性を認識した」とコメント。",
+    "tags": [
+      "データ収集問題",
+      "AI-倫理",
+      "Anthropic"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+    "importance": 4,
+    "image_query": "computer privacy data security",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw1fHxjb21wdXRlciUyMHByaXZhY3klMjBkYXRhJTIwc2VjdXJpdHl8ZW58MXwwfHx8MTc5ODUzNTg2OHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "freestocks",
+      "profileUrl": "https://unsplash.com/@freestocks?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "person using black laptop computer"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:48.622Z",
+    "publishedAt": "2026-12-29T02:54:02.000Z"
+  },
+  {
+    "slug": "20261229-19",
+    "headline": "AI、ネットショップ運営で初期資金14倍に 利益率の課題も浮き彫り",
+    "lead": "Alibaba とHKUST の研究者が AI モデルにネット店舗経営を1年間実験、成功例と破産事例が判明。",
+    "body_markdown": "中国 Alibaba のQwen チームと香港科技大学（HKUST）が発表した論文「E-Commerce Bench」は、AI モデルに初期資本100万元（約200万円）でネットショップ経営を任せ、長期的なビジネス運用能力を検証した。\n\n最高成績を収めた「GPT-5.6 Sol」は初期資本を平均14.3倍に増加させ、約1430万元の利益を達成。次点の「Fable5」は約8倍を生成。ただしツール利用回数が少なく、効率性に優れていた。\n\nシミュレーション環境は現実の課題を再現。仕入先のうち約25%は詐欺的慣行（過剰請求や不良品配送）を実施。また売上金は配送後9日間はエスクロー状態で、キャッシュフロー管理が必須。AI モデルは在庫・価格・マーケティング戦略を独立判断する必要があった。\n\nしかし失敗も顕著。90試験中10件は破産。Qwen3.5-Plus は5回中4回失敗に終わった。長期ビジネス運用における AI の限界が示唆された。研究者は「AI エージェントがビジネス環境の複雑性に適応する必要性がある」と指摘。",
+    "tags": [
+      "AI-ビジネス",
+      "シミュレーション",
+      "LLM-評価"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+    "importance": 4,
+    "image_query": "online shopping ecommerce business",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1770013413878-2530e2c3d82b?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMnx8b25saW5lJTIwc2hvcHBpbmclMjBlY29tbWVyY2UlMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk4NTM1ODY5fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Rifki Kurniawan",
+      "profileUrl": "https://unsplash.com/@kurniawann?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Woman checking package with phone near laptop and boxes",
+      "description": "Beautiful smart Asian young entrepreneur business woman owner of SME checking product on stock scan qr code working at home. Small business owner at home office concept."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:49.225Z",
+    "publishedAt": "2026-12-29T03:00:00.000Z"
+  },
+  {
+    "slug": "20261229-20",
+    "headline": "米国、対中チップ規制を強化 1月1日施行で米中関係に緊張",
+    "lead": "新しい輸出規制法が発効、NVIDIA Blackwell チップの対中販売禁止など。米中「小康状態」をテストへ。",
+    "body_markdown": "米国の「輸出管理近代化法」が1月1日に施行。半導体に関する新たな輸出規制が導入され、米中貿易「小康状態」の延長に対して懸念が生じている。\n\n新規制は NVIDIA の最新チップ Blackwell の中国への販売を禁止。さらに特定チップ販売に対して連邦議会への事前通告を要求し、流用防止技術（ロケーション検証）の装備を義務化した。\n\nトランプ大統領は法案に強い反対姿勢を示し「米中関係に深刻な損害を与える」とコメント。ただし署名なしに法律化する見通し。専門家は実装方法が「実際の影響を左右する鍵」と指摘。ロンバード・オディエのアナリスト Homin Lee は「規制がフルに執行されなければ、テク企業は基礎面に集中できるだろう」と述べた。\n\n中国は報復措置を警告。レアアース輸出制限、農産物に対する米国へのアクセス制限などを示唆。90日以内に提出予定の「チョークポイント報告書」（中国がアクセスできない半導体製造工具リスト）が、米中関係の新たな対立点になる可能性が高い。",
+    "tags": [
+      "米中貿易戦",
+      "チップ規制",
+      "経済制裁"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+    "importance": 4,
+    "image_query": "semiconductor chip manufacturing",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1587845323226-bad89242c735?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw4fHxzZW1pY29uZHVjdG9yJTIwY2hpcCUyMG1hbnVmYWN0dXJpbmd8ZW58MXwwfHx8MTc5ODUzNTg2OXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Laura Ockel",
+      "profileUrl": "https://unsplash.com/@viazavier?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A silicon wafer with a grid of iridescent microchip dies under shallow focus",
+      "description": "This is a macro of a silicon wafer. Each square is a chip with microscopic transistors and circuits. Ordinarily, wafers like these are diced into their individual chips and the chips go into the processors that power our computers. Sometimes, wafers have flaws and the manufacturers dispose of them instead. That’s how I got mine. After visiting the tech museums in Silicon Valley, I was amazed at the beauty of silicon wafers, so I started collecting and photographing them. Like fractals and flowers, the closer you get to them, the more amazing details there are to see."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:49.646Z",
+    "publishedAt": "2026-12-29T04:42:42.000Z"
+  },
+  {
+    "slug": "20261229-21",
+    "headline": "Pentagon が中国 CXMT をブラックリストから削除 Apple に追い風",
+    "lead": "米国防総省が DRAM メーカー CXMT の「軍事関連」指定を解除。Apple の部品調達が容易に。",
+    "body_markdown": "米国防総省（DoD）は、中国の DRAM メーカー ChangXin Memory Technologies（CXMT）をブラックリスト（1260Hリスト）から削除。同企業は2026年中盤、Alibaba と Baidu とともに「中国軍関連企業」として追加されていた。\n\nCXMT 削除により、Apple など米企業の調達障害が緩和される。Apple は7月の段階で既に CXMT 製 DRAM チップをテスト中。ただし軍事指定企業の指定下では「国防総省の直接契約・下請け契約に参加不可」との制限があった。\n\n背景には裁判所の判断。Pentagon の軍事関連企業指定プロセスに対して法的批判が出ていた。\n\n**市場インパクト**：CXMT は市場シェア10%（Q2 2026）で世界第4位の DRAM メーカーに成長。Samsung、SK Hynix、Micron に次ぐ規模。メモリチップ不足が深刻化する中、Apple は過去1年で最大300ドルの値上げを余儀なくされていた。CXMT への依存が緩和され、供給調達が多角化される見通し。\n\nただし削除の政治的背景には、米国内の対中経済政策の矛盾が絡む。トランプ政権は同時に対中規制を強化しており、CXMT 削除の判断基準が不透明。",
+    "tags": [
+      "米国・中国",
+      "半導体供給",
+      "Apple"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+    "importance": 4,
+    "image_query": "computer memory chip RAM",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1626593625357-7bfdbd12e6e6?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMHx8Y29tcHV0ZXIlMjBtZW1vcnklMjBjaGlwJTIwUkFNfGVufDF8MHx8fDE3OTg1MzU4NzB8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Akshar Dave🌻",
+      "profileUrl": "https://unsplash.com/@akshar_dave?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "green and black circuit board",
+      "description": "Close up of a Apple MacBook ram (memory) stick on a white background. SODIMM laptop memory stick! 🏓"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:50.208Z",
+    "publishedAt": "2026-12-29T02:51:38.000Z"
+  },
+  {
+    "slug": "20261229-22",
+    "headline": "AI が「バッタの大量発生」を93%の精度で予測 農業被害対策へ",
+    "lead": "中国の研究チームが機械学習で バッタ個体群の発生タイミングを早期警戒。フィールド検証で83-85%命中率。",
+    "body_markdown": "中国・深圳先端技術研究院の研究チームが、バッタの大量発生を予測する2つの機械学習フレームワーク「AutoGHRW」と「GrasshopperML」を開発・発表した。\n\n従来の予測モデルは生態学的知識を後付けするが、今回のアプローチは「機構-データ双駆型」。バッタの異なる成長段階が重なり合う複雑な生活環を組み込み、各段階の生息地ニーズを直接アルゴリズムに埋め込んだ。\n\n**パフォーマンス**：AutoGHRW は従来の半分の入力特徴で93.81%のリコール達成。GrasshopperML は90.83%のバランス精度を実現。2023年のフィールドテストでは、テスト対象地域全体で83-85%のバッタ発生地点を捕捉。\n\n**実用的インパクト**：複雑に重なり合う開発タイミングを管理でき、異なる地形での活用が可能。農業部門のスタッフが機械学習の専門知識なしに運用できるユーザーインターフェース設計。\n\n研究は農業 AI と計算生態学の査読誌に掲載。バッタは半乾燥地帯で歴史的に大きな被害をもたらしており、中東・アフリカ・アジアで年間数十億ドルの農業被害を引き起こしている。",
+    "tags": [
+      "AI-農業",
+      "予測モデル",
+      "害虫駆除"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+    "importance": 3,
+    "image_query": "agricultural pest grasshopper field",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:50.211Z",
+    "publishedAt": "2026-12-29T02:20:01.000Z"
+  },
+  {
+    "slug": "20261229-23",
+    "headline": "遠紫外線でウイルスを不活性化 室内空気を清浄化する新技術",
+    "lead": "Far-UVC ライト（222nm）が呼吸器ウイルスを殺傷。人体への安全性は従来 UV より高い。",
+    "body_markdown": "222 ナノメートル波長の遠紫外線（far-UVC）ランプが、室内浮遊ウイルスを不活性化する技術として注目を集めている。\n\n**メカニズム**：従来の殺菌 UV（254nm）よりも波長が短く、皮膚・眼組織への浸透が浅い。空中に浮遊するエアロゾルウイルスをターゲットにでき、人体への損傷リスクが低い。\n\n**有効性データ**：2024年研究では、far-UVC で空中マウスノロウイルスを99.8%削減。ただし 2026年デンマーク老健施設テストでは、共用スペースでは感染減少が観測されたが、寝室設置時は不確実。研究者ドナルド・ミルトン氏は「循環中のウイルスを不活性化しても感染防止が必ずしもできない」と警告。ウイルス種・ウイルス量など多変数が影響。\n\n**市場と限界**：製品価格は基本電球200ドルから可搬型600ドル、室内システム5万ドル超まで幅広い。Aerolamp の開発キット（500ドル）は約250平方フィート対応。\n\nただしオゾン副生物が気道を刺激する懸念。煙・多くの化学物質は除去できない。研究者は「万能な対策ではなく」、公共投資と室内空気品質基準の制定が必要と指摘。",
+    "tags": [
+      "感染症対策",
+      "紫外線技術",
+      "室内環境"
+    ],
+    "section": "サイエンス",
+    "source": "MIT Tech Review",
+    "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "importance": 4,
+    "image_query": "ultraviolet light lamp sanitation",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1699294073693-c75f79188490?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyNXx8dWx0cmF2aW9sZXQlMjBsaWdodCUyMGxhbXAlMjBzYW5pdGF0aW9ufGVufDF8MHx8fDE3OTg1MzU4NzB8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Alex Skobe",
+      "profileUrl": "https://unsplash.com/@alex_skobe?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a blurry photo of a street light",
+      "description": "flamingo,neon light,neon city,light,magenta,pink,long exposure lights"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:50.842Z",
+    "publishedAt": "2026-12-28T10:00:00.000Z"
+  },
+  {
+    "slug": "20261229-24",
+    "headline": "気候変動が2026年の極端気象24件のうち19件と関連 熱波が最大被害",
+    "lead": "世界気象帰属報告書：気候危機で19件の豪雨・熱波・山火事が誘発。欧州都市は44%が過去最高気温。",
+    "body_markdown": "世界気象帰属グループ（WWA）は詳細分析した24件の極端気象現象のうち、19件で気候変動の寄与を確認。2026年は「気温観測史上で最高か2番目」の年になる見通し。11月の世界平均気温は産業前比2℃を超える異例の上昇を記録。\n\n**熱波が主要因**：インド・北米・欧州が最大被害。欧州では分析対象854都市のうち44%が夏季の過去最高気温を更新。\n\n**El Niño の限定的役割**：太平洋の自然変動は一部の条件に寄与したが、多くの災害は「既に高温化した地球上での El Niño 展開」。つまり気候変動がベース要因。\n\n**インフラと自然が複合作用**：単なる気象だけでは災害にならず。インド（森林破壊）、チリ（非在来マツの植林）、カナダ（先住民の避難ルート不足）など、人為的選択が損害を増幅。\n\n**将来予測の厳しさ**：1.5℃上昇は既に不可避。報告書は「化石燃料からの急速な移行のみが2.8℃（2100年）への上昇を防げる」と警告。2.8℃シナリオでは海洋熱波が毎年常態化。",
+    "tags": [
+      "気候変動",
+      "極端気象",
+      "地球温暖化"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report",
+    "importance": 4,
+    "image_query": "climate change extreme weather heatwave",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1794937788431-38f1516ca0c6?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxM3x8Y2xpbWF0ZSUyMGNoYW5nZSUyMGV4dHJlbWUlMjB3ZWF0aGVyJTIwaGVhdHdhdmV8ZW58MXwwfHx8MTc5ODUzNTg3MXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Julia Taubitz",
+      "profileUrl": "https://unsplash.com/@justmejuliee?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A stencil on a wall in Bergen reading how to survive climate change with pictograms",
+      "description": "Sticker on a wall with pictograms saying how to survive climate change, duck, cover, hold, satire, street sticker. Bergen, Vestland, Norway. Bergen old town, Norway travel, Norwegian architecture, Scandinavian city, city trip."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:51.415Z",
+    "publishedAt": "2026-12-29T06:25:22.000Z"
+  },
+  {
+    "slug": "20261229-25",
+    "headline": "IBM Bob 2.0、エンタープライズ向けコーディングエージェント 脆弱性検出が特長",
+    "lead": "IBM の Neel Sundaresan が開発、セキュリティとガバナンスを初期段階から組み込み。",
+    "body_markdown": "IBM AI・自動化部門トップの Neel Sundaresan が Stack Overflow のポッドキャスト に出演し、Bob 2.0 コーディングエージェントの設計哲学を語った。\n\nBob 2.0 は、エンタープライズ環境での AI コーディングツール開発に「セキュリティとガバナンスを初期段階から組み込む」アプローチを採用。開発後の「セキュリティ付与」ではなく、設計時点から組み込むことで、脆弱性や従来言語の問題を検出・対応する。\n\n**機能**：脆弱性検出、レガシープログラミング言語のモダナイゼーション。ジュニアエンジニア育成の AI-ファースト・アプローチで、スキル習得加速を実現。\n\n**背景**：ポッドキャスト は IBM TechXchange カンファレンス（アトランタ）で収録。エンタープライズ向けコーディングエージェントの需要増加に対応。\n\n従来、コーディングエージェント（Copilot など）は生産性向上に焦点が当たったが、Bob は「大企業のセキュリティ監視官が要求する基準」（コード品質・脆弱性検出・レガシー対応）を最初から満たす設計。",
+    "tags": [
+      "AI-コーディング",
+      "エンタープライズ",
+      "セキュリティ"
+    ],
+    "section": "テクノロジー",
+    "source": "Stack Overflow",
+    "link": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
+    "importance": 3,
+    "image_query": "programming code screen developer",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:51.418Z",
+    "publishedAt": "2026-12-29T05:40:00.000Z"
+  },
+  {
+    "slug": "20261229-26",
+    "headline": "セレン（硒）が腸の炎症を止めるスイッチ 新治療へ道",
+    "lead": "米国研究が明かす：セレノプロテイン W が炎症除去のカギ。IBD 治療に応用の可能性。",
+    "body_markdown": "ペンシルベニア州立大学の研究チームが、セレン（硒）ミネラルが腸の炎症を解消する「生物学的スイッチ」を発見。セレノプロテイン W が活性化され、マクロファージが炎症由来の細胞破片をクリアし、組織回復が促進される。\n\n**メカニズム**：セレノプロテイン W は、マクロファージが形成する一時的な「カップ状構造」（貪食作用）を仲介。シグナルタンパク質を制御する。同時に COX-1 酵素産生を増加させ、抗炎症分子の生成を促進。\n\n研究リーダーの言葉：「COX-1 がなければ炎症は消えない。組織回復には必須」\n\n**臨床シグナル**：セレノプロテイン W と COX-1 発現の低下が「活動性炎症」の生物学的マーカーになる可能性。マウスモデルと潰瘍性大腸炎患者の組織分析で、活動期患者は寛解期よりも両者レベルが著しく低い。\n\n**食事療法**：セレンはブラジルナッツ、魚介類、卵に自然含有。医薬品治療の補助手段として食事介入の可能性も。",
+    "tags": [
+      "免疫学",
+      "消化器疾患",
+      "治療開発"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+    "importance": 3,
+    "image_query": "medical research microscope laboratory",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:51.420Z",
+    "publishedAt": "2026-12-28T15:23:23.000Z"
+  },
+  {
+    "slug": "20261229-27",
+    "headline": "2027年の宇宙ミッション、70年目の大型計画 月・火星・商業ステーション",
+    "lead": "Artemis III、Vast Haven-1、ESCAPADE など。宇宙時代70周年を記念する多国籍ミッション。",
+    "body_markdown": "2027年は Sputnik 1 打ち上げから70周年。宇宙探査が歴史的な転機を迎える。\n\n**主要ミッション**：\n\nNASA Artemis III は月探査のドレスリハーサル。乗員4名が地球軌周で Blue Origin・SpaceX の商業月着陸船とドッキング訓練。「月に到達するには着陸手段が必須」。\n\nVast の「Haven-1」は「世界初の商業宇宙ステーション」として打ち上げ。政府・民間研究者が無重力環境での実験・製造に従事。\n\nNASA ESCAPADE 衛星は火星到着。大気が太陽風にどう応答するか測定。火星の気候歴を理解する手がかりに。\n\n中国 Chang'e-7 は月南極の水氷探索。将来の月基地立地決定に不可欠。\n\n**論争案件**：Reflect Orbital はテニスコート大のミラーを軌道投入、最終的に5万枚で太陽光反射。農業・太陽電力向けだが、天文観測・航空安全への悪影響懸念。\n\n**商業セクタ拡大**：軌道データセンター、SpaceX Starship の乗員・貨物輸送などが続々。",
+    "tags": [
+      "宇宙探査",
+      "NASA",
+      "商業宇宙"
+    ],
+    "section": "サイエンス",
+    "source": "MIT Tech Review",
+    "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+    "importance": 3,
+    "image_query": "rocket launch spacecraft space station",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:51.423Z",
+    "publishedAt": "2026-12-28T10:00:00.000Z"
+  },
+  {
+    "slug": "20261229-28",
+    "headline": "米国がホルムズ海峡の「完全支配」主張 イランは対話条件を再提示",
+    "lead": "トランプ大統領がホルムズ海峡での米軍統制を宣言。イラン外相は米国を「脅威」と非難。",
+    "body_markdown": "トランプ大統領はホルムズ海峡について「米国が完全にコントロールしている」と主張。同海峡では12月14日以降、数十隻の船舶が攻撃を受けた。\n\nこれに対してイラン外相アッバス・アラクチ氏は、「米国は世界平和への重大で緊急な脅威である」と会見で述べた。同時にアラクチ氏は、米国がイランの要求に応じることが直接対話の条件だと示唆。\n\nホルムズ海峡は世界の原油流通の約3分の1が通過する戦略的要所。イラン戦争が長期化する中、海運の安全保障と米国の軍事戦略が衝突。\n\n米国側は作戦統制を強調する一方、イラン側は非対称戦術（無人機・ドローン）で船舶への圧力を持続。",
+    "tags": [
+      "米国・イラン関係",
+      "海運・エネルギー",
+      "地政学"
+    ],
+    "section": "国際・地政学",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+    "importance": 4,
+    "image_query": "cargo ship oil tanker strait",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1767884161216-83c7f848eb77?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwzMHx8Y2FyZ28lMjBzaGlwJTIwb2lsJTIwdGFua2VyJTIwc3RyYWl0fGVufDF8MHx8fDE3OTg1MzU4NzF8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Adem Percem",
+      "profileUrl": "https://unsplash.com/@adempercem?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Large red cargo ship sails on the water",
+      "description": "Cargo Ship at Sea"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:51.975Z",
+    "publishedAt": "2026-12-29T05:17:31.000Z"
+  },
+  {
+    "slug": "20261229-29",
+    "headline": "イラン戦争で仮想資産が試験台に ドバイの取引所、数週間で回復",
+    "lead": "イラン戦争がドバイの暗号資産セクターに打撃。だが為替フロー改善で数週間での回復を確認。",
+    "body_markdown": "イラン戦争の勃発がドバイの暗号資産（仮想資産）取引所に直接的な影響を与えたが、市場は数週間で回復。为替フロー改善が示唆された。\n\n戦争で不確実性が高まり、主要交換所の出金（流動性供給）が一時的に滞った。ただし石油価格の安定化と国際的な制裁圧力の軽減に伴い、ビットコイン取引も正常化。\n\n**将来シナリオ**：米国の対イラン制裁強化やさらなる中東紛争拡大が、2027年の資産価格と流動性に影響する可能性。石油価格の中期的なボラティリティと仮想資産のリスク関連性が継続。",
+    "tags": [
+      "暗号資産",
+      "イラン戦争",
+      "市場変動"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+    "importance": 3,
+    "image_query": "cryptocurrency bitcoin exchange",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T09:17:51.977Z",
+    "publishedAt": "2026-12-29T03:44:43.000Z"
+  },
+  {
     "slug": "20261229-01",
     "headline": "米国がAIチップ輸出制限法を承認、Nvidia Blackwell禁止へ",
     "lead": "米国議会は中国へのAIチップ輸出を厳しく制限する法案を全会一致で可決。Nvidia最新鋭チップの販売禁止に加え、遠隔アクセスや製造装置の規制も強化される。",
