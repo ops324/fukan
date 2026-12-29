@@ -1,5 +1,340 @@
 [
   {
+    "slug": "20261230-01",
+    "headline": "国連、米国のキューバ攻撃を国際法違反と指摘",
+    "lead": "米国がキューバ攻撃後、国連安保理で中露仏を含む各国がウォルツ大使の正当化主張に反発。",
+    "body_markdown": "12月28日に米国がキューバ・ハバナを攻撃したことを受け、国連安保理は29日の緊急会合で米国に厳しい指摘が相次いだ。\n\n国連事務総長アントニオ・グテーレスは攻撃を「国際法違反」と明言。常任理事国の中国、ロシア、フランスも同調した。ロシア大使はラテンアメリカへの支配的態度を19世紀の「モンロー・ドクトリン」に例えて批判。中国大使は米国による過去のベネズエラ・イラン作戦も違反だと指摘した。\n\nイギリスの代表は「国際法を正当化する証拠が見当たらない」と述べ、米国の主張に疑問を呈した。キューバの大使は攻撃を「根拠なき侵略」と非難し、攻撃的兵器は保有していないと主張した。\n\n一方、米国のマイク・ウォルツ大使は「大統領は司令官の責務を果たした」と述べ、キューバの脅威から自国を守る防衛的措置だと主張。国際的には孤立した状況が浮かび上がった。\n\n**なぜ重要か**  \n米国が一国で軍事行動を展開し国連で孤立する事態は、国際秩序の揺らぎを象徴している。冷戦後の紛争時の合意形成メカニズムの機能不全が懸念される。",
+    "tags": [
+      "キューバ",
+      "国連",
+      "国際法",
+      "米国",
+      "地政学"
+    ],
+    "section": "国際・地政学",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+    "sources": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+        "name": "Al Jazeera"
+      }
+    ],
+    "importance": 5,
+    "image_query": "UN security council meeting diplomacy",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1760228604788-db8a36d5c1a3?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyOHx8VU4lMjBzZWN1cml0eSUyMGNvdW5jaWx8ZW58MXwwfHx8MTc5ODU3OTAwNHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Avesta",
+      "profileUrl": "https://unsplash.com/@avesta1?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Security guard watches over a gathering under a tent"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:44.616Z",
+    "publishedAt": "2026-12-29T20:52:58.000Z"
+  },
+  {
+    "slug": "20261230-02",
+    "headline": "AI企業CEO、2月に米下院で証言へ—規制機運高まる",
+    "lead": "民主党主導の下院委員会がMusk, Altman, Zuckerbergら最大手CEO5人を招致。AI安全性に関する公開法廷戦。",
+    "body_markdown": "米国下院エネルギー・商務委員会のフランク・パローネ民主党議長は29日、主要AI企業のトップら5人が2月9日の公開聴聞会で証言することを発表した。\n\n召喚対象はイーロン・マスク、サム・オルトマン（OpenAI）、マーク・ザッカーバーグ（Meta）、ダリオ・アモデイ（Anthropic）、スンダル・ピチャイ（Google）。AIの安全性と規制のあり方が論点となる。\n\n背景にあるのは2026年の中間選挙で民主党が「テック企業への規制」を公約に掲げ、下院・上院で多数派を奪還したこと。AI企業によるデータセンター急増に伴う電力料金の高騰や、テック大手の政治影響力への国民の懸念が投票行動を左右した。\n\n民主党はAIの労働市場への影響やバイアス問題、安全性保証の欠如に関する立法を準備中。フロンティアAI企業の責任者を直接審議の場に引き出し、業界の説明責任を求める戦略だ。法案成立には大統領の署名が必要だが、現在の政治的力学ではAI規制が主流化しつつある。\n\n**なぜ重要か**  \n世界で最初に大型AI企業を法廷で吊るし上げる試みが米国で動く。結果次第では欧州やアジアの規制にも波及し、AI産業の開発速度と安全性のバランスが国家的に問われることになる。",
+    "tags": [
+      "AI規制",
+      "下院",
+      "OpenAI",
+      "Anthropic",
+      "Meta"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+    "importance": 5,
+    "image_query": "congressional hearing testimony",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1656702063681-2440234a1240?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw0fHxjb25ncmVzc2lvbmFsJTIwaGVhcmluZyUyMHRlc3RpbW9ueXxlbnwxfDB8fHwxNzk4NTc5MDA1fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Pete Alexopoulos",
+      "profileUrl": "https://unsplash.com/@pete_a?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a room with a green curtain and a podium with a painting on it",
+      "description": "Lieutenant Governor's desk on the floor of the Texas Senate at the Texas State Capitol."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:45.214Z",
+    "publishedAt": "2026-12-29T19:01:43.000Z"
+  },
+  {
+    "slug": "20261230-03",
+    "headline": "Google、2026年60件の発表を総括—Gemini 4から新型Pixelまで",
+    "lead": "GoogleがAI、検索、端末における月別の重要発表を公式ブログで公開。年間ロードマップの集約版。",
+    "body_markdown": "Googleは29日、2026年の主要発表60件を月別タイムラインでまとめたブログを公開した。AI、検索、端末分野における同社の進化軌跡を記録する内容。\n\nAI分野では新モデル「Gemini 4」と音声・映像対応の「Gemini Omni」の投入を記録。検索では「AI Mode」と「Search Live」による生成型検索の商用化を列記。端末では「Pixel 11」シリーズと各種ウェアラブル製品の投入も掲載されている。\n\n通年を通じてGoogleが強調するテーマは「AI統合の日常化」だ。検索エンジン、スマートフォンOS（Android）、クラウドサービス（Workspace）、ブラウザ（Chrome）といった主要プロダクト群に生成AIを組み込み、ユーザーの日々の操作をAIで増幅する戦略が貫かれている。\n\n同社は2026年を「AI実装元年」と位置づけ、基礎研究から消費者向けサービスへの転換が加速した年として定義。競合のOpenAI、Meta、Anthropic、MicrosoftなどとのAI競争が激化する中で、スケール感の大きさを市場に示す狙いがある。\n\n**なぜ重要か**  \nテック大手の技術ロードマップは業界全体のトレンドシグナルになる。Googleが検索・OS・クラウドの一体化でAI価値を吸い上げる戦略は、今後の消費者向けAI競争の主軸になりそうだ。",
+    "tags": [
+      "Google",
+      "AI",
+      "Gemini",
+      "Pixel"
+    ],
+    "section": "AI",
+    "source": "Google AI",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "importance": 4,
+    "image_query": "ai technology innovation",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.width-1300.png",
+      "credit": "Google",
+      "creditUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:45.738Z",
+    "publishedAt": "2026-12-29T15:00:00.000Z"
+  },
+  {
+    "slug": "20261230-04",
+    "headline": "Googleの従業員認証情報からGeminiコード盗難—セキュリティ侵害報告",
+    "lead": "GoogleがSEC提出書類でGeminiのコード流出を明かす。テスト環境から盗まれた可能性。",
+    "body_markdown": "Googleは29日、米証券取引委員会(SEC)への提出書類で、攻撃者が従業員のパスワードを盗んで同社のテスト環境から、人気AIモデル「Gemini」2種類のコード一部を持ち出したことを明かした。\n\n侵害は先週内に発生。外部の攻撃者が従業員の認証情報を不正使用して社内ネットワークに侵入し、テスト用の開発環境からコード・データを抜き取ったという。本番環境への侵入確認はないと Googleは述べたが、同社の最先端AIモデルの一部ソースコードが外部に流出した可能性がある。\n\nGemini は OpenAI の ChatGPT、Meta の Llama に並ぶ主要な大規模言語モデルで、同社の検索やクラウドサービスに統合されている。コードが流出した場合、競合企業や悪意ある第三者が脆弱性を探索したり、模造品を作製するリスクが生じる。\n\nGoogleは影響範囲の調査を進めており、顧客への通知準備を検討中。同社は従業員向けセキュリティ教育を強化し、今後の侵害防止策を講じる予定だと述べた。大型AI企業のサプライチェーン攻撃の成功例として、業界全体に警戒を促すインシデントになっている。\n\n**なぜ重要か**  \nAIモデルはその学習・推論ロジックがソースコードの中核であり、流出は競争優位性の喪失に直結する。今後のAI企業は従業員の認証管理を含むセキュリティ体制が競争力の一部になることが示唆される。",
+    "tags": [
+      "セキュリティ",
+      "Google",
+      "Gemini",
+      "コード盗難"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "importance": 4,
+    "image_query": "cyber security breach",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1623018035782-b269248df916?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyNnx8Y3liZXIlMjBzZWN1cml0eSUyMGJyZWFjaHxlbnwxfDB8fHwxNzk4NTc5MDA2fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "David Pupăză",
+      "profileUrl": "https://unsplash.com/@davidpupaza?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Red error messages on a black computer screen indicating blocked web resources"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:46.381Z",
+    "publishedAt": "2026-12-29T19:44:35.000Z"
+  },
+  {
+    "slug": "20261230-05",
+    "headline": "SonyのPlayStationが顧客データで無断AI学習—9月以降、通知は先月",
+    "lead": "SonyがPlayStationアカウントから個人データを継続的に吸上げAI訓練に使用。プライバシー懸念。",
+    "body_markdown": "ソニーは従来非公開だったプライバシー方針の更新を通じて、PlayStation ユーザーの個人データをAI・機械学習モデルの訓練に使用していることが明らかになった。データ利用は9月29日から開始されていたが、ユーザーへの通知は12月26日と大幅に遅れた。\n\nSony が自動収集するデータはアカウント情報、ゲームプレイ履歴、デバイス仕様、ネットワーク行動など幅広い項目に及ぶ。同社は利用目的を「AI・機械学習モデルの開発・訓練」と明記したが、ユーザーが同意する機会はなく、事後的な通知のみとなっている。\n\n業界では Meta（Facebook）や Amazon も類似のデータ利用を進めており、テック大手による個人データの生成AI学習への活用が常態化しつつある状況を示している。ただしSonyの場合、ゲームアクティビティまで学習対象に含めることで、娯楽領域での行動予測や嗜好プロファイリングが可能になる点が特徴的だ。\n\n消費者団体からはプライバシー侵害の疑いで声が上がっており、一部地域での規制当局の調査が検討されている。欧州のGDPRでは同意なしの個人データ利用が原則禁止であり、ソニーが欧州市場での対応修正を余儀なくされる可能性もある。\n\n**なぜ重要か**  \nテック大手が生成AI学習用の「データ採掘」を進める中、ゲーム・デバイスといった個人生活に密着した領域からの吸上げが常態化する懸念が高まっている。規制と企業慣行のギャップが今後の焦点になる。",
+    "tags": [
+      "プライバシー",
+      "Sony",
+      "AI学習",
+      "個人データ"
+    ],
+    "section": "AI",
+    "source": "The Verge",
+    "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "importance": 4,
+    "image_query": "data privacy digital surveillance",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1557597774-9d273605dfa9?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwzfHxkYXRhJTIwcHJpdmFjeSUyMGRpZ2l0YWwlMjBzdXJ2ZWlsbGFuY2V8ZW58MXwwfHx8MTc5ODU3OTAwNnww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Lianhao Qu",
+      "profileUrl": "https://unsplash.com/@lianhao?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "assorted-color security cameras"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:47.008Z",
+    "publishedAt": "2026-12-29T13:57:14.000Z"
+  },
+  {
+    "slug": "20261230-06",
+    "headline": "地球のプレート移動を実証から40年—スウェーデン望遠鏡の歴史的成果",
+    "lead": "1986年、スウェーデンとMITの研究チームが初めて年1.7センチの大陸移動を計測。地球観測の基礎。",
+    "body_markdown": "スウェーデンのオンサラ宇宙天文台（Onsala Space Observatory）は、1986年に米国とスウェーデンの共同研究チームがラジオ望遠鏡を使用してプレートテクトニクスの直接計測に初めて成功してから40年を迎えた。\n\n研究チームはチャルマース工科大学とMITの研究者で構成。スウェーデンの20メートル望遠鏡と米国の望遠鏡を使い、非常に高い精度でプレート移動を測定した。結果として北米プレートとユーラシアプレートの相対移動が年1.7センチメートルであることを実証した。\n\nこの成果はプレートテクトニクス理論を観測的に確認した初の例となり、地球内部構造の理解に革新をもたらした。その後、ラジオ望遠鏡による測地学（VLBI技術）は地球観測の重要な手段となり、現在では地球規模の位置決定、地殻変動の監視、気候変動の追跡に活用されている。\n\nオンサラ天文台の望遠鏡精度は、現在のGPS衛星ネットワークやグローバルな地震監視システムの基礎技術になった。研究チームはこの40周年の記念に、過去40年間の測定記録をアーカイブとして公開する予定。\n\n**なぜ重要か**  \n人間が動く地球を直接測定できるようになった瞬間は、地球科学史の転機だ。その技術的遺産が今も防災・気候監視に使われ、科学の累積性を体現している。",
+    "tags": [
+      "地球科学",
+      "天文学",
+      "プレートテクトニクス",
+      "測地学"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
+    "importance": 3,
+    "image_query": "radio telescope observatory",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:47.028Z",
+    "publishedAt": "2026-12-29T18:40:01.000Z"
+  },
+  {
+    "slug": "20261230-07",
+    "headline": "英国「キューバ攻撃を支持できない」—トランプ政権に異を唱える",
+    "lead": "バーナム首相が米国の軍事行動に慎重姿勢。国際法上の根拠示されず。",
+    "body_markdown": "英国のアンディ・バーナム首相は29日、米国のキューバ攻撃について「支持することはできない」と述べ、公式な異議を表明した。\n\nバーナム氏はロンドンで記者会見を開き、米国の説明に納得できていないことを明言。「政府は国際法を正当化する証拠を見ていない」とし、トランプ大統領の行動に対して慎重な立場を崩さなかった。同盟国でありながら、英国政府は米国の単独行動を暗黙支持しない方針を示唆している。\n\n英国は NATO の一員であり、伝統的に米国と密接な軍事関係を持つ。しかし冷戦後の国際法体制では、国連安保理の許可なき単独軍事行動は国際法上の疑義を招く。英国は欧州同盟国と足並みを揃える必要と、米国との関係維持の狭間で慎重な対応を取らざるを得ない状況にある。\n\nバーナム政権はキューバとの平和的対話と国連での紛争解決を促す立場を表明。複数の欧州指導者も同様の懸念を示しており、米国の一国主義的な対応が国際的な反発を招いている。\n\n**なぜ重要か**  \n米国の最も親密な同盟国である英国さえもが異を唱える事態は、米国の対キューバ行動が国際的合意基盤を欠いていることを示唆している。今後の米欧関係に影響する可能性がある。",
+    "tags": [
+      "英国",
+      "キューバ",
+      "米国",
+      "同盟国",
+      "国際法"
+    ],
+    "section": "政治",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+    "importance": 3,
+    "image_query": "political press conference international diplomacy",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:47.029Z",
+    "publishedAt": "2026-12-29T18:57:39.000Z"
+  },
+  {
+    "slug": "20261230-08",
+    "headline": "日本の新駐ロシア大使、北海道新聞記者の即時解放を求める",
+    "lead": "宇山大使がモスクワ外務省と会談。報道の自由と日本国民の保護を強調。",
+    "body_markdown": "日本の新駐ロシア大使・宇山大使は29日、ロシア外務省の高官と会談し、ロシアの治安機関に拘束されている北海道新聞の記者の即時解放を強く求めた。\n\n宇山大使は外務省での正式な会議を通じて、当該記者の人道的扱いと速やかな解放を促す日本政府の公式立場を伝えた。北海道新聞は日本国内で有力メディアであり、記者の拘束は日本政府にとって政治的課題となっている。\n\n拘束の背景は不明だが、ロシアでの報道活動が制限される中での日本人記者の扱いは、日露関係における人権問題として認識されている。日本政府は外交ルートを通じて解放交渉を進めており、同時にロシアの治安機関に対して人道的配慮を求めている。\n\n着任直後の新大使が解放要求を最優先課題として掲げた背景には、日本国内での報道の自由を重視する政策姿勢がある。ロシア政府の対応が今後の日露関係に影響する可能性がある。\n\n**なぜ重要か**  \n記者の拘束は報道の自由と国民の権利に関わる普遍的な課題だ。大国の情報統制と日本の価値観が衝突する場面において、外交交渉がどのように機能するかが試されている。",
+    "tags": [
+      "日本",
+      "ロシア",
+      "報道の自由",
+      "外交",
+      "北海道"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
+    "importance": 3,
+    "image_query": "diplomatic meeting international relations",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:47.030Z",
+    "publishedAt": "2026-12-29T20:53:38.000Z"
+  },
+  {
+    "slug": "20261230-09",
+    "headline": "航空機排出物が成層圏に蓄積—硫黄濃度が通常の5倍以上",
+    "lead": "10年間の観測から判明。ジェット燃料の燃焼生成物が地球規模で上層大気を変化させている。",
+    "body_markdown": "商用航空業界からの排出物が地球の成層圏に予想以上の影響を及ぼしていることが、10年間にわたる大気観測から明らかになった。\n\n研究チームが航空機搭載計測器で採集した大気試料を分析した結果、ジェット燃料の燃焼生成物である二酸化硫黄（SO2）が北半球の下層成層圏に蓄積していることが判明。その濃度は通常の成層圏の値の5倍以上に達していた。\n\n排出物は航空路の高度（約10,000メートル以上）で放出され、風で流されながら成層圏に到達。硫黄エアロゾルは太陽放射を反射させ、地球規模の放射収支に微細だが継続的な影響を与えている。同時にオゾン層化学にも作用し、大気の化学組成を変化させる可能性がある。\n\n研究は気候変動とエネルギー消費の増加に伴う航空業界の環境負荷を定量化する重要なデータとなった。国際航空業界は2050年の中立化を掲げているが、短期的には排出削減の加速が求められる状況が明らかになっている。\n\n**なぜ重要か**  \n人類の移動手段が地球規模の大気を改変している事実は、気候変動対策の複雑さを象徴している。航空業の成長と環境保全の両立は今後の重要な課題だ。",
+    "tags": [
+      "気候変動",
+      "大気汚染",
+      "航空",
+      "環境"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html",
+    "importance": 3,
+    "image_query": "aircraft sky atmosphere pollution",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:47.031Z",
+    "publishedAt": "2026-12-29T16:20:04.000Z"
+  },
+  {
+    "slug": "20261230-10",
+    "headline": "2027年、株式相場は本当に崩壊するのか—利益成長の「過熱」が懸念",
+    "lead": "エコノミスト誌の経済分析。企業利益の急速な成長が持続不可能な水準に達している。",
+    "body_markdown": "英経済誌『The Economist』は、2027年の株式市場について、表面上は「崩壊しないかもしれない」としながらも、企業利益の成長率が持続不可能な水準に達していることを指摘している。\n\n記事では過去数年間のS&P500や各地域の株価上昇の背景にある企業利益が、加速度的に増加しており、その成長率が歴史的な平均を大きく上回っていることを強調。バリュエーション水準から見ると、現在の株価が利益成長の加速に依存しすぎているリスクがあると指摘する。\n\n特にテクノロジー企業のAI関連プロジェクトへの投資が利益を上回る支出になっているケースが多く、投資効率の悪化が懸念されている。同時に、政策金利の水準やインフレ率の見通しによっては、利益成長の鈍化が企業評価を直撃する可能性がある。\n\nただし記事は必然的な「崩壊」を予測しておらず、むしろ成長ペースの調整と市場の正常化を想定している。2027年の株式市場は「調整局面」の可能性が高く、急落というより緩やかな修正が想定される。\n\n**なぜ重要か**  \n世界経済の起点である株式市場の先行き見通しは、企業投資と雇用に直結する。利益成長の持続可能性が問われる局面は、2027年の経済政策が大きく揺れることを暗示している。",
+    "tags": [
+      "株式市場",
+      "経済",
+      "企業利益",
+      "投資"
+    ],
+    "section": "経済・マネー",
+    "source": "The Economist",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
+    "importance": 3,
+    "image_query": "stock market finance trading",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:47.032Z",
+    "publishedAt": "2026-12-29T17:53:05.000Z"
+  },
+  {
+    "slug": "20261230-11",
+    "headline": "4Dホログラフィーがナノプラスチック脅威を可視化—生態系リスク評価に新展開",
+    "lead": "香港大学の研究チーム、4次元偏光ホログラフィー技術でプラスチック汚染の実態を詳細計測。",
+    "body_markdown": "香港大学の電気・計算機工学部のエドマンド・ラム教授が率いる研究チームは、4次元（4D）偏光ホログラフィー・イメージング・マイクロスコピー（PHIM）という新技術を開発し、ナノプラスチックが生態系に与えるリスク評価を革新する可能性が出てきた。\n\nPHIM技術は微小な粒子（ナノサイズ）の3次元形状と光の偏光特性を同時に計測する。従来の顕微鏡では判別困難なナノプラスチックの形態や材質を詳細に識別でき、水中・土壌・生物組織内での分布を正確に追跡できる。\n\nナノプラスチック汚染は世界規模での環境課題だ。化学繊維や食器から微細化したプラスチック片が生態系に浸透し、魚類から人体まで摂取されている。現在の評価方法では、粒子の全体像を捉えきれず、生態学的リスクの定量化が不十分だった。\n\n今回の技術革新により、プラスチック汚染がどの程度深刻であるか、どのような経路で生物に蓄積するか、どの対策が効果的か、などの科学的根拠が充実する見込み。研究結果は『Advanced Science』誌に掲載された。\n\n**なぜ重要か**  \n目に見えない汚染を見える化する技術は、環境政策の意思決定を変える。ナノプラスチックの実態が解明されれば、素材産業や製造プロセスの規制が強化される可能性がある。",
+    "tags": [
+      "環境",
+      "ナノプラスチック",
+      "技術",
+      "生態系"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
+    "importance": 3,
+    "image_query": "microscope laboratory research science",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:47.033Z",
+    "publishedAt": "2026-12-29T17:00:03.000Z"
+  },
+  {
+    "slug": "20261230-12",
+    "headline": "スマートフォン時代の認知科学—私たちはなぜ目の前を無視するのか",
+    "lead": "Phys.orgの心理学研究。ホリデー休暇にスマホに没頭する人間心理の根拠。",
+    "body_markdown": "ホリデーシーズンに家族と過ごしているはずなのに、スマートフォンに目が離せない人の心理構造を、認知科学の視点から分析する研究が注目されている。\n\n心理学研究によれば、人間は「理由を持たずにスマートフォンを手にする」という一見不合理な行動を繰り返す。見ると決めていない情報に自動的に手を伸ばす行動パターンは、物質的な報酬回路と情報への渇望が脳神経レベルで統合されていることを示唆する。\n\n特に社交的な場面（家族食事、友人との集まり）でスマートフォンに集中することは、単なる「習慣」ではなく、社会的プレッシャーや感情的な不安を緩和する自己防衛メカニズムとして機能しているとの報告もある。\n\n研究は「デジタルウェルネス」の向上に向けた基礎データとなる。目の前の人間関係とデジタル情報のバランスを取るための介入技術や、スマートフォン使用の際の気づきプロセスを設計することが、今後の課題として提示されている。\n\n**なぜ重要か**  \n人間の注意力の配分は、今や脳科学の問題であると同時に、社会設計の問題だ。デジタル文明の中での人間の自由度をどう守るかは、テクノロジー企業の設計思想に左右される。",
+    "tags": [
+      "心理学",
+      "スマートフォン",
+      "認知科学",
+      "デジタルウェルネス"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-people-front.html",
+    "importance": 3,
+    "image_query": "smartphone technology human interaction",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:47.034Z",
+    "publishedAt": "2026-12-29T16:20:02.000Z"
+  },
+  {
+    "slug": "20261230-13",
+    "headline": "政府、外国情報収集機関の創設を本格検討—インテリジェンス機能を強化へ",
+    "lead": "日本政府が来年、外国で情報収集活動を行う組織の設立に向けた検討を加速させる。テロ対策も視野。",
+    "body_markdown": "日本政府は、外国で情報収集活動を行う専門組織の創設に向けた検討を2027年に本格化させる方針を固めた。現在、外務省がテロ関連情報などを散発的に収集しているが、体系的かつ継続的なインテリジェンス機能の強化が課題とされていた。\n\n新組織は「防衛インテリジェンス部門」と呼称される見通しで、外交官や情報分析官で構成。海外の日本大使館に配置され、政治・経済・安全保障に関わる重要情報の収集・分析を担当することになる。\n\n背景にあるのは、東アジアの地政学的リスク増大だ。北朝鮮、中国、ロシアの活動に対する日本政府の可視化能力が不足していることが、防衛白書や国家戦略ドキュメントで指摘されている。現在の散発的情報収集体制では、急速な国際状況の変化に対応できないと判断された。\n\n組織の具体的な規模や予算についてはまだ調整中だが、防衛大臣と外務大臣が協力して体制を設計する方針だ。ただし、個人情報保護や国内での監視権限を巡る国会での議論が予想される。\n\n**なぜ重要か**  \n情報収集能力の強化は、国家が自主性を持つ条件だ。急速に変わる国際秩序の中で、日本政府がどこまで自らの判断で行動できるかが問われている。",
+    "tags": [
+      "日本",
+      "防衛",
+      "情報収集",
+      "インテリジェンス"
+    ],
+    "section": "政治",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261229de99323",
+    "importance": 3,
+    "image_query": "government building politics diplomacy",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:47.041Z",
+    "publishedAt": "2026-12-29T20:16:04.000Z"
+  },
+  {
+    "slug": "20261230-14",
+    "headline": "Netflix『Emily in Paris』シーズン6が初週トップ—12.7百万ビュー記録",
+    "lead": "ドラマ『Emily in Paris』第6シーズン、Netflix Top 10 チャートで初週第1位獲得。",
+    "body_markdown": "ドラマ『Emily in Paris』の第6シーズン（最終シーズン）が、Netflix Top 10 チャートで強力なデビューを果たした。12月21日〜27日の集計期間において、英語圏のテレビカテゴリで第1位を獲得。12.7百万ビューを記録した。\n\nNetflixの視聴定義は「総視聴時間を視聴時間で除算した数値」だが、同シーズンが第1位に登り詰めたことは、ドラマのファン層が依然として強固であることを示唆する。同時に、Netflix オリジナルドラマの競争環境が厳しさを増していることも意味する。\n\nシーズン6は2024年から製作開始され、パリを舞台とした主人公エミリーの恋愛とキャリアの葛藤を軸としている。多くのファンがシーズンの完結に期待を寄せており、配信初週の数字は期待を超えたとレポートされている。\n\nただし、制作費（シーズンあたり数千万ドル）に対するROIは、プラットフォーム企業の経営判断の重要な指標。高視聴数が必ずしも黒字を意味しないため、Netflix の今後のドラマ投資戦略に影響するかは不透明だ。\n\n**なぜ重要か**  \nドラマの成功は、ストリーミング時代のコンテンツ消費とプラットフォーム経営の関係を照らし出す。娯楽産業がどのように規模と質をバランスさせるかの事例になる。",
+    "tags": [
+      "Netflix",
+      "エンタメ",
+      "ドラマ",
+      "視聴統計"
+    ],
+    "section": "エンタメ",
+    "source": "Variety",
+    "link": "https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597/",
+    "importance": 3,
+    "image_query": "drama television series paris",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-29T21:16:47.041Z",
+    "publishedAt": "2026-12-29T20:15:10.000Z"
+  },
+  {
     "slug": "20261229-16",
     "headline": "キューバ攻撃、国際法違反と批判 トランプ政権は「脅威排除」と主張",
     "lead": "米国がキューバの軍事施設を爆撃。トランプ大統領は「完全成功」と述べたが、国連と国際社会は違法性を指摘。",
