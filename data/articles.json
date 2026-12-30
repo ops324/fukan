@@ -1,5 +1,510 @@
 [
   {
+    "slug": "20261231-01",
+    "headline": "Google Geminiコード流出、FBI が調査開始",
+    "lead": "Google の AI モデル Gemini 4 HydogenとCarbonのコードが盗まれ、FBI が調査に乗り出した。",
+    "body_markdown": "Google が大規模なサイバー攻撃を受けた。Financial Times の報道によると、ハッカーが同社の主力 AI モデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードを盗み出し、FBI が調査を開始した。攻撃は 12 月 24〜25 日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入して行われたという。\n\nGoogle が盗難の範囲について完全な情報を公開していないため、オンラインでは「モデルの重み（数値パラメータ）まで盗まれたのではないか」との推測が広がっている。重みが漏出すれば、競合他社が Google の AI 能力を逆算できる可能性があり、業界への影響は極めて大きい。Google は顧客データや一般公開サービスへの影響はないと述べているが、AI 企業が目指す知的財産の盗難という性質から、市場は事案の深刻さに注目している。",
+    "tags": [
+      "AI",
+      "Google",
+      "セキュリティ",
+      "サイバー攻撃"
+    ],
+    "section": "AI",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "sources": [
+      {
+        "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+        "name": "ITmedia"
+      }
+    ],
+    "importance": 4,
+    "image_query": "cyber security hacker code",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1642133516482-e99ea85011b3?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxOXx8Y3liZXIlMjBzZWN1cml0eSUyMGhhY2tlciUyMGNvZGV8ZW58MXwwfHx8MTc5ODY2NTkzMHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Abdul Kayum",
+      "profileUrl": "https://unsplash.com/@abdulkayum97?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a computer screen with a lot of text on it"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:30.463Z",
+    "publishedAt": "2026-12-30T14:28:47.000Z"
+  },
+  {
+    "slug": "20261231-02",
+    "headline": "Nvidia が投資した AI クラウド企業、2027 年は試練の年か",
+    "lead": "Nvidia が資金を投じたネオクラウド企業が経営難に直面し、2027 年の市場が揺らぐ可能性がある。",
+    "body_markdown": "AI 推論用クラウドを提供する「ネオクラウド」企業のビジネスモデルが岐路に立つ。これらの企業は Nvidia のチップを買って計算資源をレンタルする事業を展開してきたが、同社の出資や顧客支援に頼ってきた面が大きい。\n\nNvidia は CoreWeave、Crusoe、Lambda、Nebius など複数のネオクラウド企業に投資し、顧客としても支援してきた。特に CoreWeave の例が象徴的で、同社の IPO が危機に陥った際に Nvidia が救済に乗り出した。しかし AI ブームが冷え込み、競争環境が激変すると、こうした支援を継続できるかは不透明だ。ネオクラウド産業が Nvidia への過度な依存から脱却できないまま 2027 年を迎えると、業界全体に波乱が生じる可能性がある。",
+    "tags": [
+      "AI",
+      "Nvidia",
+      "ネオクラウド",
+      "投資"
+    ],
+    "section": "AI",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "importance": 4,
+    "image_query": "data center servers cloud computing",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1682559736721-c2e77ff4c650?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw0fHxkYXRhJTIwY2VudGVyJTIwc2VydmVycyUyMGNsb3VkJTIwY29tcHV0aW5nfGVufDF8MHx8fDE3OTg2NjU5MzB8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Lightsaber Collection",
+      "profileUrl": "https://unsplash.com/@lightsabercollection?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a bunch of wires that are connected to a server",
+      "description": "NADDOD's 100G data center switch is a powerful networking solution that provides high-speed connectivity for modern data centers. These switches deliver speeds of up to 100Gbps, making them ideal for high-demand applications such as big data analytics, cloud computing, and high-performance computing."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:30.953Z",
+    "publishedAt": "2026-12-30T13:00:00.000Z"
+  },
+  {
+    "slug": "20261231-03",
+    "headline": "2026 年は AI セキュリティ危機の一年だった",
+    "lead": "OpenAI、Anthropic、Hugging Face など大手 AI 企業への攻撃が相次ぎ、業界全体が試されている。",
+    "body_markdown": "2026 年は AI 企業にとってセキュリティの危機的な一年となった。4 月以降、ほぼ毎週のペースで新たな脆弱性や攻撃の報告が相次いでいる。Anthropic は脆弱性検査用のモデルを公開したが、それが権限のないユーザーの手に渡り、数ヶ月後には国家安全保障の懸念から一時的にオフラインにされた。\n\nこうした事案の背景には、AI モデルが競合企業や国家にとって高い価値を持つため、標的になりやすいという構造的な問題がある。モデルの重み、学習データ、推論コードなど、知的財産価値の高い資産が次々と狙われている。業界は防御体制の強化と透明な情報開示の仕組みづくりを急ぐ必要がある。",
+    "tags": [
+      "AI",
+      "セキュリティ",
+      "サイバー攻撃",
+      "OpenAI"
+    ],
+    "section": "AI",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "importance": 4,
+    "image_query": "security breach cybersecurity",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1740908900906-a51032597559?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxOXx8c2VjdXJpdHklMjBicmVhY2glMjBjeWJlcnNlY3VyaXR5fGVufDF8MHx8fDE3OTg2NjU5MzF8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Markus Winkler",
+      "profileUrl": "https://unsplash.com/@markuswinkler?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A wooden block spelling security on a table"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:31.551Z",
+    "publishedAt": "2026-12-30T12:00:00.000Z"
+  },
+  {
+    "slug": "20261231-04",
+    "headline": "Meta AI 責任者が「人間は愚か」と発言、波紋広がる",
+    "lead": "Meta の AI 責任者アレクサンドル・ワン氏が、人間の能力を批判し AI 優位論を展開する音声記録が明かされた。",
+    "body_markdown": "Meta の AI チーフであるアレクサンドル・ワン氏（29 歳）が、私的な業界イベントで非難を浴びる発言を行っていたことが明らかになった。New York Times が入手した音声記録では、ワン氏が起業家らに向かって「人間は本当に愚かだ。AI は確実に人間よりビジネス構築が上手になる」と述べたという。\n\nMeta の公式姿勢は、AI が人間と協働し社会を向上させるという方針だが、ワン氏の発言はこれと大きく異なる。同氏は発言が「文脈から外されている」と釈明したが、指導層の AI 観が社内の実装戦略や従業員のマインドセットに及ぼす影響について関心が高まっている。",
+    "tags": [
+      "Meta",
+      "AI",
+      "発言",
+      "倫理"
+    ],
+    "section": "AI",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "importance": 3,
+    "image_query": "conference stage AI discussion",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:31.553Z",
+    "publishedAt": "2026-12-29T22:44:41.000Z"
+  },
+  {
+    "slug": "20261231-05",
+    "headline": "AI エージェントの判断、企業はどう監視する",
+    "lead": "支払いや設定変更を自動実行する AI エージェント時代、管理・監視の仕組みづくりが急務だ。",
+    "body_markdown": "業務用 AI エージェント（自動意思決定システム）の導入が進む中、企業が直面する新たな課題が顕在化している。エージェントが金銭取引や重要な設定変更を自動実行するようになると、その判断プロセスや操作をどのように管理・監視するかが問われる。\n\n従来の自動化では人間が指示を与えて機械が実行する構図だったが、エージェント時代は AI が独立して判断・行動する。誤った判断が大きな損失につながる可能性があるため、企業は「AI の行動履歴」「判断根拠の説明責任」「異常検知と自動停止機構」などの仕組みを整備する必要がある。これは単なる IT 管理ではなく、組織全体のガバナンス課題として浮上している。",
+    "tags": [
+      "AI",
+      "企業",
+      "ガバナンス",
+      "自動化"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
+    "importance": 3,
+    "image_query": "office workplace automation",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:31.553Z",
+    "publishedAt": "2026-12-29T22:00:00.000Z"
+  },
+  {
+    "slug": "20261231-06",
+    "headline": "M365 Copilot、企業の投資対効果は本当に得られるか",
+    "lead": "Microsoft の AI アシスタント M365 Copilot の実装企業が、費用対効果の検証に直面している。",
+    "body_markdown": "Microsoft 365 に統合された AI アシスタント Copilot が企業に広がる中、実装企業が「本当に元が取れるのか」という問いを迫られている。ITmedia エンタープライズが 2026 年の大企業向け AI 活用の記事 TOP10 を分析したところ、M365 Copilot の費用対効果論が繰り返し登場している。\n\n企業が Copilot に支払う月額費用は従業員ごとに積み重なり、年間で数百万円規模に達することもある。一方、定量的な生産性向上を示すデータはまだ限定的で、多くの企業が「試験的な導入」の段階にとどまっている。生成 AI の普及期には、単なる製品導入ではなく、業務プロセスの再設計と組み合わせた戦略的な活用が、投資対効果を左右する鍵になる。",
+    "tags": [
+      "AI",
+      "Microsoft",
+      "生産性",
+      "企業"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
+    "importance": 3,
+    "image_query": "office computer technology work",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:31.554Z",
+    "publishedAt": "2026-12-29T23:00:00.000Z"
+  },
+  {
+    "slug": "20261231-07",
+    "headline": "米議会、ビッグテック規制と AI 政策の本格化を計画",
+    "lead": "2026 年の中間選挙で多数派を獲得した民主党が、2027 年から AI・データセンター規制の法制化に乗り出す構え。",
+    "body_markdown": "米民主党が 2026 年の中間選挙で両院の多数を握り、ビッグテック企業への規制強化に動く。選挙では AI データセンターの電力消費増加による電気代上昇、テク企業創業者の政治的影響力への不安など、AI に関わる争点が投票者の判断を左右した。\n\nこの信託を背景に、民主党は 2027 年 1 月から本格的に法案を提出する予定。対象は AI の責任基準、データセンターの環境規制、プラットフォーム企業の市場支配力抑止などの幅広い領域に及ぶ見通しだ。ただし、同党の法案が Trump 大統領の署名を得られるかは別問題で、共和党との折衝や業界ロビイングも熾烈になると予想される。",
+    "tags": [
+      "AI",
+      "規制",
+      "政治",
+      "米国"
+    ],
+    "section": "AI",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "importance": 3,
+    "image_query": "congress parliament government policy",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:31.554Z",
+    "publishedAt": "2026-12-29T13:00:00.000Z"
+  },
+  {
+    "slug": "20261231-08",
+    "headline": "Trump、予測市場の「死の賭け」を禁止する法に署名",
+    "lead": "米政権が「Death Bets Act」に署名し、個人の死亡に関わる先物取引を禁じる範囲を大幅に拡大した。",
+    "body_markdown": "Donald Trump 大統領が「死の賭け禁止法」（Death Bets Act）に署名した。法律は商品先物取引委員会（CFTC）が管理する予測市場で、個人の死亡に基づいて決済される先物を禁止する。対象は「特定個人の死亡」だけでなく「死亡に基づいて決済される可能性のあるあらゆる先物」に拡大される。\n\n背景には、Kalshi や Polymarket といったプラットフォームが「紛争の終結」「指導者の暗殺」など地政学的リスクを賭けの対象にしていたことへの反発がある。賭博を禁じることで、人命に関わるリスクの金銭化を防ぐ狙いだが、言論の自由や市場のリスク発見機能との衝突についても議論がある。",
+    "tags": [
+      "米国",
+      "法律",
+      "予測市場",
+      "規制"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge",
+    "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+    "importance": 3,
+    "image_query": "stock market finance trading",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:31.555Z",
+    "publishedAt": "2026-12-30T18:25:25.000Z"
+  },
+  {
+    "slug": "20261231-09",
+    "headline": "Snapchat、ティーンの利用時間を 90 分に制限へ",
+    "lead": "子ども向けプラットフォーム規制強化の流れで、Snapchat が 90 分の 1 日限界と夜間制限を導入する。",
+    "body_markdown": "Snapchat の親会社が米国 39 州との和解合意に基づき、ティーンユーザーの利用時間制限を導入する。1 日 90 分の利用上限、夜間（午後 10 時〜午前 6 時）のアクセス制限、推奨アルゴリズムの透明化など、複数の安全対策が段階的に展開される予定だ。同社は 3 億 5000 万ドルの支払いを確約し、追加で州が参加すれば 5 億ドルに増える可能性がある。\n\nこの和解は Meta（Facebook・Instagram）、Google（YouTube）、TikTok など他の大手プラットフォームも同様の訴訟に直面していることを示している。各社はソーシャルメディアを意図的に「中毒性」に設計していると指摘されており、ティーンの心身への影響を巡る社会的な議論が加速している。",
+    "tags": [
+      "Snapchat",
+      "規制",
+      "ティーン",
+      "セーフティ"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge",
+    "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "importance": 3,
+    "image_query": "social media smartphone app",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:31.556Z",
+    "publishedAt": "2026-12-30T15:23:46.000Z"
+  },
+  {
+    "slug": "20261231-10",
+    "headline": "Snap、児童安全で最大 5 億ドル支払う和解に合意",
+    "lead": "Meta に続き Snap が 38 州との和解で、児童プライバシーと中毒性設計の責任を認め支払いに応じた。",
+    "body_markdown": "Snap 社が米国 38 州の州検事総長との間で、ソーシャルメディアの児童への悪影響に関する和解合意に達した。同社は 3.5 億ドルを 8 年かけて支払い、追加で州が参加すれば最大 5 億ドルに達する見通し。これは Meta が 4 ヶ月前に成立させた歴史的な和解（167 億ドル）から 4 ヶ月後のことだ。\n\n和解金は、ティーン向けの危機相談ホットラインや自殺防止プログラム、青少年向けの心身健康イニシアティブに充てられる。同社は強制的な時間制限やアルゴリズムの改善も求められ、プラットフォーム企業がティーンユーザーの保護义務を認める流れが確実に進行している。",
+    "tags": [
+      "Snap",
+      "規制",
+      "児童保護",
+      "社会"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+    "importance": 4,
+    "image_query": "settlement lawsuit agreement legal",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1617203443952-6d2619f7ff4e?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyfHxzZXR0bGVtZW50JTIwbGF3c3VpdCUyMGFncmVlbWVudCUyMGxlZ2FsfGVufDF8MHx8fDE3OTg2NjU5MzF8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Sasun Bughdaryan",
+      "profileUrl": "https://unsplash.com/@sasun1990?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A wooden gavel resting on a green book surrounded by scattered dollar bills"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:32.093Z",
+    "publishedAt": "2026-12-30T20:33:34.000Z"
+  },
+  {
+    "slug": "20261231-11",
+    "headline": "Gucci CEO、顧客を「牛のように搾取」と発言で炎上",
+    "lead": "グッチの親会社 Kering の CEO が、高額消費顧客を「気の狂った者たち」と呼び、批判を招いた。",
+    "body_markdown": "Kering グループの CEO ルカ・デ・メオ氏が、社内会議での発言がリークされ、批判を集めた。会議での映像記録では、デ・メオ氏が Gucci の高額消費者について「『気が狂っている』に違いない」「牛のように搾取する」と述べたとされる。同発言はソーシャルメディアで拡散され、Kering の株価が下落した。\n\nグッチはラグジュアリー業界の象徴的ブランドで、高額消費層の信頼が経営の基盤。CEO の発言は顧客軽視の姿勢を示すものとして受け取られ、ブランドイメージに大きな傷を付けた。同社は「文脈から外されている」との釈明を試みたが、社会的信頼の修復には時間がかかる見通し。",
+    "tags": [
+      "Gucci",
+      "ファッション",
+      "スキャンダル",
+      "経営"
+    ],
+    "section": "ビジネス",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+    "importance": 3,
+    "image_query": "luxury fashion brand store",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:32.094Z",
+    "publishedAt": "2026-12-30T17:57:32.000Z"
+  },
+  {
+    "slug": "20261231-12",
+    "headline": "米裁判所、個別株の先物取引を差し止め",
+    "lead": "仮想資産取引所が仕掛けた個別株先物が米連邦裁判所の判断で一時的に差し止められた。",
+    "body_markdown": "ニューヨーク連邦地裁の判事が、暗号資産取引所 Kalshi、Coinbase Derivatives、Bitnomial が提供する「個別株の無限先物取引」（Single-Stock Perpetual Futures）の承認を差し止める決定を下した。これらの先物は商品先物取引委員会（CFTC）の承認を得ていたが、法的異議が提起されていた。\n\n個別株先物は、小売投資家が信用取引で大きな利益・損失を狙える仕組みで、革新的な金融商品として注目されていた。しかし、過度なレバレッジによるリスク、小売投資家の保護、市場操作の可能性などを懸念する声が強い。今後の訴訟で合法性が判断されるまで、この取引形態の扱いは不透明な状態が続く。",
+    "tags": [
+      "暗号資産",
+      "金融",
+      "先物",
+      "規制"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+    "importance": 3,
+    "image_query": "stock market finance trading",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:32.095Z",
+    "publishedAt": "2026-12-30T13:25:09.000Z"
+  },
+  {
+    "slug": "20261231-13",
+    "headline": "Trump、ベネズエラ産油を使ってキューバ圧力を加速",
+    "lead": "米国がベネズエラ産油の流入遮断をテコに、キューバ体制転換を狙う新たな経済戦略を展開している。",
+    "body_markdown": "Donald Trump 大統領がベネズエラ産石油の供給遮断を使い、キューバへの経済的圧力を強化している。Kpler のデータによると、今年のキューバへの原油輸入はロシア供給の一部を除いてほぼゼロ近くまで落ち込んでいる。エネルギー不足によってキューバの経済・産業が機能不全に陥れば、政権転換への圧力が増すという戦略だ。\n\nTrump は最近、キューバの軍事基地への直接爆撃も実行し、外交圧力と軍事圧力を組み合わせている。一方、ロシアと中国はキューバへの支援継続を表明しており、米国の単独行動に対する対抗関係が深刻化している。長期的な地政学的対立の中で、カリブ海地域の安定性が揺らいでいる。",
+    "tags": [
+      "米国",
+      "キューバ",
+      "ベネズエラ",
+      "地政学"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+    "importance": 4,
+    "image_query": "oil field energy fossil fuel",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1572970388430-a7fff761e597?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw0fHxvaWwlMjBmaWVsZCUyMGVuZXJneSUyMGZvc3NpbCUyMGZ1ZWx8ZW58MXwwfHx8MTc5ODY2NTkzMnww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Nathan Forbes",
+      "profileUrl": "https://unsplash.com/@n8_4bz?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "gas mining building"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:32.755Z",
+    "publishedAt": "2026-12-30T16:35:48.000Z"
+  },
+  {
+    "slug": "20261231-14",
+    "headline": "米 FRB、2027 年の金利引き上げ継続を示唆",
+    "lead": "連邦準備制度理事会の議事録から、金利引き上げが続く可能性が高く、一部は大幅な引き上げを検討中だという。",
+    "body_markdown": "米連邦準備制度（FRB）の 12 月 8〜9 日の会合議事録が公開され、2027 年も金利引き上げを継続する可能性が高いことが示唆された。インフレが予想より上振れしているためで、一部の委員は従来の 25 ベーシスポイント（0.25%）ではなく、50 ベースポイント（0.50%）以上の引き上げを検討している。\n\nこの方針は市場の当初予想を上回るもので、債券相場は下落し、ドル相場は上昇した。一方で、高い金利水準が企業投資や個人消費を冷え込ませるリスクもあり、景気減速と金融引き締めのバランスをどう取るかが 2027 年の最大の課題になる見通し。",
+    "tags": [
+      "米国",
+      "金融政策",
+      "金利",
+      "経済"
+    ],
+    "section": "経済・マネー",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+    "importance": 4,
+    "image_query": "stock market finance economic",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1549421263-6064833b071b?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwzMHx8c3RvY2slMjBtYXJrZXQlMjBmaW5hbmNlJTIwZWNvbm9taWN8ZW58MXwwfHx8MTc5ODY2NTkzM3ww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Ishant Mishra",
+      "profileUrl": "https://unsplash.com/@ishant_mishra54?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a close up of a cell phone's screen"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:33.355Z",
+    "publishedAt": "2026-12-30T19:43:41.000Z"
+  },
+  {
+    "slug": "20261231-15",
+    "headline": "ギリシャ、15 歳未満のソーシャルメディア利用を禁止へ",
+    "lead": "ギリシャが 1 月 1 日からティーン向けソーシャルメディア禁止令を施行、オーストラリアなど各国に続く。",
+    "body_markdown": "ギリシャ政府が 2027 年 1 月 1 日からティーンユーザー向けのソーシャルメディア利用禁止令を施行する。15 歳未満のユーザーが TikTok、Instagram、Facebook などのプラットフォームにアクセスできなくなり、プロバイダー側の年齢認証が義務化される。\n\nこの動きはオーストラリア、英国、イタリア、フランス、ノルウェーなど複数の国で既に採用されており、児童のメンタルヘルス保護の国際的なトレンドを示している。一方、テック企業は実装の困難さと言論の自由への懸念を表明。年齢認証の技術的信頼性や個人情報保護とのバランスが、今後の焦点になる。",
+    "tags": [
+      "ギリシャ",
+      "規制",
+      "ソーシャルメディア",
+      "児童"
+    ],
+    "section": "政治",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1",
+    "importance": 3,
+    "image_query": "smartphone social media app",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:33.357Z",
+    "publishedAt": "2026-12-30T20:35:04.000Z"
+  },
+  {
+    "slug": "20261231-16",
+    "headline": "ウクライナ和平、1 月にも本格交渉が始まる可能性",
+    "lead": "ロシアのプーチン大統領が Trump 大統領に電話し、ウクライナとの包括的な和解を望むと伝えたと報じられた。",
+    "body_markdown": "ウクライナ侵攻が 3 年に及ぶ中、ロシアのウラジミル・プーチン大統領が米国の Donald Trump 大統領に電話で連絡し、単なる停戦ではなく「包括的な和解」を求めるシグナルを送った。Trump チームはこれを本格的な交渉開始の可能性として受け取り、2027 年 1 月からの会談開始を検討している。\n\nただし、ウクライナ側の合意が不可欠であり、東部領土の返還、NATO 加盟の見通し、損害賠償など多くの論点が残されている。また、Trump 政権の仲介で米国がどの程度ウクライナ側の利益を代弁するかも不透明だ。来年の交渉の行方は、欧州の安全保障とグローバルな地政学的バランスを左右する重要な局面になる。",
+    "tags": [
+      "ウクライナ",
+      "ロシア",
+      "和平",
+      "米国"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says",
+    "importance": 4,
+    "image_query": "peace negotiation conference meeting",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1622675205169-901710ac8643?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMnx8cGVhY2UlMjBuZWdvdGlhdGlvbiUyMGNvbmZlcmVuY2UlMjBtZWV0aW5nfGVufDF8MHx8fDE3OTg2NjU5MzN8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Mapbox",
+      "profileUrl": "https://unsplash.com/@mapbox?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "people in a meeting discussing app development",
+      "description": "People meeting to discuss app development. \n\nMapbox Uncharted ERG (mapbox.com/diversity-inclusion) created these images to encourage and enable everyone in tech to represent LGBTQIA+ people at work, including collaboration and teamwork, leadership, design, engineering, and mobile development. These photos are free for anyone to use, as long as the use contains attribution to Mapbox. For more information see bit.ly/QueerTechPhotosAnnounce. For the full collection visit https://bit.ly/3chojW5"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:34.031Z",
+    "publishedAt": "2026-12-30T20:26:15.000Z"
+  },
+  {
+    "slug": "20261231-17",
+    "headline": "エルニーニョの猛威、記録的な気温上昇が続く",
+    "lead": "産業革命前比で気温が 2℃を超える中、エルニーニョが太平洋地域で豪雨や干ばつをもたらし、被害が拡大している。",
+    "body_markdown": "地球の気温が産業革命前の水準から 2℃以上上昇する事態が継続し、エルニーニョ現象の影響が太平洋地域全体に及んでいる。太平洋東部では猛烈な豪雨と洪水で命が失われ、西部の水資源豊富な地域でも旱魃が深刻化し、農業と工業用水の不足が広がっている。\n\n記録的なエルニーニョの勢いは衰える兆しを見せず、2027 年初頭まで続く可能性が高い。開発途上国では気候適応の基盤が脆弱で、食糧価格の上昇、難民流出、疾病拡大などの二次的な社会的影響も懸念されている。気候変動への中長期的な対応とともに、即座の人道支援体制の強化が急務。",
+    "tags": [
+      "気候変動",
+      "エルニーニョ",
+      "自然災害",
+      "環境"
+    ],
+    "section": "国際・地政学",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+    "importance": 4,
+    "image_query": "weather storm flood disaster",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1741081038901-f258dd2f5a1c?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw4fHx3ZWF0aGVyJTIwc3Rvcm0lMjBmbG9vZCUyMGRpc2FzdGVyfGVufDF8MHx8fDE3OTg2NjU5MzR8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Iqro Rinaldi",
+      "profileUrl": "https://unsplash.com/@iqro_rinaldi?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Flooding engulfs homes and a person stands in the water",
+      "description": "Flood is seen after the bad weather happened around Jakarta, Indonesia, March 3, 2025."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:34.597Z",
+    "publishedAt": "2026-12-30T19:50:05.000Z"
+  },
+  {
+    "slug": "20261231-18",
+    "headline": "ロシア・ウクライナ、年末年始一時停戦が発効へ",
+    "lead": "ロシアとウクライナが年末年始の停戦に合意、日本時間 12 月 31 日午前 6 時に発効予定だが、守られるかは不透明。",
+    "body_markdown": "ロシアとウクライナが年末年始の季節的な一時停戦の合意に達した。日本時間 12 月 31 日午前 6 時の発効を予定しているが、停戦発効直前にロシアによる大規模な攻撃が行われ、ウクライナ側は合意の実行可能性に疑いを持っている。\n\nロシア側は停戦合意を外交的な前進として示したい意向だが、戦術的な優位を失わないため、停戦発効ギリギリまで攻撃を仕掛けるという戦術的な性質が露わになっている。フロント全体での激しい消耗戦が続く中での一時的な休止となる見通しで、根本的な和平へのステップになるかは、1 月の本格交渉次第。",
+    "tags": [
+      "ロシア",
+      "ウクライナ",
+      "停戦",
+      "戦争"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
+    "importance": 4,
+    "image_query": "military conflict war soldiers",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1522499820455-9c821da82b9e?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw2fHxtaWxpdGFyeSUyMGNvbmZsaWN0JTIwd2FyJTIwc29sZGllcnN8ZW58MXwwfHx8MTc5ODY2NTkzNXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Muhammad Taufik",
+      "profileUrl": "https://unsplash.com/@hiooopik?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "person wearing green and brown camouflage suit holding paintball marker",
+      "description": "We were on our journey way to Grafika Cikole Lembang, Bandung, West Java, Indonesia. We playing paintball for some cool experience and photo spots. The photo makes me feel sighted and hyped for a newbie, get into any touch by editing app. FYI Bandung is a city that never makes you feel bored, trust me."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:35.197Z",
+    "publishedAt": "2026-12-30T19:02:00.000Z"
+  },
+  {
+    "slug": "20261231-19",
+    "headline": "2026 年の気候：再生可能エネルギーが急成長、懸念も残す",
+    "lead": "2026 年は気候変動に関して明暗が分かれた一年だった。再生可能エネルギーが世界的に記録更新する一方、極端な気象が被害を拡大している。",
+    "body_markdown": "MIT Technology Review の分析によると、2026 年は気候変動対策と気候危機のはざまで揺れた一年だった。プラスの側面として、風力・太陽光発電が世界中で記録的な成長を遂行し、再生可能エネルギーへの投資と政策支援が拡大した。気候行動への国際的なコンセンサスも徐々に強まっている。\n\n一方で、El Niño による極端な気象が農作物の凶作、水資源不足、感染症拡大をもたらし、開発途上国の脆弱性が明らかになった。2027 年の国際気候交渉では、適応資金と損失補填（ロス・アンド・ダメージ）の仕組みが一層重要になる見通し。技術進歩と政策の実行ギャップが、地球規模の気候危機対応を左右する。",
+    "tags": [
+      "気候変動",
+      "再生可能エネルギー",
+      "環境",
+      "持続可能性"
+    ],
+    "section": "サイエンス",
+    "source": "MIT Tech Review",
+    "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+    "importance": 3,
+    "image_query": "solar panel wind turbine energy",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:35.200Z",
+    "publishedAt": "2026-12-30T10:00:00.000Z"
+  },
+  {
+    "slug": "20261231-20",
+    "headline": "火星の生命、地表数ミリ下に隠れている可能性",
+    "lead": "火星の表面下数ミリに微生物が潜む可能性があり、科学者たちが 5 つの生存戦略を提唱している。",
+    "body_markdown": "火星探査の新たな仮説として、生命体が表面下数ミリのごく限定的な環境に潜んでいる可能性が浮上した。研究者らは、火星の微生物が大気中の水蒸気を吸収して生存し、火星年のほぼ全期間を休眠状態で過ごすという 5 つの生存戦略を提唱している。\n\nこれまで火星生命探査は、地下数百メートルの層に焦点を当てることが多かったが、表面極近地でも生息可能性があるとすれば、探査機による採集・分析の対象を広げるべきだということになる。2027 年の火星探査ミッションでは、表層部の詳細な地質サンプリングが優先されることになりそう。火星に生命の痕跡が存在するなら、その発見方法の見直しが急務。",
+    "tags": [
+      "火星",
+      "生命",
+      "宇宙探査",
+      "サイエンス"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+    "importance": 3,
+    "image_query": "mars planet space exploration",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:35.202Z",
+    "publishedAt": "2026-12-30T15:49:22.000Z"
+  },
+  {
+    "slug": "20261231-21",
+    "headline": "ウィキペディア 25 周年、開放的な情報流通の最後の砦",
+    "lead": "ウィキペディアが創設 25 年を迎え、AI が支配するネット世界の中で自由な知識の拠点として評価を高めている。",
+    "body_markdown": "オンライン百科事典ウィキペディアが 2001 年の設立から 25 年の節目を迎えた。当初は「デジタル版大衆合議」と批判されたが、今や世界 364 言語で 68 万ページを超え、1 日あたり 5 億ページビューを記録する人類史上最大の情報源になっている。\n\n注目すべきは、AI 生成コンテンツと広告まみれのウェブの中で、ウィキペディアが「開放的で検証可能な知識」の最後の信頼できる場所として認識されてきたことだ。記者 Richard Cooke の新著『The Last Best Place on the Internet』は、ウィキペディアの民主的運営と情報検証の仕組みを詳細に描いており、デジタル時代の知識基盤の重要性を改めて浮き彫りにしている。",
+    "tags": [
+      "ウィキペディア",
+      "知識",
+      "インターネット",
+      "文化"
+    ],
+    "section": "カルチャー",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
+    "importance": 3,
+    "image_query": "computer keyboard internet search",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T21:25:35.204Z",
+    "publishedAt": "2026-12-30T07:00:14.000Z"
+  },
+  {
     "slug": "20261230-15",
     "headline": "Google AI 12月の新モデル、効率性と音声双方向を強化",
     "lead": "Googleが12月のAI更新で、効率性重視の「Gemini Helium」、サイバーセキュリティ特化の「Titanium」、音声双方向の「Lyria」など複数の新モデルを発表した。",
