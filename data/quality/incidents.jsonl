@@ -431,3 +431,6 @@
 {"ts":"2026-12-29T09:06:11Z","type":"draft_lint","flagged":6,"drafts":15}
 {"ts":"2026-12-29T21:00:15.279Z","type":"candidates","total":349,"pool":140,"skippedWeak":6,"skippedIrrelevant":6,"enriched":0}
 {"ts":"2026-12-29T21:09:45Z","type":"draft_lint","flagged":1,"drafts":16}
+{"ts":"2026-12-30T09:33:02.533Z","type":"candidates","total":349,"pool":140,"skippedWeak":9,"skippedIrrelevant":6,"enriched":0}
+{"ts":"2026-12-30T09:48:45Z","type":"judge_absent","cause":"verdict_unusable","stage":"guard","exit":0}
+{"ts":"2026-12-30T09:48:45.512Z","type":"judge_absent","cause":"verdict_unusable","stage":"ingest","reason":"不正な JSON です: Expected ',' or '}' after property value in JSON at position 1793 (line 54 column 55)","kept":"data/quality/_review-failed-20261230T094845Z.json"}

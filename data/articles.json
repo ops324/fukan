@@ -1,5 +1,422 @@
 [
   {
+    "slug": "20261230-15",
+    "headline": "Google AI 12月の新モデル、効率性と音声双方向を強化",
+    "lead": "Googleが12月のAI更新で、効率性重視の「Gemini Helium」、サイバーセキュリティ特化の「Titanium」、音声双方向の「Lyria」など複数の新モデルを発表した。",
+    "body_markdown": "GoogleはAIの12月アップデートを発表し、複数の新モデルと機能を公開した。効率性を重視した「Gemini Helium」は同等の知能スコアを維持しながら出力トークンを40%削減、コーディングコストを20〜30%削減する。セキュリティ分野では「Gemini Titanium」がライバルのモデルより5倍多い既知の脆弱性を検出したという。\n\n音声・音楽方面では、「Lyria 4」が時間軸付きマルチトラック曲制作とステム編集機能を、「Gemini Live Duplex 1」が同時見聞と発話の全二重音声・映像対応を実現した。画像生成は「Nano Banana 3」がオブジェクト単位編集と8K拡大に対応する。\n\n応用面では、スマートグラスに初搭載された「Intelligent Eyewear」が70言語以上の即時翻訳を、医療向けの「CellGemma」は医薬への細胞応答予測を、「MedGemma 2」はオフライン臨床ツールとして患者履歴と診療ガイドを参照できる。日常タスク用「Gemini Agent」はメール・スケジュール管理をアプリ横断で自動化し、「Chrome Skills」は添付ファイル対応で自動実行が進化した。",
+    "tags": [
+      "Google",
+      "AI",
+      "新モデル",
+      "生成AI"
+    ],
+    "section": "AI",
+    "source": "Google AI",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "importance": 4,
+    "image_query": "artificial intelligence data center servers",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-models-2784x1566.width-1300.png",
+      "credit": "Google",
+      "creditUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:46.120Z",
+    "publishedAt": "2026-12-29T15:00:00.000Z"
+  },
+  {
+    "slug": "20261230-16",
+    "headline": "Google Gemini 4流出、クラウドテスト環境への不正侵入が原因",
+    "lead": "GoogleのAIモデル「Gemini 4」のコードが外部流出。認証情報の悪用により独立したテスト環境に不正侵入され、12月24〜25日にコピーされた。",
+    "body_markdown": "Googleは12月末、AI学習モデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。同社の独立したクラウドテスト環境への不正侵入が原因。攻撃者は従業員の認証情報を悪用して侵入し、12月24日と25日にコードをコピーした。\n\nGoogleは重要な点として、流出したのはソースコードのみで、AIモデルそのもの（学習済み重み）は盗まれていないと確認した。コード単独ではモデルの完全な再現には至らない。同社は他の重大な影響（内部者関与の有無、顧客・訓練データへの接近）が無いことを確認し、セキュリティチームが侵入を制止。法執行機関と連携している。\n\n今後、Googleは検出精度向上、蒸留対抗措置、「Secure AI Framework」を導入して類似事象を防ぐ方針。Google Cloud顧客および国内企業への直接的な影響は報告されていない。",
+    "tags": [
+      "Google",
+      "セキュリティ",
+      "AI",
+      "データ流出"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+    "importance": 4,
+    "image_query": "cybersecurity breach data center",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1788382162676-79133611b053?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyNHx8Y3liZXJzZWN1cml0eSUyMGJyZWFjaCUyMGRhdGElMjBjZW50ZXJ8ZW58MXwwfHx8MTc5ODYyNDEyNnww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Nils Huenerfuerst",
+      "profileUrl": "https://unsplash.com/@nhuenerfuerst?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A red sign reading NO DATA CENTER with a QR code near a farm gate",
+      "description": "No Data Center"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:46.880Z",
+    "publishedAt": "2026-12-30T00:00:20.000Z"
+  },
+  {
+    "slug": "20261230-17",
+    "headline": "Oracle、Broadcom から15.7億ドル調達し OpenAI 向けチップ購入へ",
+    "lead": "OracleがBroadcom傘下から15.7億ドルの融資を獲得し、OpenAI向けのカスタムチップ「Jalapeño」を購入。その後OracleがOpenAIに賃貸する構図。",
+    "body_markdown": "Oracleは15.7億ドルの融資をBroadcomから調達し、OpenAI向けのカスタム推論チップ「Jalapeño」購入に充当する。購入したチップをOpenAIへ貸出す構造により、OpenAIのNvedia依存を軽減する戦略。\n\n融資は利率年5.5%固定で、2029年3月末までの引き出し可能期間を設定。各引き出し毎に5年分割で返済する。11月末時点でOracleはこの融資枠をまだ使っていない。\n\nこれはOracleの300億ドル・約5年間のOpenAI向けコンピューティング能力提供コミットメントの一環。先月、Oracleはテキサス州Abileneの「Stargate」データセンタープロジェクトを完成させたばかり。Jalapeño チップは6月に公開され、推論分野でNvidiaのGPUに対抗できる性能を示している。",
+    "tags": [
+      "Oracle",
+      "Broadcom",
+      "OpenAI",
+      "チップ"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+    "importance": 4,
+    "image_query": "computer chip semiconductor technology",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1587845323226-bad89242c735?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw4fHxjb21wdXRlciUyMGNoaXAlMjBzZW1pY29uZHVjdG9yJTIwdGVjaG5vbG9neXxlbnwxfDB8fHwxNzk4NjI0MTI3fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Laura Ockel",
+      "profileUrl": "https://unsplash.com/@viazavier?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A silicon wafer with a grid of iridescent microchip dies under shallow focus",
+      "description": "This is a macro of a silicon wafer. Each square is a chip with microscopic transistors and circuits. Ordinarily, wafers like these are diced into their individual chips and the chips go into the processors that power our computers. Sometimes, wafers have flaws and the manufacturers dispose of them instead. That’s how I got mine. After visiting the tech museums in Silicon Valley, I was amazed at the beauty of silicon wafers, so I started collecting and photographing them. Like fractals and flowers, the closer you get to them, the more amazing details there are to see."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:47.409Z",
+    "publishedAt": "2026-12-30T06:23:11.000Z"
+  },
+  {
+    "slug": "20261230-18",
+    "headline": "Meta AI責任者、発言問題で謝罪 「人類は生成AIより愚か」と発言",
+    "lead": "Meta首席AI責任者Alexandr Wangが私的な会合で「人類は愚か」「AIがビジネス構築で人間より優秀」と発言。ニューヨークタイムズが報道後、謝罪。",
+    "body_markdown": "Meta29歳のAI責任者Alexandr Wangが、起業家向けの非公開イベント（本夏）での発言が波紋を呼んでいる。New York Timesの報道によると、Wangは「AIは確実に人間よりビジネス構築が上手い」と述べ、粗悪な言語を使用した。\n\nWangはソーシャルメディアで「完全に愚かで間違っていた」と謝罪。自分の発言は45分間のディスカッションから「文脈を無視して切り取られた」と主張。イベント主催のベンチャーキャピタル企業は、このやり取りが「意図的に挑発的なAIの将来シナリオを批判的思考に促す」という目的だったと説明。Wangの真の見方ではないと関係者は述べている。\n\nMeta広報によると、同社はこうした挑発的なディスカッションを支持しており、Wangの実務姿勢とは異なるとしている。",
+    "tags": [
+      "Meta",
+      "AI",
+      "責任者"
+    ],
+    "section": "AI",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+    "importance": 3,
+    "image_query": "artificial intelligence business technology",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:47.411Z",
+    "publishedAt": "2026-12-29T22:49:58.000Z"
+  },
+  {
+    "slug": "20261230-19",
+    "headline": "米国キューバ攻撃、LNG 世界供給の94%が通る海峡の安全保障を脅かす",
+    "lead": "トランプ政権のキューバ軍事施設攻撃により、フロリダ海峡とユカタン海峡の安全保障が不確実に。両海峡を経由する米国LNG輸出の94%が影響を受ける可能性。",
+    "body_markdown": "米国のキューバ攻撃により、石油・ガス船運の重要な海上通路が地政学的リスク下に置かれた。米国は世界最大の液化天然ガス（LNG）輸出国で、ほぼ全量がメキシコ湾岸から出港。フロリダ海峡とユカタン海峡を経由する。ホワイトハウスはこの海峡を含む「西半球の安全保障確保」を攻撃の正当化理由としている。\n\nホワイトハウスが公開した地図上に、フロリダ海峡・ユカタン海峡経由で米国LNG輸出の94%が流通していることが表示されたという。キューバ近海の軍事紛争は船運保険料上昇、迂回ルート増加による遅延、エネルギー価格変動など、グローバルな影響をもたらす可能性。欧州とアジアのエネルギー市場も注視している。",
+    "tags": [
+      "キューバ",
+      "米国",
+      "LNG",
+      "地政学"
+    ],
+    "section": "国際・地政学",
+    "source": "The Verge",
+    "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+    "importance": 5,
+    "image_query": "shipping port cargo vessels maritime",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1670121180583-39ab653a071c?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw1fHxzaGlwcGluZyUyMHBvcnQlMjBjYXJnbyUyMHZlc3NlbHMlMjBtYXJpdGltZXxlbnwxfDB8fHwxNzk4NjI0MTI3fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Nathan Cima",
+      "profileUrl": "https://unsplash.com/@nathan_cima?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a large ship in the water",
+      "description": "Container carrier waiting to take off. Hai Phong International Container Terminal (HICT), Vietnam (Jully 2022)"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:47.943Z",
+    "publishedAt": "2026-12-29T23:24:45.000Z"
+  },
+  {
+    "slug": "20261230-20",
+    "headline": "英国人口、2027年初に65歳以上が18歳未満を上回る見通し",
+    "lead": "PwC予測で英国は2027年、シニア層が児童層を初めて上回る転換点に。人口増加率は過去最低の47,000人で、労働者と高齢者の比率低下が懸念される。",
+    "body_markdown": "会計事務所PwCの予測によると、英国は2027年に65歳以上の高齢者が18歳未満の児童数を初めて上回る転換点を迎える。同国では過去40年以上このような人口構成の逆転は起きていない。\n\n英国人口は2027年6月までに47,000人増加する見通しだが、これは過去21世紀最低の増加率。高齢化傾向は労働人口と年金受給者の比率低下をもたらし、財政・社会保障への圧力増加が予想される。イラン紛争に伴う借り入れ金利上昇が、既に住宅購入意欲を冷え込ませており、人口減圧要因となっている。",
+    "tags": [
+      "英国",
+      "人口",
+      "高齢化",
+      "社会保障"
+    ],
+    "section": "経済・マネー",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+    "importance": 4,
+    "image_query": "aging population elderly care statistics",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1764407429253-bd0bdf036966?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyNXx8YWdpbmclMjBwb3B1bGF0aW9uJTIwZWxkZXJseSUyMGNhcmUlMjBzdGF0aXN0aWNzfGVufDF8MHx8fDE3OTg2MjQxMjh8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Jenya Shportiak",
+      "profileUrl": "https://unsplash.com/@js99?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Elderly couple walking with crutches up stairs",
+      "description": "​A poignant shot capturing an elderly couple walking away from the camera along a paved, inclined path. Both individuals rely on crutches for mobility, symbolizing mutual support and resilience in old age. The man, in a light tracksuit top, holds a small bag, while the woman wears a dark blazer and a patterned skirt. This image is suitable for concepts related to aging, healthcare, companionship, physical therapy, senior lifestyle, and the journey of life. elderly, senior, couple, walking, crutches, mobility, aging, health, healthcare, support, companionship, old age, lifestyle, path, outdoor"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:48.599Z",
+    "publishedAt": "2026-12-30T00:00:10.000Z"
+  },
+  {
+    "slug": "20261230-21",
+    "headline": "富士通、ロボットが「空気を読む」フィジカルAIで複数ロボット情報共有",
+    "lead": "富士通が「フィジカルAI」で、複数ロボットが空間情報を共有し協調動作。人間が予測不能な環境での実時間判断を実現する「World Model」技術を開発中。",
+    "body_markdown": "富士通が次世代ロボット技術「フィジカルAI」の構想を示した。従来のロボット工学は個別の機械が事前計画に従って動作するが、フィジカルAIは複数ロボットが感知情報をリアルタイムで共有し、予測不能な人間環境に対応する。\n\n同社が開発する「World Model技術」では、単一ロボットのセンサーに依存せず「複数ロボットの中核操作情報を共有して空間全体を体系的に理解」する。2025年4月に設立した「Physical Robotics Research Center」が推進中。事務所・工場・倉庫など実環境での人ロボット協働の安全性・効率性が向上する見込み。富士通社長は「あらゆる産業への展開が重要」と強調。",
+    "tags": [
+      "富士通",
+      "ロボット",
+      "AI",
+      "フィジカルAI"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+    "importance": 4,
+    "image_query": "robot collaboration workspace technology",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1786542947867-16f80fb873fd?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyM3x8cm9ib3QlMjBjb2xsYWJvcmF0aW9uJTIwd29ya3NwYWNlJTIwdGVjaG5vbG9neXxlbnwxfDB8fHwxNzk4NjI0MTI5fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Enchanted Tools",
+      "profileUrl": "https://unsplash.com/@enchantedtools?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "People interacting with an orange robot with a digital face at a tech event",
+      "description": "Meet the Mirokaï: humanoid robots designed to assist, engage, and inspire. Blending utility with wonder, they bring AI to life through seamless interactions, making everyday moments more magical and meaningful."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:49.170Z",
+    "publishedAt": "2026-12-29T23:00:00.000Z"
+  },
+  {
+    "slug": "20261230-22",
+    "headline": "アジア4行のサイバー攻撃で2000万ドル盗難、送金制限強化へ",
+    "lead": "インド・インドネシア・台湾・シンガポール計4行が不正送金被害。総額約2000万ドルが盗まれ、各行は本人確認・冷却期間設定など送金セキュリティを大幅強化。",
+    "body_markdown": "アジア4行が2026年に大規模サイバー攻撃を受け、約2000万ドルが不正送金された。インドのBank of Maharashtaは約1000万ドル（12月中旬）、インドネシアのBank Jambiは約860万ドル（2月）、台湾のBank SinoPacは約127万ドル（11月）、シンガポールのMaybank Singaporeはシンガポールドル227,000（約175,000米ドル）が盗まれた。\n\nフィンテック専門家は「今後は銀行がセキュリティ重視となり、送金がやや遅くなる」と指摘。DBSは新規受取人への送金に12時間の冷却期間を導入。複数行がオンラインバンキングを一時中止し、AIが関与した可能性も報告されている。顧客は送金制限の厳格化による利便性低下を覚悟する必要がある。",
+    "tags": [
+      "サイバー攻撃",
+      "銀行",
+      "セキュリティ",
+      "送金"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+    "importance": 3,
+    "image_query": "cybersecurity banking network security",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:49.181Z",
+    "publishedAt": "2026-12-30T07:50:23.000Z"
+  },
+  {
+    "slug": "20261230-23",
+    "headline": "ロシア攻撃でウクライナ鉱山に223人が坑内に取り残される",
+    "lead": "ロシア軍がウクライナに激しい攻撃。キーウ周辺で死傷者が出て、クルィヴィ・リフの鉱山で223人が停電により坑内に取り残された。新年停戦を前に深刻化。",
+    "body_markdown": "ロシア軍は12月30日未明、ウクライナ全土で激しい攻撃を展開した。キーウ近郊ボリスピルでは倉庫が炸裂し、少なくとも1人が死亡。4人が負傷し、14歳の少女を含む。攻撃で民間住宅3棟が破壊され、火災が発生。\n\n深刻なのは、中部クルィヴィ・リフの炭鉱で223人の鉱夫が坑内に取り残されたこと。ロシアの攻撃によって完全な停電に陥り、救出作業が進行中。攻撃はキーウ及び9地域で緊急停電を引き起こした。ウクライナ大統領ゼレンスキーは事前に「ロシアが別の攻撃を準備している」とインテルを警告。米国仲介の48時間停戦（12月30日21:01 GMT開始予定）を前に、ロシアは大規模な報復攻撃を敢行。",
+    "tags": [
+      "ロシア",
+      "ウクライナ",
+      "攻撃",
+      "停戦"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+    "importance": 4,
+    "image_query": "conflict war destruction military",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1793620450556-968a8f518882?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw0fHxjb25mbGljdCUyMHdhciUyMGRlc3RydWN0aW9uJTIwbWlsaXRhcnl8ZW58MXwwfHx8MTc5ODYyNDEyOXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Mohammed Ibrahim",
+      "profileUrl": "https://unsplash.com/@mohammed_ibrahim_mi?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A damaged blue car parked in front of a ruined building under a clear blue sky",
+      "description": "Gaza - Palestine The massive destruction of Al-Shifa Hospital in Gaza City"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:49.806Z",
+    "publishedAt": "2026-12-30T09:10:03.000Z"
+  },
+  {
+    "slug": "20261230-24",
+    "headline": "正月明けに退職が急増する日本、根本は職場環境の問題",
+    "lead": "正月明けの「あけおめ退職」がなぜ相次ぐのか。調査で20〜50歳の28.4%が退職希望、20代では41.1%。背景は職場のシステム的問題だと指摘される。",
+    "body_markdown": "日本で年明け直後に突然退職する「あけおめ退職」が社会問題化している。調査では20〜50歳の従業員28.4%が休み明けに退職を希望し、20代では41.1%に達する。正月明けに「退職したい」と感じるのは30.8%（約3人に1人）。\n\nただし、連休疲れの一過性ではなく、むしろ平時の職場環境に根ざした問題だと分析される。年末の30.8%から新年初期12.3%へ意欲が変動するが、全体的には高い水準。若年層での比率が顕著で、定着問題が深刻。企業側は単なる心身ケアではなく、職場構造・雇用体制の抜本改革を迫られている。",
+    "tags": [
+      "日本",
+      "離職",
+      "職場",
+      "人材"
+    ],
+    "section": "ビジネス",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/30/news006.html",
+    "importance": 3,
+    "image_query": "office workplace employees work environment",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:49.808Z",
+    "publishedAt": "2026-12-29T23:00:00.000Z"
+  },
+  {
+    "slug": "20261230-25",
+    "headline": "天文学者、外来彗星系の数を倍化 79個の彗星候補を新たに同定",
+    "lead": "彗星による恒星の減光現象を観測。これまで2つだった外来彗星系は4つに増加。1つの星では毎日0.71個の彗星が通過している観測結果も。",
+    "body_markdown": "天文学者らが外来彗星（exocomets）システムの数を倍増させた。Aislyn Bell率いる研究チームは2つの極度デブリディスク恒星の周りで79個の外来彗星候補を検出。うち1恒星では76個、もう1恒星では3個の外来彗星と、29個の追加デブリイベントを同定した。\n\n従来、外来彗星系はBeta Pictorisとrz Pscの2例のみ。研究チームは新たに2システムを追加確認し、既知の数を2倍に拡大。1星では毎日約0.71個の彗星が通過し、最小幅は0.2km程度。300光年先の彗星を捉える手法が精密化。太陽系外からのoursへの来訪者である3I/ATLAS級の天体も含まれる可能性。今後、より強力な望遠鏡で外来彗星検出が一般化する見込み。",
+    "tags": [
+      "天文学",
+      "彗星",
+      "外来天体",
+      "観測"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
+    "importance": 3,
+    "image_query": "astronomy telescope space stars universe",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:49.810Z",
+    "publishedAt": "2026-12-30T03:20:01.000Z"
+  },
+  {
+    "slug": "20261230-26",
+    "headline": "ゾンビキノコ、死後10ヶ月間クモに執着 『ラスト・オブ・アス』の原点も謎深化",
+    "lead": "『ラスト・オブ・アス』の題材・ゾンビキノコが死後10ヶ月間、蟻をもがきつかせたままにする。研究者が死体の「墓地」を発見し、感染クモが実は長期存続することが判明。",
+    "body_markdown": "フィクション『ラスト・オブ・アス』の題材となったゾンビキノコ（Ophiocordyceps unilateralis）が、より不気味な性質を持つことが判明した。感染したクモは死後10ヶ月以上、その場に留まる「死のつかみ」を保ち続ける。\n\n科学者らが熱帯地方で「キノコの墓地」を発見。通常は腐食が急速な熱帯環境でも、感染死骸は例外的に分解されず執着し続ける。クモが噛みついた葉に張り付いたまま、長期的に生物分解に耐える。研究者は、これが調査データの誤解につながる可能性を指摘。感染流行の実規模よりも広く見える原因になり得るという。ドラマ『ラスト・オブ・アス』はこのキノコに着想を得たが、実際の生態はさらに複雑・ゾッとする側面を備えている。",
+    "tags": [
+      "キノコ",
+      "生物学",
+      "科学",
+      "寄生"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+    "importance": 3,
+    "image_query": "fungus biology microscope research",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:49.812Z",
+    "publishedAt": "2026-12-29T23:18:10.000Z"
+  },
+  {
+    "slug": "20261230-27",
+    "headline": "白矮星の磁場、近傍惑星の生命圏を再開する可能性",
+    "lead": "中国の研究が示唆：死んだ恒星・白矮星の磁場が自転することで惑星に加熱。従来は宜居可能性が低かった白矮星系で、磁場による「第二の可宜居」が実現し得る。",
+    "body_markdown": "中国の研究チームが、白矮星（核融合を終えた恒星残骸）の周囲の惑星が、磁場由来の加熱により生命を保ちうることを計算で示した。白矮星の自転磁場が生成する「磁気単極誘導」により、近傍の岩石惑星が暖まる仕組み。\n\n従来、恒星残骸周辺は直接放射が少なく、生命圏は限定的と考えられていた。しかし磁場加熱により「甘い領域」が形成され、自転速度と軌道距離の組み合わせで宜居性が生まれる。研究は「磁気単極誘導が白矮星宜居圏を従来と異なり可能にする、新たな機構」と指摘。生命存在可能な惑星の探索対象を大幅に拡大。",
+    "tags": [
+      "白矮星",
+      "惑星",
+      "生命",
+      "宇宙"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html",
+    "importance": 3,
+    "image_query": "white dwarf star astronomy space",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:49.814Z",
+    "publishedAt": "2026-12-30T01:20:02.000Z"
+  },
+  {
+    "slug": "20261230-28",
+    "headline": "AI が岩石スキャンを 3D モデル化、掘削誤差 75% 削減",
+    "lead": "Skoltech の研究チームが自己教師あり学習を使用。岩石スキャンから 3D デジタルモデルを自動生成、熟練工による手作業注釈の必要性を大幅削減。油田・地熱抽出に応用。",
+    "body_markdown": "Skoltech（VEB.RF Group傘下の研究機関）が、物理ガイド型自己教師あり学習でニューラルネットワークを訓練。X線スキャン画像から岩石コアの3次元デジタルモデル生成を実現。従来は専門家による手作業ラベル付けが必須だったが、新手法では最終段階と少量データのみで済む。\n\n有教師学習との比較で、岩石透過率推定の誤差を17%から4%へ削減。これは約75%の誤差削減に相当する大幅な改善。大規模試験対象が限定的だが、石油・ガス回収最適化、削孔地点選定、水素地中貯蔵、CO2隔離、地下水抽出、地熱生産など多岐に応用される。手動ラベル付けコストが高く、大規模スキャン体積と細孔構造を同時に処理する課題が解決される。",
+    "tags": [
+      "AI",
+      "岩石",
+      "3D",
+      "地質学"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
+    "importance": 3,
+    "image_query": "geological scanning 3D modeling technology",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:49.832Z",
+    "publishedAt": "2026-12-29T23:40:04.000Z"
+  },
+  {
+    "slug": "20261230-29",
+    "headline": "2027 年技術トレンド 10 選：半導体・防衛・宇宙、日本の勝機を米投資家が解説",
+    "lead": "OpenAI・SpaceX に出資した米ベンチャー投資家 Anis Uzzaman が、2027 年の重要技術 10 分野を予測。AIエージェント実装化、データセンター投資、防衛テック、宇宙産業が焦点。",
+    "body_markdown": "Silicon Valley のプラグ・アンド・プレイ・テックセンター CEO である Anis Uzzaman 氏が、2027 年の技術トレンドを 10 分野解説。同氏は OpenAI、SpaceX などのスタートアップに投資してきた経験から予測を述べた。\n\nAIエージェントの実ビジネス展開が進み、単なる実験段階から脱する見込み。データセンター投資は継続加速され、米国大手テック企業の 2026 年支出は 8～8.3 兆ドルに及ぶ。防衛テックは SpaceX など民間企業の関与拡大。クラウドの代替として AI 専用インフラを提供する「Crusoe」型新興企業も台頭。半導体、防衛、宇宙など日本企業にも勝機ありとの分析。",
+    "tags": [
+      "テクノロジー",
+      "トレンド",
+      "AI",
+      "投資"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+    "importance": 4,
+    "image_query": "technology innovation data center servers",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxfHx0ZWNobm9sb2d5JTIwaW5ub3ZhdGlvbiUyMGRhdGElMjBjZW50ZXIlMjBzZXJ2ZXJzfGVufDF8MHx8fDE3OTg2MjQxMzB8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Taylor Vick",
+      "profileUrl": "https://unsplash.com/@tvick?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "cable network"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:50.271Z",
+    "publishedAt": "2026-12-29T23:00:00.000Z"
+  },
+  {
+    "slug": "20261230-30",
+    "headline": "日本の野党勢力が分散化、通常国会で政権との向き合い方が問われる",
+    "lead": "日本の野党内で党の分裂と新党結成が相次ぎ、勢力が分散。1 月の通常国会を前に、各野党がどのような体制で政府・与党に対峙するかが焦点に。",
+    "body_markdown": "日本の野党勢力が大きく分散化する中、1月の通常国会召集を控える。野党内では党の分裂、新党結成が相次ぎ、政権与党に対する統一的な抵抗体制が弱体化している。\n\n野党各党が、政府・与党とどのような体制で向き合い、どのような戦略で臨むのかが次の焦点。勢力の分散は、野党のまとまった反対活動を難しくする一方で、個別政策での役割分担も生まれる可能性。通常国会での予算案審議、法案可否の投票結果が、今後の野党再編のシグナルになるとみられている。",
+    "tags": [
+      "日本",
+      "政治",
+      "野党",
+      "国会"
+    ],
+    "section": "政治",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261230de99378",
+    "importance": 3,
+    "image_query": "parliament politics government debate",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:50.273Z",
+    "publishedAt": "2026-12-30T01:47:48.000Z"
+  },
+  {
+    "slug": "20261230-31",
+    "headline": "日本の半導体企業、AI ブームで急伸 ソフトバンク・富士通・東京エレが注力",
+    "lead": "日本企業がAI データセンター向けの半導体需要に乗じ、成長加速。ソフトバンク、富士通、東京エレクトロンなど大手がこぞって投資・開発体制を強化。",
+    "body_markdown": "AI ブームが日本の半導体関連企業の経営戦略を大きく変える。ソフトバンクグループは AI チップインフラ開発に注力し、「AI チップが産業競争力に絶対不可欠」と位置づけている。富士通は NVIDIA と ARM に対抗する独自 CPU「無知開」を開発、日本第一級を標榜。東京エレクトロン、JSR など材料・製造側の企業も、AI 需要に応じた供給チェーン拡張を急いでいる。\n\nただし業界内では供給不足や、データセンター投資減速論の懸念も広がっている。TOTO など異業種も AI 導入で 70 億円規模のビジネス応用を展開。日本企業は AI ブームを商機と捉え、戦略的対応に動く状況が続いている。",
+    "tags": [
+      "半導体",
+      "日本",
+      "AI",
+      "ビジネス"
+    ],
+    "section": "ビジネス",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+    "importance": 4,
+    "image_query": "semiconductor manufacturing technology factory",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1607398027660-bfbb54b28815?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyOXx8c2VtaWNvbmR1Y3RvciUyMG1hbnVmYWN0dXJpbmclMjB0ZWNobm9sb2d5JTIwZmFjdG9yeXxlbnwxfDB8fHwxNzk4NjI0MTMwfDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Glsun Mall",
+      "profileUrl": "https://unsplash.com/@glsun?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "man in blue dress shirt holding black and gray dslr camera",
+      "description": "GLSUN is a optical solution company, offer its customers low-cost, reliable optical products with superior performance in volume, GLSUN strives to develop innovative solutions leveraging III-V semiconductor laser chip technology to interconnect the world for the future. "
+    },
+    "mode": "full",
+    "createdAt": "2026-12-30T09:48:50.842Z",
+    "publishedAt": "2026-12-29T23:00:00.000Z"
+  },
+  {
     "slug": "20261230-01",
     "headline": "国連、米国のキューバ攻撃を国際法違反と指摘",
     "lead": "米国がキューバ攻撃後、国連安保理で中露仏を含む各国がウォルツ大使の正当化主張に反発。",

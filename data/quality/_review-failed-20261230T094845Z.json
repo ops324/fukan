@@ -1,0 +1,328 @@
+[
+  {
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "headline": "Google AI 12月の新モデル、効率性と音声双方向を強化",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "主要な数値（Helium 40%削減、Titanium 5倍）はいずれも出典と一致。各モデルの機能説明も概ね正確。",
+    "suggestions": [
+      "「Intelligent Eyewear」の70言語翻訳について、出典ではGemini Transcribeが88〜93言語対応と記載されており、スマートグラス向け機能との区別をより明確にすると精度が上がる。",
+      "MedGemma 2の説明で「診療ガイドを参照」とあるが、出典では「臨床スコア計算」との表現があり、若干のずれがある。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+    "headline": "Google Gemini 4流出、クラウドテスト環境への不正侵入が原因",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "「流出したのはソースコードのみで、AIモデルそのもの（学習済み重み）は盗まれていないと確認した」と記述しているが、出典（ITmedia）では「モデルの重み（学習パラメータ）が取得されたかは明らかにされていません」と報道しており、Googleが重みの安全を「確認した」という事実は出典に存在しない。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "出典のITmedia記事では「モデルの重みが取得されたかは明らかにされていません」と明記されている。「盗まれていないと確認した」という記述は出典の記述と矛盾するため、「重みが取得されたかどうかは明らかにされていない」と訂正が必要。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+    "headline": "Oracle、Broadcom から15.7億ドル調達し OpenAI 向けチップ購入へ",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 2,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "融資額を「15.7億ドル」と記載しているが、CNBCの記事（タイトル: "Oracle lines up to $15.7 billion"）および本文では「157億ドル（$15.7 billion）」が正確な金額であり、桁が1桁少ない誤りがある。見出しにも同じ誤りが含まれる。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "CNBCの見出しは「Oracle lines up to $15.7 billion from Broadcom」であり、本文でも「最大157億ドル」（$15.7 billion）と明記。本文・見出しの「15.7億ドル」は「157億ドル」（$15.7 billion）が正しい。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+    "headline": "Meta AI責任者、発言問題で謝罪 「人類は生成AIより愚か」と発言",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "発言内容（「人類は愚か」「AIがビジネス構築で優秀」）、謝罪の経緯、VC企業の説明、Metaの立場はいずれも出典と一致。",
+    "suggestions": [
+      "Engadetの出典では「Meta以前のAI業務をs**t showと評価」という発言も報じられており、記事に加えると文脈が補強される。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+    "headline": "米国キューバ攻撃、LNG 世界供給の94%が通る海峡の安全保障を脅かす",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "94%という数値、フロリダ海峡・ユカタン海峡の記述、ホワイトハウスの地図言及はRSS要約で確認。The Vergeはbot拒否で本文取得不可だが、主要な事実は要約と一致。",
+    "suggestions": [
+      "「欧州とアジアのエネルギー市場も注視している」という記述は出典の要約に含まれない補足であり、出典に帰属するか論評として明示することが望ましい。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+    "headline": "英国人口、2027年初に65歳以上が18歳未満を上回る見通し",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 3
+    },
+    "overall": 4,
+    "critique": "47,000人増加・過去21世紀最低・65歳以上が18歳未満を初めて上回る予測はRSS要約で確認。The Guardianはbot拒否で本文取得不可。",
+    "suggestions": [
+      "「イラン紛争に伴う借り入れ金利上昇が人口減圧要因」という記述は、同日の別Guardian記事（住宅価格記事）で言及されており、人口記事にも含まれるか出典の確認が推奨される。",
+      "「宜居性」ではなく「居住可能性」の方が標準的な日本語表現だが、これは体裁の指摘。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+    "headline": "富士通、ロボットが「空気を読む」フィジカルAIで複数ロボット情報共有",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 3,
+      "neutrality": 4,
+      "headline": 3,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "World Model技術の説明、2025年4月のPhysical Robotics Research Center設立、社長の「あらゆる産業への展開が重要」という発言は出典と一致。",
+    "suggestions": [
+      "見出しの「空気を読む」はキャッチーだが、出典の技術的な内容と比べてやや感覚的すぎる表現。",
+      "構成の前半が技術説明に偏り「なぜ重要か」の分析部分が薄い。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+    "headline": "アジア4行のサイバー攻撃で2000万ドル盗難、送金制限強化へ",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "4行の名称・被害額（Bank of Maharashtra約1000万ドル、Bank Jambi約860万ドル、Bank SinoPac約127万ドル、Maybank Singapore約175,000ドル）、DBSの12時間冷却期間はいずれも出典と一致。",
+    "suggestions": [
+      "Maybank Singaporeの被害額を「シンガポールドル227,000（約175,000米ドル）」としているが、出典の記載通貨（SGDかUSDか）を明確にするとより正確。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+    "headline": "ロシア攻撃でウクライナ鉱山に223人が坑内に取り残される",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "1人死亡・4人負傷（14歳少女含む）・クルィヴィ・リフで223人取り残し・停戦21:01 GMT開始はいずれも出典と一致。事実の取り扱いが中立かつ正確。",
+    "suggestions": [],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.itmedia.co.jp/business/articles/2612/30/news006.html",
+    "headline": "正月明けに退職が急増する日本、根本は職場環境の問題",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 3,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "主要な数値（28.4%・20代41.1%）は出典と一致。構成と論旨も概ね出典の内容と整合。",
+    "suggestions": [
+      "「年末の30.8%から新年初期12.3%へ意欲が変動」という具体的な数値は出典から確認できなかった。これらは他の調査数値と混同していないか確認が望ましい。",
+      "「退職希望」と「退職を考えている」の調査設問の違いが記事内で混在している可能性があるため、出典の調査設問を確認するとよい。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
+    "headline": "天文学者、外来彗星系の数を倍化 79個の彗星候補を新たに同定",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 3
+    },
+    "overall": 4,
+    "critique": "79個の候補（76+3）、29個のデブリイベント、Aislyn Bell（ジョンズ・ホプキンス大学）、1日0.71個通過・最小0.2kmは出典と一致。既知2システムを2倍にしたという主張も確認。",
+    "suggestions": [
+      "「rz Psc」という星名の表記は出典を再確認すること（大文字でRZ Pscが正式表記の可能性がある）。",
+      "「3I/ATLAS」への言及は本文の最後に唐突に現れ、出典に記載があるか確認が望ましい。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+    "headline": "ゾンビキノコ、死後10ヶ月間クモに執着 『ラスト・オブ・アス』の原点も謎深化",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 2,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "見出しおよび本文で「クモ（spider）」が10ヶ月間執着し続けると記述しているが、出典（ScienceDaily）では研究の主体は「蟻（ant）」であり、感染した生物の60%以上が蟻。10ヶ月間の死後執着も蟻について報告されたもの。リードの一部では「蟻」と正しく記載されているが、見出しと本文では「クモ」と誤って記述しており、事実の取り違えがある。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "ScienceDailyの記事では「感染した蟻（ant）が少なくとも10ヶ月間植物に付着したままであった」と報告しており、感染生物の60%超が蟻。見出しの「クモに執着」→「蟻に執着」、本文の「感染したクモは」→「感染した蟻は」に統一する必要がある。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html",
+    "headline": "白矮星の磁場、近傍惑星の生命圏を再開する可能性",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 3,
+      "originality": 4,
+      "japanese": 3
+    },
+    "overall": 4,
+    "critique": "中国研究チームによる「magnetic unipolar induction（磁気単極誘導）」のメカニズム、自転速度・軌道距離の組み合わせで宜居性が生まれるという主旨は出典と一致。",
+    "suggestions": [
+      "「宜居性」「宜居可能性」は日本語として不自然。「居住可能性（ハビタビリティ）」が標準的な表現。",
+      "見出し「生命圏を再開する」は若干不正確。出典では「habitability（居住可能性）が実現し得る」という主張であり、既存の生命圏の「再開」という文脈ではない。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
+    "headline": "AI が岩石スキャンを 3D モデル化、掘削誤差 75% 削減",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 4,
+      "structure": 4,
+      "neutrality": 5,
+      "headline": 4,
+      "originality": 4,
+      "japanese": 4
+    },
+    "overall": 4,
+    "critique": "誤差17%から4%への削減、Skoltech（VEB.RF Group傘下）という研究機関名、自己教師あり学習の手法はいずれも出典と一致。75%削減は実際の76.5%のわずかな丸め誤差で許容範囲。",
+    "suggestions": [
+      "出典では削減率を「約4倍（factor of four）」と表現しており、「75%削減」は計算として正確だが表現を出典に揃えると忠実度が上がる。"
+    ],
+    "sourceFetched": true
+  },
+  {
+    "link": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+    "headline": "2027 年技術トレンド 10 選：半導体・防衛・宇宙、日本の勝機を米投資家が解説",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 4,
+      "neutrality": 4,
+      "headline": 4,
+      "originality": 3,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "「米国大手テック企業の2026年支出は8〜8.3兆ドルに及ぶ」と記述しているが、出典（ITmedia）では「8030億〜8280億ドル（約129兆〜134兆円）」とあり、桁が1桁多い誤り（$8 trillion vs. $803 billion）。見出しには同一の誤りは含まれないが、本文の数値に明確な桁誤りがある。",
+    "suggestions": [],
+    "fixable": true,
+    "fixHint": "出典のITmedia記事では大手テック企業5社の2026年資本支出予想は「8030億〜8280億ドル（約129兆〜134兆円）」。本文の「8〜8.3兆ドル」は「8030億〜8280億ドル」（または「約129兆〜134兆円」）が正しく、桁が1桁多い。",
+    "sourceFetched": true
+  },
+  {
+    "link": "https://news.web.nhk/newsweb/na/nd-20261230de99378",
+    "headline": "日本の野党勢力が分散化、通常国会で政権との向き合い方が問われる",
+    "verdict": "pass",
+    "scores": {
+      "faithfulness": 3,
+      "structure": 3,
+      "neutrality": 4,
+      "headline": 3,
+      "originality": 2,
+      "japanese": 4
+    },
+    "overall": 3,
+    "critique": "NHKのRSS要約と記事タイトルの範囲では、「野党の分裂・新党結成が相次ぎ勢力分散」「通常国会で政府与党への対峙体制が焦点」という内容は一致。出典本文は認証確認が必要で全文取得不可だが、記事内容は一般的かつ検証可能な観測の範囲に収まっている。",
+    "suggestions": [
+      "具体的にどの党が分裂したか、どの新党が結成されたかの情報が含まれていないため、読者の理解を深める余地がある。",
+      "独自の論評が薄く、ほぼRSS要約の言い換えに近い。"
+    ],
+    "sourceFetched": false
+  },
+  {
+    "link": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+    "headline": "日本の半導体企業、AI ブームで急伸 ソフトバンク・富士通・東京エレが注力",
+    "verdict": "veto",
+    "scores": {
+      "faithfulness": 2,
+      "structure": 3,
+      "neutrality": 4,
+      "headline": 3,
+      "originality": 3,
+      "japanese": 3
+    },
+    "overall": 3,
+    "critique": "出典のITmedia記事をフェッチしたが本文が文字化けで読み取れず、記事内容を照合できない。特に「富士通はNVIDIAとARMに対抗する独自CPU『無知開』を開発」「TOTOなど異業種もAI導入で70億円規模のビジネス応用」という具体的な固有名詞・数値が出典から確認できない。「無知開」というCPU名は出典候補のRSS要約（東京エレクトロン・富士通・JSRに言及）にも記載がなく、裏付けが取れない状態。",
+    "suggestions": [],
+    "fixable": false
+  }
+]
