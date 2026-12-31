@@ -1,5 +1,394 @@
 [
   {
+    "slug": "20261231-22",
+    "headline": "カシミール地方で歴史的豪雪、60人以上が雪崩に埋まる",
+    "lead": "インド統治下のカシミール地方で数十年ぶりの激しい降雪が発生。積雪396cm、少なくとも60人が雪崩に埋まっている。",
+    "body_markdown": "インド統治下のカシミール地方で12月30～31日、地中海上の複数の西部擾乱をもたらした激しい豪雪により、雪崩が発生した。バンディポーラ地区のGGシェイク村が最も被害を受けており、少なくとも60人が雪崩に埋まっていると懸念されている。現在までに確認された死者は25人以上で、うち21人が雪崩により、4人が落ちてきた岩石により亡くなった。\n\nソナマルグ山岳リゾートでは積雪が約396センチメートルに達し、スリナガルでも「10年以上で最も激しい降雪」が記録された。地域は数十年ぶりの降雪量に見舞われている。救助活動が続いており、1,000人以上の観光客と地元住民がすでに救助されている。空港の便は3日間停止し、多くの観光客が立ち往生している。パキスタン北部のギルギット・バルティスタン地域も影響を受けており、広域的な気象災害となっている。",
+    "tags": [
+      "カシミール",
+      "自然災害",
+      "雪崩"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
+    "importance": 4,
+    "image_query": "avalanche snow mountain rescue",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1741540037533-2a84caa3e5ac?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw0fHxhdmFsYW5jaGUlMjBzbm93JTIwbW91bnRhaW4lMjByZXNjdWV8ZW58MXwwfHx8MTc5ODcwOTI3Mnww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Ed Wingate",
+      "profileUrl": "https://unsplash.com/@ed_wingate?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A helicopter rescues people from a snowy area",
+      "description": "A rescue helicopter rises up above the snowy mountains to rescue an injured man, whilst a paramedic signals for the helicopter to land."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:52.566Z",
+    "publishedAt": "2026-12-31T07:46:48.000Z"
+  },
+  {
+    "slug": "20261231-23",
+    "headline": "石油価格が急騰、トランプ大統領のイラン攻撃検討が影響",
+    "lead": "トランプ大統領がイランへの新たな大規模攻撃を検討しているとの報道を受け、ブレント原油が1バレル87.88ドルに上昇。",
+    "body_markdown": "ニューヨーク・タイムズの報道によると、トランプ大統領がイランへの新たな大規模攻撃を検討しているとの情報を受け、石油市場が反応した。ブレント原油先物は4.3%上昇して1バレルあたり87.88ドル、WTI原油先物は4.4%上昇して79.75ドルで取引されている。\n\nトランプ大統領は以前、イラン攻撃計画から撤退し、経済的圧力への戦略転換を示唆していた。しかし、ホルムズ海峡での船舶への継続的な攻撃を受け、軍事行動の再検討につながっているとみられる。同大統領はまだ最終決定を下していない。\n\n2026年通年でのブレント原油上昇は44%で、2021年以来の最大年間増加率。WTI原油は39%の上昇で、過去5年間で最大となった。ホルムズ海峡での海上封鎖と船舶攻撃による供給懸念が要因。",
+    "tags": [
+      "石油",
+      "地政学",
+      "トランプ"
+    ],
+    "section": "経済・マネー",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "importance": 4,
+    "image_query": "oil prices trading market",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1648098893250-1d03dce92467?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw0fHxvaWwlMjBwcmljZXMlMjB0cmFkaW5nJTIwbWFya2V0fGVufDF8MHx8fDE3OTg3MDkyNzJ8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Tyler Prahm",
+      "profileUrl": "https://unsplash.com/@tprahm?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a close up of a clock with numbers on it"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:53.106Z",
+    "publishedAt": "2026-12-31T08:40:01.000Z"
+  },
+  {
+    "slug": "20261231-24",
+    "headline": "米国が中国車を2042年まで禁止、自動車産業に大打撃",
+    "lead": "トランプ大統領が中国など敵対国の自動車販売を禁止する法案に署名。国家安全保障とも雇用確保を理由に。",
+    "body_markdown": "トランプ大統領は、中国・ロシア・イラン・北朝鮮に関連する自動車およびソフトウェア、ハードウェアの米国内での販売・製造・輸入を禁止する法案に署名した。法律は2042年まで効力を持つ。これは過去数十年間で米国が自動車産業に対して行った最大規模の措置である。\n\n議会とアメリカの自動車大手メーカーは、国家安全保障上の懸念と雇用喪失の危機を背景に、この措置に強く支持を表明していた。中国は電気自動車や自動運転技術で急速に台頭しており、米市場への浸透が懸念されていた。法案は国家安全保障委員会の権限を強化し、敵対国の自動車技術からの保護を強化するもの。",
+    "tags": [
+      "自動車産業",
+      "中国",
+      "米中対立"
+    ],
+    "section": "ビジネス",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261231de99716",
+    "importance": 4,
+    "image_query": "car manufacturing factory assembly",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1520548729987-7fba97e811c7?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwzfHxjYXIlMjBtYW51ZmFjdHVyaW5nJTIwZmFjdG9yeSUyMGFzc2VtYmx5fGVufDF8MHx8fDE3OTg3MDkyNzN8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Noah Negishi",
+      "profileUrl": "https://unsplash.com/@noah_negishi?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "grayscale photography of cars",
+      "description": "Trapped"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:53.590Z",
+    "publishedAt": "2026-12-31T07:57:00.000Z"
+  },
+  {
+    "slug": "20261231-25",
+    "headline": "日本が出産無償化へ、2028年2月から新制度開始",
+    "lead": "公的医療保険で賄われる出産無償化が2028年2月に開始。基本単価55万円に加えて全妊婦に2万円の現金給付。",
+    "body_markdown": "日本政府は出産の経済的負担を軽減するため、新たな無償化制度を2028年2月から開始することを発表した。制度は公的医療保険によって賄われ、出産の基本単価を55万円に設定。さらに、すべての妊婦に2万円の現金給付を行う。\n\n新制度では、一連の出産関連費用を本人が把握できるよう透明性を重視した仕組みが構築される。これにより、出産時の経済負担が大幅に軽減される見込み。妊婦や出産予定者にとって家計の圧迫が緩和され、少子化対策の一環としても位置づけられている。",
+    "tags": [
+      "出産",
+      "少子化対策",
+      "社会保障"
+    ],
+    "section": "政治",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261231de99619",
+    "importance": 4,
+    "image_query": "pregnancy maternity hospital care",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1786359305467-e8a94d0c7017?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxN3x8cHJlZ25hbmN5JTIwbWF0ZXJuaXR5JTIwaG9zcGl0YWwlMjBjYXJlfGVufDF8MHx8fDE3OTg3MDkyNzR8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Cambridge hospital",
+      "profileUrl": "https://unsplash.com/@cambridge99?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "The grey facade of Belle Vue's Cambridge Hospital with a red cross logo",
+      "description": "Belle Vue’s Cambridge Hospital is a leading pregnancy hospital in bangalore, renowned for its expertise in IVF, fertility treatments, obstetrics, gynecology, laparoscopy, and maternity care. With over 42 years of experience and one of the highest success rates in fertility treatments, the hospital has helped thousands of families realize their dreams of parenthood. Cambridge Hospital combines advanced medical technology with compassionate care to provide comprehensive women’s healthcare services in Bangalore."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:54.395Z",
+    "publishedAt": "2026-12-31T01:42:00.000Z"
+  },
+  {
+    "slug": "20261231-26",
+    "headline": "ChatGPT、Google検索より学習効果が低い 研究が示す",
+    "lead": "米大学研究チームが ChatGPT と Google 検索の学習効果を比較。ChatGPT は完成品を優先し、基礎理解が劣ると判明。",
+    "body_markdown": "ジョージア工科大学やミシガン大学の研究者らが実施した研究では、ChatGPT と Google 検索（AI要約機能無効）の学習効果を比較した。栄養と食事計画をテーマに、80人の参加者を2グループに分け、8日間の学習を実施した。\n\n結果、ChatGPT を使用したグループの方が Google 検索を使用するグループよりも学習効果が低い傾向が示された。特に、学んだ知識を応用したり、複数の情報を比較評価したりする力に差が表れた。\n\nChatGPT が学習効果を低めた理由は、基礎的な仕組みよりも完成された成果物を優先して出力する傾向があり、原理原則の学習ステップが省略されやすいこと。また、対話型インターフェースにより、ユーザーは視野が狭まり、与えられた情報をそのまま受け入れるだけの受け身の学習に陥りやすくなることが判明した。",
+    "tags": [
+      "AI",
+      "教育",
+      "学習",
+      "ChatGPT"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+    "importance": 3,
+    "image_query": "learning education student computer",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:54.401Z",
+    "publishedAt": "2026-12-31T03:00:00.000Z"
+  },
+  {
+    "slug": "20261231-27",
+    "headline": "Genspark が AI 音声デバイス VoicePad 発表、2月発売予定",
+    "lead": "PC 作業用 AI ボイスデバイス SecondBrain VoicePad が登場。5ボタンとマイクで音声入力を簡素化。2月発売予定。",
+    "body_markdown": "AI スタートアップ Genspark は、PC 作業向けの新デバイス SecondBrain VoicePad を発表した。5つのボタンとマイクを備えたデバイスで、音声入力による AI との対話を簡素化する。\n\nボタンには「マクロ」を登録でき、単押しでアプリ起動、長押しで音声入力など、1ボタンで2つのアクションが可能。背後で動く Genspark AI サービスと連携し、文章翻訳や会議の議事録自動作成、英文の即座の日本語訳などをボタンとマイクだけで実行できる。PC ではスマホのように口元にマイクを寄せられないため、このデバイスが便利さを高めるとみられている。\n\n発売は2027年2月の予定。複数の LLM に対応し、AI スーパーチームなど様々な AI サービスと連携できる設計になっている。",
+    "tags": [
+      "AI",
+      "デバイス",
+      "音声入力"
+    ],
+    "section": "テクノロジー",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+    "importance": 3,
+    "image_query": "device microphone voice input",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:54.402Z",
+    "publishedAt": "2026-12-31T01:00:00.000Z"
+  },
+  {
+    "slug": "20261231-28",
+    "headline": "米民主党予選は投票者の「取引不可条件」が分裂要因",
+    "lead": "Politico 調査で民主党予選候補は多くの有権者の「取引不可条件」に直面。共和党は比較的に統一.",
+    "body_markdown": "POLITICO の新しい世論調査が、2028年民主党大統領予選の複雑な課題を浮き彫りにした。民主党有権者は投票候補を選ぶ際に多くの「取引不可条件」（deal-breakers）を持っており、これが予選戦を複雑にしている。\n\n調査結果によると、民主党有権者の間では特定の政策や人物像に関する強い拒否反応が見られる。これに対し、共和党側はより統一的な支持基盤を保持している傾向が示唆された。複数の民主党大統領候補は、広い一次予選の投票層を満たすために、各々異なる有権者セグメントの「取引不可条件」を回避する必要に直面している。",
+    "tags": [
+      "米国政治",
+      "大統領選",
+      "世論調査"
+    ],
+    "section": "政治",
+    "source": "Politico",
+    "link": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
+    "importance": 3,
+    "image_query": "voting election political campaign",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:54.403Z",
+    "publishedAt": "2026-12-31T14:00:09.000Z"
+  },
+  {
+    "slug": "20261231-29",
+    "headline": "南アフリカの ANC 衰退が加速、腐敗と統治失敗で民心離反",
+    "lead": "南アフリカ最大政党・ANC の30年支配が揺らぐ。11月の地方選で得票率は低下。腐敗と生活改善の失敗が主因。",
+    "body_markdown": "南アフリカの解放勢力で最大政党・アフリカ民族会議（ANC）の政治支配が歴史的に衰退している。11月の地方選挙で、かつての圧倒的多数派は大きく後退した。有権者は、自治体の水道・電力断絶、落ちた道路、未清掃のゴミ、そして世界有数の犯罪・失業率に対する不満を表明した。\n\nANC は1994年の民主化以来、30年間政権を担い続けてきたが、高い腐敗疑惑と国民生活の改善失敗により信用を失っている。トップ警察官と政治家による一連の汚職事件も打撃となっている。\n\n党は2027年に新指導部を選出する予定だが、現在までのところ変化に必要な改革は実施されておらず、党の衰退傾向は続いている。南アフリカの政治地図が30年ぶりに大きく変わろうとしている。",
+    "tags": [
+      "南アフリカ",
+      "政治",
+      "選挙"
+    ],
+    "section": "国際・地政学",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+    "importance": 4,
+    "image_query": "voting ballot election democratic",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1593739715742-14bb1d064883?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxNHx8dm90aW5nJTIwYmFsbG90JTIwZWxlY3Rpb24lMjBkZW1vY3JhdGljfGVufDF8MHx8fDE3OTg3MDkyNzR8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Dan Dennis",
+      "profileUrl": "https://unsplash.com/@cameramandan83?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "text",
+      "description": "Postcards     {{ Check your registration at vote.org }}"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:55.047Z",
+    "publishedAt": "2026-12-31T06:00:44.000Z"
+  },
+  {
+    "slug": "20261231-30",
+    "headline": "ロシア・ウクライナが新年停戦、1月1日夜まで予定",
+    "lead": "ロシアとウクライナが新年の停戦を実施。1月1日夜まで予定。両国による激しい攻撃の後での合意。",
+    "body_markdown": "ロシアとウクライナは、新年を迎えて停戦協定に合意した。この停戦は1月1日の夜間まで予定されている。停戦は両国による一連の激しい軍事攻撃の後での実施となる。\n\n停戦の正式な条件と持続期間については詳細が発表されていないが、この合意は両国の新年の人道的配慮を示すものとみられている。停戦期間中、両国は軍事活動を一時的に制限する予定。停戦後の交渉継続の見通しについては、現在のところ明らかにされていない。",
+    "tags": [
+      "ロシア",
+      "ウクライナ",
+      "紛争"
+    ],
+    "section": "国際・地政学",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+    "importance": 4,
+    "image_query": "war military conflict soldiers",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1708458660791-1c4a5a0a7168?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw0fHx3YXIlMjBtaWxpdGFyeSUyMGNvbmZsaWN0JTIwc29sZGllcnN8ZW58MXwwfHx8MTc5ODcwOTI3NXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Vony Razom",
+      "profileUrl": "https://unsplash.com/@vonyrazom?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a group of men in camouflage holding guns"
+    },
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:55.749Z",
+    "publishedAt": "2026-12-31T06:49:42.000Z"
+  },
+  {
+    "slug": "20261231-31",
+    "headline": "AI が生産性を上げていない、エコノミスト誌が指摘",
+    "lead": "エコノミスト誌の分析で、AI 技術が期待ほど経済生産性を向上させていないことが明かされた。",
+    "body_markdown": "エコノミスト誌は、AI が経済の生産性向上をもたらしていないという調査結果を報道した。AI テクノロジーが急速に進化し、企業への導入も進んでいるにもかかわらず、期待された生産性の大幅向上は実現していないとの分析である。\n\nこの論文は、AI 導入に高い期待を持つ企業や政策立案者の間に衝撃を与えている。生産性の停滞について、記者らは複数の可能性を探索している。AI ツールの実際の活用が期待ほど進まないこと、導入に伴う人員調整や組織改革のコスト、既存業務プロセスへの統合の難しさなどが挙げられる。さらに、AI が既存タスクを効率化する一方で、根本的に新しい価値を生み出す革新的な応用が限定的であることも指摘されている。",
+    "tags": [
+      "AI",
+      "経済",
+      "生産性"
+    ],
+    "section": "経済・マネー",
+    "source": "The Economist",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+    "importance": 4,
+    "image_query": "productivity work office technology",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1758874572245-ac3a55a8c159?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMnx8cHJvZHVjdGl2aXR5JTIwd29yayUyMG9mZmljZSUyMHRlY2hub2xvZ3l8ZW58MXwwfHx8MTc5ODcwOTI3Nnww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Vitaly Gariev",
+      "profileUrl": "https://unsplash.com/@silverkblack?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Man with dreadlocks working on a laptop in an office",
+      "description": "Tired Afro-American man is working with laptop computer in office suffering from headache touching head massaging temples. Work and health concept."
+    },
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:56.234Z",
+    "publishedAt": "2026-12-30T11:08:31.000Z"
+  },
+  {
+    "slug": "20261231-32",
+    "headline": "SpaceX、Anthropic の AI モデルで Grok を開発・訓練",
+    "lead": "SpaceX が Anthropic の AI モデルを使用して Grok の開発・訓練を行っていたことが報道。Anthropic はまだ公式コメントしていない。",
+    "body_markdown": "複数の報道により、SpaceX / xAI が xAI の Grok AI を開発・訓練する際に、Anthropic の大規模言語モデルを利用していたことが明かされた。Grok はイーロン・マスクのAI企業 xAI が開発する X（旧 Twitter）プラットフォーム向けの AI チャットボットで、xAI と X の CEO イーロン・マスク氏が推進している。\n\nこの報道は、AI 企業間の技術提携や研究活用の実態を示すものである。Anthropic は Google の出資を受ける独立した AI 研究企業で、Claude などの大規模言語モデルを開発している。Anthropic は現在、このニュースについて公式コメントを発表していない。\n\nAI 業界では、複数企業の技術が融合した形での AI サービス開発が進行しており、この事例はその一端を示している。",
+    "tags": [
+      "AI",
+      "SpaceX",
+      "Anthropic",
+      "Grok"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+    "importance": 3,
+    "image_query": "artificial intelligence machine learning data",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:56.246Z",
+    "publishedAt": "2026-12-30T18:56:55.000Z"
+  },
+  {
+    "slug": "20261231-33",
+    "headline": "神経インプラントで声を取り戻す、新職業「神経インプラント・トレーナー」誕生",
+    "lead": "MIT Tech Review が紹介する新職業。神経インプラント使用者の訓練を専門とする職種が登場。ALS 患者の音声復帰に貢献。",
+    "body_markdown": "MIT Tech Review が「神経インプラント・トレーナー」という新職業を紹介した。これは、神経インプラント技術を使用する患者の訓練・リハビリを専門とする職種である。\n\nこの職業の例として、ニコラス・カード氏が紹介された。同氏は 2023年夏、ALS（筋萎縮性側索硬化症）により音声障害を持つ患者・ケーシー・ハレル氏に対し、84回の訓練セッションを実施した。ハレル氏は、脳の音声運動皮質に埋め込まれた4つのマイクロ電極アレイを使用し、脳信号をコンピュータに解読させることで、音声を回復させることができた。\n\nこの分野は、神経インターフェース技術と神経リハビリテーションが融合する新しい領域であり、今後、神経インプラント患者の訓練・適応支援を行う専門職の需要が高まることが予想されている。",
+    "tags": [
+      "AI",
+      "医療",
+      "神経インターフェース"
+    ],
+    "section": "AI",
+    "source": "MIT Tech Review",
+    "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+    "importance": 3,
+    "image_query": "medical technology healthcare neural",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:56.248Z",
+    "publishedAt": "2026-12-30T10:00:00.000Z"
+  },
+  {
+    "slug": "20261231-34",
+    "headline": "文学界で AI 生成作品検出ツールが波紋、真正性議論に火",
+    "lead": "オンライン文学コミュニティで AI 検出ツール利用が増加、AI 生成作品の摘発が相次ぐ。真正性と著作権問題が浮上。",
+    "body_markdown": "文学界で、AI 生成作品を検出するツールが大量に使用され始め、オンラインでの論争が勃発している。AI 検出ツールにより、多くの短編小説や詩が AI 生成の疑いを指摘されるようになった。\n\nこの動きは、文学コミュニティ内に深刻な分裂をもたらしている。一方では、作家は創作の完全性と人間らしさを守ろうとしている。他方では、AI 検出ツールの不完全性や誤検知、さらには創作における AI 活用の正当性を巡る議論もある。\n\n検出ツールの信頼性については疑問も提起されており、偽陽性により無実の人間作家が告発される事例も報告されている。文学界は、AI 時代における真正性の定義、著作権保護、創作倫理の新しい枠組みを求められている。",
+    "tags": [
+      "AI",
+      "文学",
+      "著作権"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works",
+    "importance": 3,
+    "image_query": "writing book literature creative",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:56.249Z",
+    "publishedAt": "2026-12-31T07:55:36.000Z"
+  },
+  {
+    "slug": "20261231-35",
+    "headline": "Snap が児童 SNS 中毒訴訟で 3 億 5000 万ドル和解、規制強化へ",
+    "lead": "Snap が児童・未成年の SNS 依存症訴訟で 3 億 5000 万ドルの和解を合意。若年層保護強化策も導入。",
+    "body_markdown": "Snapchat の親会社 Snap は、児童・未成年の SNS 依存症に関連する集団訴訟で 3 億 5000 万ドルの和解に合意した。この和解は、同社が SNS プラットフォームで未成年ユーザーへの中毒性の影響を招いたとする指摘を受けたもの。\n\nSnapchat は、児童保護強化策として複数の変更を実施する。最も重要な施策は、ティーン向けアカウントの「7日間のチャット保持期間」がデフォルト設定となることである。従来はメッセージが読まれた後すぐに消えるのが Snapchat の特徴だったが、新制度により保護者が一定期間メッセージを確認できるようになる。さらに、同社は親と子どもの間のコミュニケーション監視ツールを強化し、家族アカウント設定の改善を行う。\n\nこの和解は、 Meta・TikTok・YouTube などの大手 SNS 企業が児童保護に関する規制圧力に直面している中で、業界全体の規制強化の兆候を示している。",
+    "tags": [
+      "SNS",
+      "児童保護",
+      "規制"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+    "importance": 3,
+    "image_query": "social media smartphone chat app",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:56.251Z",
+    "publishedAt": "2026-12-30T17:24:54.000Z"
+  },
+  {
+    "slug": "20261231-36",
+    "headline": "スリランカ、エアタクシー運航を初承認 観光産業で活用へ",
+    "lead": "スリランカが中国企業 EHang のエアタクシー運航を承認。中国外で初。観光客輸送を計画。",
+    "body_markdown": "スリランカが、中国企業 EHang のエアタクシー「Ehang」の運航許可を発行した。これは中国国外では初めてのエアタクシー運航承認である。スリランカの民間航空局（CAAI）が、EHang に対し航空運航許可証（Air Operator Certificate）を発行した。\n\nEHang は、スリランカでのエアタクシー事業により、観光客向けの飛行サービスを展開する予定。スリランカは観光産業の活性化に力を入れており、高い技術をもったエアタクシーサービスは、観光体験の付加価値向上につながると期待されている。\n\nエアタクシーは、低高度での自動運転飛行ビークルであり、都市部での短距離移動や観光用途での活用が検討されている。スリランカがこの技術の実証地となることで、アジア太平洋地域のエアタクシー市場に弾みがつくと予想される。",
+    "tags": [
+      "ドローン",
+      "観光",
+      "スリランカ"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+    "importance": 3,
+    "image_query": "aircraft drone flying vehicle",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:56.254Z",
+    "publishedAt": "2026-12-30T23:13:14.000Z"
+  },
+  {
+    "slug": "20261231-37",
+    "headline": "Woolworths がサイバー攻撃で 6 億 4700 万ドルの被害、豪州小売最大規模",
+    "lead": "オーストラリア大手小売 Woolworths がサイバー攻撃で 6 億 4700 万ドルの被害。12月にウェブサイト一時閉鎖。",
+    "body_markdown": "オーストラリアの大手スーパーマーケット チェーン Woolworths は、今月のサイバー攻撃による被害額が 6 億 4700 万ドルに達したことを発表した。これは豪州小売企業のサイバー攻撃被害としては最大規模である。\n\n攻撃の影響で、Woolworths のウェブサイトと複数のサービスが一時的に閉鎖を余儀なくされた。同社は、ハッカーが顧客データへのアクセスを得た可能性について調査中である。Woolworths は、被害復旧に数百万ドルを投じることを発表し、顧客への謝罪と情報提供を行っている。\n\nこのインシデントは、小売業がサイバー攻撃の標的になっていることを示す事例であり、大規模な組織でも高度なサイバー脅威に直面していることを浮き彫りにしている。",
+    "tags": [
+      "サイバー攻撃",
+      "小売業",
+      "オーストラリア"
+    ],
+    "section": "ビジネス",
+    "source": "BBC Business",
+    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+    "importance": 3,
+    "image_query": "cybersecurity attack computer security",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:56.255Z",
+    "publishedAt": "2026-12-31T01:52:39.000Z"
+  },
+  {
+    "slug": "20261231-38",
+    "headline": "スーダン情勢、2027年に入っても統一への道遠く",
+    "lead": "3年半以上続くスーダン内戦が新年も継続。市民は帰宅、事業再開、子どもの学校復帰を望むも、政治解決の見通し立たず。",
+    "body_markdown": "スーダンの激しい内戦は 2027 年に入っても終焉の見通しが立たない。3年半以上戦闘が続く中、スーダンの市民たちは、戦闘により引き裂かれた生活の再建を切望している。帰宅の願い、ビジネスの再開、子どもたちの学校復帰—これらは全てスーダン市民の共通の望郷の念である。\n\nしかし、政治的な統一への道は依然として遠い。両交戦勢力の対立は深刻であり、国際的な調停努力も限定的な成果しか上げていない。人道的危機は続き、多くの市民が避難生活を余儀なくされている。スーダンの復興には、政治的な和解と国際社会の支援が不可欠である。",
+    "tags": [
+      "スーダン",
+      "紛争",
+      "難民"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027",
+    "importance": 3,
+    "image_query": "conflict refugee humanitarian crisis",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2026-12-31T09:27:56.256Z",
+    "publishedAt": "2026-12-31T07:14:10.000Z"
+  },
+  {
     "slug": "20261231-01",
     "headline": "Google Geminiコード流出、FBI が調査開始",
     "lead": "Google の AI モデル Gemini 4 HydogenとCarbonのコードが盗まれ、FBI が調査に乗り出した。",

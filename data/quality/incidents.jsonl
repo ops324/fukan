@@ -435,3 +435,5 @@
 {"ts":"2026-12-30T09:48:45Z","type":"judge_absent","cause":"verdict_unusable","stage":"guard","exit":0}
 {"ts":"2026-12-30T09:48:45.512Z","type":"judge_absent","cause":"verdict_unusable","stage":"ingest","reason":"不正な JSON です: Expected ',' or '}' after property value in JSON at position 1793 (line 54 column 55)","kept":"data/quality/_review-failed-20261230T094845Z.json"}
 {"ts":"2026-12-30T21:00:16.578Z","type":"candidates","total":349,"pool":140,"skippedWeak":5,"skippedIrrelevant":5,"enriched":0}
+{"ts":"2026-12-31T09:00:20.839Z","type":"candidates","total":349,"pool":140,"skippedWeak":7,"skippedIrrelevant":5,"enriched":0}
+{"ts":"2026-12-31T09:06:11Z","type":"draft_lint","flagged":2,"drafts":22}
