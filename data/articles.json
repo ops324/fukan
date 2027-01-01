@@ -1,5 +1,266 @@
 [
   {
+    "slug": "20270101-20",
+    "headline": "スーダン紛争、エチオピア国境で地域化懸念",
+    "lead": "スーダン東部でRSF無人機攻撃で3人が殺害。エジプト・UAE など地域大国が支援関係で、紛争が地域化の懸念。",
+    "body_markdown": "スーダン東部のガダリフで1月1日、無人機による攻撃がホテルを襲撃し、アルジャジーラのカメラマンを含む3人が殺害、18人が負傷した。スーダン政府は反政府勢力（RSF）がエチオピア領土から攻撃したと主張し、エチオピアを「侵略国家」と宣言、駐エチオピア大使を召還した。\n\n2023年開始のスーダン紛争は既に地域化している。1300万人以上が避難民となり、現在の世界最大の人道危機。ガダリフ地域だけでも12月に15万人が避難。エジプトはスーダン政府軍を支援し、アラブ首長国連邦はRSFを支援するなど、地域大国が対立軸を形成。イスラエルの中東政策の変化も重なり、紛争の地域化と長期化が懸念される。",
+    "tags": [
+      "スーダン",
+      "地政学",
+      "紛争"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount",
+    "importance": 5,
+    "image_query": "conflict war military border",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1767078368382-08a278c6a153?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyfHxjb25mbGljdCUyMHdhciUyMG1pbGl0YXJ5JTIwYm9yZGVyfGVufDF8MHx8fDE3OTg3OTU0Mjd8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "noo jang",
+      "profileUrl": "https://unsplash.com/@hywoo06?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Concrete wall with barbed wire and green bushes",
+      "description": "Yongsan Park Partially Open Site"
+    },
+    "mode": "full",
+    "createdAt": "2027-01-01T09:23:47.628Z",
+    "publishedAt": "2027-01-01T07:10:27.000Z"
+  },
+  {
+    "slug": "20270101-21",
+    "headline": "イラン、5か国外相会談で地域安全保障枠組み構築へ",
+    "lead": "イランがテヘランでトルコ、パキスタン、エジプト、サウジアラビア、カタールの外相を招き、米国干渉に対抗する地域枠組み構築を狙う。",
+    "body_markdown": "イランはテヘランでトルコ、パキスタン、エジプト、サウジアラビア、カタールの外相を招き、地域安全保障をめぐる会談を開く。イランの外交官は「地域の全国家の参加による持続可能な安全保障」が必要との立場を強調し、米国の地域内干渉に対抗する地域的な協力枠組みの構築を狙っている。\n\nこの会談は米国とイランの緊張が高まる中での実施。トランプ大統領がイランへの軍事作戦再開の可能性を示唆しており、イランはこの対話を通じて外交的な糸口を探っている。同会談は、10月に開催されたトルコ、サウジアラビア、パキスタンによる四国会談に続く枠組みの強化。",
+    "tags": [
+      "イラン",
+      "地域外交",
+      "中東"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks",
+    "importance": 4,
+    "image_query": "international diplomacy conference meeting",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1541726260-e6b6a6a08b27?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyNXx8aW50ZXJuYXRpb25hbCUyMGRpcGxvbWFjeSUyMGNvbmZlcmVuY2UlMjBtZWV0aW5nfGVufDF8MHx8fDE3OTg3OTU0MzB8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "History in HD",
+      "profileUrl": "https://unsplash.com/@historyhd?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "people in conference",
+      "description": "President John F. Kennedy receives a briefing by Major Rocco Petrone at the Cape Canaveral Missile Test Annex"
+    },
+    "mode": "full",
+    "createdAt": "2027-01-01T09:23:50.379Z",
+    "publishedAt": "2027-01-01T08:07:19.000Z"
+  },
+  {
+    "slug": "20270101-22",
+    "headline": "Google、新年の決意達成をAI検索で支援",
+    "lead": "GoogleがAI ModeやPersonal Intelligenceを活用し、2027年の新年の決意を6領域で支援する機能を発表。",
+    "body_markdown": "Googleは2027年の新年の決意達成を支援するAI機能を発表した。AI Modeと検索ライブ、Personal Intelligence、Google Flightsなどを活用し、財務管理、運動計画、言語学習、旅行計画、料理支援など6つの領域で支援機能を提供する。\n\n2026年の米国検索データでは「予算内で」「言語コース」の検索が過去最高を記録。「携帯電話の使用を減らす方法」も例年以上に検索されている。Googleはこうしたニーズに応えるべく、Personal IntelligenceでGoogle Walletと連携して支出追跡や貯蓄目標の提案機能を提供、Canvasでパーソナライズされた運動スケジュールを作成できるよう拡張。",
+    "tags": [
+      "Google",
+      "AI",
+      "テクノロジー"
+    ],
+    "section": "AI",
+    "source": "Google AI",
+    "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "importance": 3,
+    "image_query": "artificial intelligence technology digital",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T09:23:50.386Z",
+    "publishedAt": "2026-12-28T16:00:00.000Z"
+  },
+  {
+    "slug": "20270101-23",
+    "headline": "高市首相、秋の総裁選で再選が焦点",
+    "lead": "参院過半数割れが続く中、秋の自民党総裁選で高市首相の再選可能性が論点化。野党の連携強化も課題。",
+    "body_markdown": "高市政権は2027年、参議院で与党が過半数に達しない状況下での政権運営を余儀なくされている。秋に予定される自民党総裁選では、高市総理大臣の再選の可能性が焦点となる。野党側は連携の重要性が増し、2027年は与野党の綱引きが一層激しくなることが予想される。政権の政策推進には参議院での野党との調整が不可欠な状況が続く。",
+    "tags": [
+      "政治",
+      "日本政治",
+      "選挙"
+    ],
+    "section": "政治",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20270101de00048",
+    "importance": 3,
+    "image_query": "parliament politics election",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T09:23:50.390Z",
+    "publishedAt": "2027-01-01T06:56:31.000Z"
+  },
+  {
+    "slug": "20270101-24",
+    "headline": "AI変革とDXの違い、企業が取り組むべき課題",
+    "lead": "AI変革とデジタルトランスフォーメーションの定義の違いを整理し、情報システム部門に依存しない推進体制の構築が重要。",
+    "body_markdown": "日本企業の間でAI活用への関心が高まる中、AI変革とデジタルトランスフォーメーション（DX）の違いが問われている。AI変革はDXより限定的であり、特定の業務プロセスやビジネス意思決定にAIを組み込むことが中心。DXはビジネスモデル全体の刷新を指す場合が多い。情報システム部門に依存しない推進体制の構築が、日本企業のAI導入の成功要因になるとの指摘がある。",
+    "tags": [
+      "AI",
+      "ビジネス",
+      "日本"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+    "importance": 3,
+    "image_query": "artificial intelligence business digital transformation",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T09:23:50.424Z",
+    "publishedAt": "2026-12-31T23:00:00.000Z"
+  },
+  {
+    "slug": "20270101-25",
+    "headline": "生成AIが「人間みたい」に文章を書ける理由",
+    "lead": "生成AIが自然な日本語を生成できるメカニズムを解説。大規模言語モデルの基礎知識が理解のカギ。",
+    "body_markdown": "ChatGPT登場により普及した生成AIが「人間のように」文章を生成できる理由は、トランスフォーマーアーキテクチャと大規模な学習データにある。生成AIは入力された単語の並びを統計的に学習し、次に続く単語を確率的に予測することで文章を生成している。このプロセスは単語の意味理解ではなく、膨大なテキストデータの統計パターンの習得。生成AIの急速な発展は、アーキテクチャ改善と計算能力向上の相乗効果の結果。",
+    "tags": [
+      "AI",
+      "LLM",
+      "技術"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+    "importance": 3,
+    "image_query": "neural network artificial intelligence code",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T09:23:50.425Z",
+    "publishedAt": "2026-12-30T23:00:00.000Z"
+  },
+  {
+    "slug": "20270101-26",
+    "headline": "植物をバイオファクトリー化、医薬品生産の可能性",
+    "lead": "葉緑体遺伝子工学により、植物を医薬品やバイオマテリアル製造の生産プラットフォームへ。",
+    "body_markdown": "植物の葉緑体に複数の合成遺伝子を導入することで、植物をバイオファクトリーとして活用する技術が注目されている。この方法の大きな利点は、複数の合成遺伝子を一度に導入でき、医薬品、高価値タンパク質、バイオマテリアルの生産プラットフォームとして機能させられる点。今後、持続可能な医薬品・バイオ素材生産の手段として期待される。",
+    "tags": [
+      "バイオテクノロジー",
+      "医薬品",
+      "サイエンス"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-efficient-biofactories.html",
+    "importance": 3,
+    "image_query": "biotechnology laboratory plant research",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T09:23:50.426Z",
+    "publishedAt": "2026-12-31T18:00:01.000Z"
+  },
+  {
+    "slug": "20270101-27",
+    "headline": "自由党、参院中心に存在感強化へ",
+    "lead": "自由党は小沢幹事長の自宅での新年会で、参院での党の地位向上を宣言。与党少数派体制での野党役割。",
+    "body_markdown": "先月発足した自由党は、小沢一郎幹事長の自宅で新年会を開いた。党幹部は、参議院において与党が過半数に達しない現状を踏まえ、野党の中心勢力として存在感を高めていく方針を確認。2027年の国会運営において、参院少数派の自民党・公明党連立政権に対抗する野党の重要な担い手として位置づけられる。",
+    "tags": [
+      "政治",
+      "日本",
+      "野党"
+    ],
+    "section": "政治",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20270101de00078",
+    "importance": 3,
+    "image_query": "parliament politics japan",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T09:23:50.426Z",
+    "publishedAt": "2027-01-01T08:39:08.000Z"
+  },
+  {
+    "slug": "20270101-28",
+    "headline": "イスラエル新政権、入植政策を継続",
+    "lead": "イスラエルの新指導部がネタニヤフ前首相の入植政策を継承。国際的な懸念が高まる。",
+    "body_markdown": "イスラエルの新指導部（Eisenkot）は、ネタニヤフ前首相の占領地パレスチナへの入植政策を継続する姿勢を示している。米国やEUなど国際社会は政策の転換を期待していたが、イスラエルの同盟国は政権交代を容認し、政策変更を求めていない。占領地問題は中東紛争の核心的課題であり、イスラエルの入植政策継続は、パレスチナ問題の長期化を意味する。",
+    "tags": [
+      "イスラエル",
+      "パレスチナ",
+      "入植"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project",
+    "importance": 3,
+    "image_query": "middle east conflict israel palestine",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T09:23:50.439Z",
+    "publishedAt": "2027-01-01T07:10:41.000Z"
+  },
+  {
+    "slug": "20270101-29",
+    "headline": "El Niño現象、2027年の食料品価格上昇リスク",
+    "lead": "1950年以来の強いEl Niño現象が食料生産と運送コストを上昇させ、2027年の物価上昇要因に。",
+    "body_markdown": "1950年以来で最も強いとされるEl Niño現象が、2027年の世界経済に影響を与える可能性が高い。農作物生産の減少と運送ルートの混乱により、食料品価格とシッピングコストが上昇すると予測されている。特に穀物生産が減少する可能性があり、新興国の食料インフレ圧力が高まる懸念。El Niño現象の影響は通常1年程度続くため、2027年通年にわたってコスト圧力が続く見込み。",
+    "tags": [
+      "気候変動",
+      "経済",
+      "エネルギー"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+    "importance": 4,
+    "image_query": "weather climate food agriculture",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1786302467644-a02124a97bb9?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMXx8d2VhdGhlciUyMGNsaW1hdGUlMjBmb29kJTIwYWdyaWN1bHR1cmV8ZW58MXwwfHx8MTc5ODc5NTQzMXww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Veronica White",
+      "profileUrl": "https://unsplash.com/@veronicaa_white?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A field of dry, golden-brown grass covering the ground",
+      "description": "Dry grass in a field in Devon during the summer 2026 drought"
+    },
+    "mode": "full",
+    "createdAt": "2027-01-01T09:23:51.205Z",
+    "publishedAt": "2027-01-01T05:01:01.000Z"
+  },
+  {
+    "slug": "20270101-30",
+    "headline": "NBA選手Wembanyama、San Antonio Spursで歴史的活躍",
+    "lead": "2度のNBAオールスター選出確定済みWembanyamaが、Charlotte Hornetsとの試合で傑出した活躍。Spursの新年前30勝達成とフランチャイズ記録更新に貢献。",
+    "body_markdown": "2度のNBAオールスター選出確定済みVíctor Wembanyamaは、Charlotte Hornetsとの試合で傑出した活躍を見せた。ゴール下での支配力を示し、複数のダンク成功で San Antonio Spurs の歴史に名を刻んだ。この試合はSpursにとって重要な意味を持ち、新年前に30勝（フランチャイズ史上初）を達成するとともに、Wembanyamaは連続25得点試合数でジョージ・ガービンのフランチャイズ記録18試合を19試合に更新した。背が高く運動能力に優れたWembanyamaは、NBA若手ホープの筆頭であり、スパーズの復興の象徴とされている。",
+    "tags": [
+      "スポーツ",
+      "NBA",
+      "米国"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball",
+    "importance": 2,
+    "image_query": "basketball player sports",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T09:23:51.215Z",
+    "publishedAt": "2027-01-01T07:19:03.000Z"
+  },
+  {
+    "slug": "20270101-31",
+    "headline": "トランプ大統領がNASA2026年認可法に署名",
+    "lead": "米国の宇宙探査リーダーシップを保証するNASA認可法2026がトランプ大統領により署名。2027年度予算が決定。",
+    "body_markdown": "トランプ大統領は2026年度のNASA認可法に署名した。同法は米国の宇宙探査、科学、航空技術における指導的地位を支持し、2027年度のNASA予算レベルを認可している。同法は宇宙政策の優先順位を示し、米国が月面帰還計画（Artemis）と火星探査を継続することを示唆している。宇宙産業と科学コミュニティからは、長期的な資金確保に対する歓迎の声が上がっている。",
+    "tags": [
+      "NASA",
+      "宇宙",
+      "政策"
+    ],
+    "section": "サイエンス",
+    "source": "NASA",
+    "link": "https://www.nasa.gov/news-release/nasa/",
+    "importance": 3,
+    "image_query": "rocket space exploration launch",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T09:23:51.217Z",
+    "publishedAt": "2027-01-01T03:02:03.000Z"
+  },
+  {
     "slug": "20270101-01",
     "headline": "Hugging Face、AIエージェント向けデータ連携標準 ARD 1.0 と検索 Banyan 発表",
     "lead": "世界中のオープンデータへの標準化されたアクセスを実現し、AIエージェントの性能を大幅に向上させる新プロトコルが登場した。",
