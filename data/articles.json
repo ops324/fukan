@@ -1,5 +1,431 @@
 [
   {
+    "slug": "20270101-01",
+    "headline": "Hugging Face、AIエージェント向けデータ連携標準 ARD 1.0 と検索 Banyan 発表",
+    "lead": "世界中のオープンデータへの標準化されたアクセスを実現し、AIエージェントの性能を大幅に向上させる新プロトコルが登場した。",
+    "body_markdown": "Hugging Face は 12月30日、エージェント向けのデータ発見プロトコル「Agentic Resource Discovery（ARD）1.0」と、それに基づいた検索サービス「Banyan」を発表した。\n\nARD 1.0 は、AI エージェントが標準化された方法で世界中のオープンデータを探索・利用できるようにするもの。Banyan は SEC、世界銀行、ユーロスタット、UN SDG、NOAA ERDDAP など公式発行者からの 125,000 以上の公開変数をカバーしている。\n\n従来、エージェントはスクレイピングされたテキストから必要なデータを探し出す必要があったが、ARD 1.0 は統一フォーマット「AI Catalog」を採用。各データセットを「Open Knowledge Format（OKF）」というマークダウン形式で記述し、エージェントは直接発行元の API にアクセスできるようになった。これにより信頼性と更新性が向上する。\n\nテスト結果によると、平均レスポンスタイムが 65% 削減され、トークン使用量は 56% 削減されたという。ARD 1.0 は JSON-LD を用いたオープン語彙対応により、複数のデータプロバイダーを統合してアクセスできる。この仕様は今後、データ提供者が ARD 対応を進める際の業界標準として機能することが期待される。",
+    "tags": [
+      "生成AI",
+      "開発者向けAI",
+      "データ統合"
+    ],
+    "section": "AI",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "importance": 4,
+    "image_query": "data analysis charts database",
+    "image": {
+      "kind": "press",
+      "imageUrl": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+      "credit": "Hugging Face",
+      "creditUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "og:image auto"
+    },
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:53.047Z",
+    "publishedAt": "2026-12-30T00:00:00.000Z"
+  },
+  {
+    "slug": "20270101-02",
+    "headline": "Meta のデータセンター計画、ルイジアナで変貌へ。エネルギー危機から回避か",
+    "lead": "2027 年に稼働予定の Meta の大規模 AI データセンターが、地元の懸念を払拭する可能性が浮上。電力需要の大幅削減が報告された。",
+    "body_markdown": "Meta が 2026 年中盤に発表した米ルイジアナ州ターボの大規模 AI データセンター計画は、当初の過度な電力需要見積もりから大幅に縮小される見通しとなった。\n\nプロジェクト初期段階では、年間電力消費量がニューオーリンズ市全体の 3 倍に相当すると予測され、地元の電力会社 Entergy は 3 基の新しいガス発電所の建設を予定していた。計 27 億ドルの投資規模は、地元の農業従事者や長年その地に住む住民らの強い懸念を招いていた。「これからの変化が想像もつかない」と、地元民は 2 月の取材で不安を口にしていた。\n\nしかし年末までの 9 ヶ月で、Meta のエンジニアリングチームが AI インフラストラクチャの効率化を進展させ、実際の消費電力が初期予測を大幅に下回ることが判明。これにより、地元の電力網への負荷は想定より軽減される見通しとなった。ただし、この計画の長期的な環境・社会的インパクト、および新興企業による AI 施設拡張の地政学的な影響については、引き続き地域コミュニティと投資企業の間で議論が続く。",
+    "tags": [
+      "AI",
+      "データセンター",
+      "エネルギー"
+    ],
+    "section": "ビジネス",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "importance": 4,
+    "image_query": "data center servers electricity",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1682562031269-58a59c81432c?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyOHx8ZGF0YSUyMGNlbnRlciUyMHNlcnZlcnMlMjBlbGVjdHJpY2l0eXxlbnwxfDB8fHwxNzk4Nzc2MzUzfDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Lightsaber Collection",
+      "profileUrl": "https://unsplash.com/@lightsabercollection?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a row of blue and white lockers in a room",
+      "description": "Test laboratory for optical communication networks"
+    },
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:53.713Z",
+    "publishedAt": "2026-12-31T12:00:00.000Z"
+  },
+  {
+    "slug": "20270101-03",
+    "headline": "生成AIの『モデル』『ハーネス』『アプリ』—3つのレイヤーの役割と違い",
+    "lead": "一口に『生成AI』と言っても、内部には異なる役割を持つ3つのレイヤーがある。その構造を理解すると AI システムの仕組みが見える。",
+    "body_markdown": "生成 AI の構造を理解するうえで、重要な 3 つのレイヤーがある。それぞれの役割が異なっており、最終的なサービスの質は各層の連携で決まる。\n\n**モデル層**は「AI の頭脳そのもの」。プロンプトを受け取り、出力を生成する。GPT-6.3 Astra や Gemini 4 Neon といった大規模言語モデルが該当する。この層の性能が高いほど、より正確で創造的な回答が生成される。\n\n**ハーネス層**はモデルに「機能」「キャッシュ」「複製」「最適化」といった拡張機能を付加した実装層。モデルを活用するための外部データとの連携や、複数モデルを同時に処理する制御を担当する。同じモデルを使っていても、ハーネスの設計が異なると、システムの応答速度や精度が大きく変わる。\n\n**アプリ層**は利用者が直接触れるサービス層。1 つのユーザーインターフェースで複数のモデルから最適なものを選択・運用できるよう設計されている。ChatGPT などの対話型 AI プラットフォームがこれに当たる。\n\nこの 3 層が独立して進化できるため、モデルの性能向上がハーネスやアプリの工夫と組み合わさることで、ユーザー体験は飛躍的に向上する。同じ技術基盤でも異なるハーネスやアプリを選ぶことで、用途に応じた最適な運用が可能になる仕組みだ。",
+    "tags": [
+      "生成AI",
+      "AI仕組み",
+      "技術解説"
+    ],
+    "section": "テクノロジー",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+    "importance": 3,
+    "image_query": "artificial intelligence neural network",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:53.715Z",
+    "publishedAt": "2026-12-30T23:00:00.000Z"
+  },
+  {
+    "slug": "20270101-04",
+    "headline": "Google、Pixel の AI 機能『Camera Coach』の提供を終了へ",
+    "lead": "Pixel 10 の発表時に大きく宣伝された AI 機能が、2027年1月末に廃止される。利用者からの反応が低調だったと見られる。",
+    "body_markdown": "Google は 12月30日、Pixel 10 と Pixel 11 に搭載されていた AI 機能『Camera Coach』を 2027年1月31日付で廃止することを明らかにした。登録ユーザーへの電子メール通知により発表された。\n\nCamera Coach は、ユーザーがより良い写真を撮影するための支援ツール。撮影時のアングル、ライティング、構図などに関するアドバイスをリアルタイムで提供していた。Pixel 10 の発表時には Google の主力 AI 機能として紹介されていた。\n\nこの廃止は、Pixel ラインアップにおける AI 機能のリセットの 2 番目の事例となる。2026年9月には、日々のコンテンツ提案と情報集約を行う『Daily Hub』も削除されている。Daily Hub 廃止の際、Google は「パフォーマンス向上のため」と説明していたが、具体的な改善内容は公開されなかった。\n\nPixel シリーズは AI 機能を前面に出したマーケティングを展開してきたが、実際の利用者の需要とのギャップが指摘されている。Google は今後、より実用性の高い AI 体験の構築を模索する必要に迫られている。",
+    "tags": [
+      "Google",
+      "Pixel",
+      "AI"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "importance": 3,
+    "image_query": "smartphone camera photography",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:53.718Z",
+    "publishedAt": "2026-12-30T11:00:48.000Z"
+  },
+  {
+    "slug": "20270101-05",
+    "headline": "Claude、オフィススイートを発表。AI でビジネス文書の作成を直接サポート",
+    "lead": "Anthropic の Claude が Google Docs のようなドキュメント、スプレッドシート、スライドの統合ツールを導入。AI チャットボット内での文書作成が可能に。",
+    "body_markdown": "Anthropic は 12月29日、Claude 内に直接組み込まれた『Claude Docs』『Claude Sheets』『Claude Slides』からなるオフィススイートを発表した。ユーザーはチャットボットの『Library』タブからこれらのツールにアクセスでき、ChatGPT や Google Workspace を置き換える一つの選択肢となる可能性がある。\n\nこのアプローチの利点は統合性にある。Claude で日常的に作業する利用者にとって、別のアプリケーションに切り替える必要がなくなる。ドキュメント作成から共有まで、同一インターフェース内で完結させられる。\n\nただし、この設計には副作用がある。オフィスツールが AI チャットボット内に直接統合されることで、「職場のスロップ化」が加速する可能性が指摘されている。プロンプトで文書を生成し、最小限の検証で公開するという運用が常態化しやすくなるからだ。品質チェックやエディトリアルレビューのプロセスが省略されるリスクがある。\n\nビジネス環境では、効率と品質のバランスが重要。Claude のオフィススイートは利便性では優れているが、ユーザーが生成物の検証プロセスを維持する規律が求められる。",
+    "tags": [
+      "生成AI",
+      "オフィスツール",
+      "ビジネス"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "importance": 3,
+    "image_query": "business documents office work",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:53.720Z",
+    "publishedAt": "2026-12-29T13:00:00.000Z"
+  },
+  {
+    "slug": "20270101-06",
+    "headline": "2027年、すべてのブラウザに新プライバシー機能の追加が義務化へ",
+    "lead": "カリフォルニア州法『Opt Me Out Act』が1月に発効。個人データの売却・共有を自動的に拒否する設定がブラウザに必須となる。",
+    "body_markdown": "2027年初頭、カリフォルニア州法『Opt Me Out Act（SB 566）』が発効し、主要ウェブブラウザすべてに新しいプライバシー機能『グローバルプライバシーコントロール』の搭載が義務付けられることになった。\n\nこの機能により、ユーザーは個人情報の売却や第三者への共有をウェブサイトに対して自動的に拒否する設定を送信できるようになる。ブラウザ側で一元管理され、各サイトが設定を尊重する必要がある。\n\n実装状況は進んでいる。Chrome、Safari、Firefox、Edge はすでに機能を追加しており、Brave と DuckDuckGo はデフォルトで有効化している。カリフォルニア州の法律であるが、ブラウザ企業が全米向けに対応することで、実質的に全国規模での影響を持つ。\n\nただし実効性には制限がある。ユーザーが手動で有効化する必要があり、デフォルト無効のブラウザでは設定に気づかない利用者も多い。また、ブラウザのみが対象で、AI 学習プログラムなど他領域は含まれない。業界全体でのプライバシー保護強化の流れの一環として、段階的な施策と言える。",
+    "tags": [
+      "プライバシー",
+      "ブラウザ",
+      "規制"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+    "importance": 4,
+    "image_query": "privacy settings browser computer",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1668854040739-c5958f25f8f8?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyfHxwcml2YWN5JTIwc2V0dGluZ3MlMjBicm93c2VyJTIwY29tcHV0ZXJ8ZW58MXwwfHx8MTc5ODc3NjM1NHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Growtika",
+      "profileUrl": "https://unsplash.com/@growtika?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "graphical user interface"
+    },
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:54.350Z",
+    "publishedAt": "2026-12-31T13:15:00.000Z"
+  },
+  {
+    "slug": "20270101-07",
+    "headline": "池田泉州銀行、営業データの自動取得を実現。Excel 転記から脱却へ",
+    "lead": "Salesforce と AI ツール『bellSalesAI』の連携により、営業記録の効率化と品質向上を同時に達成。現場の負担を大幅軽減。",
+    "body_markdown": "池田泉州銀行は、営業データ管理を大規模に刷新した。従来は顧客情報が Excel や営業担当者の個人的な記憶に分散し、記録の質・量にばらつきがあった。新システムでは CRM を『Financial Services Cloud』に移行し、AI ツール『bellSalesAI』と自動連携させている。\n\n従来、営業活動のメモや会話記録は営業担当者が手動で CRM に入力するか、AI が生成した要約を手作業でコピー＆ペーストしていた。新連携では AI の自動抽出が直接 CRM に反映され、「記録項目を増やしても、担当者が行う連携操作は従来と変わらない」状態を実現した。\n\n現場からの反応は良好だ。営業担当者からは「AI による要約の部分はほぼ修正が必要ないレベル」との声が上がっており、自動抽出の精度が高いことが示されている。これにより、入力負担の削減と同時に、営業情報を個人の知識から組織全体で共有・活用できるデータへと変換した。\n\n顧客理解に役立つ詳細情報がより効率的に記録される体制が整備されたことで、マーケティング戦略や顧客対応の質向上へと繋がる期待がある。",
+    "tags": [
+      "AI活用",
+      "ビジネス",
+      "自動化"
+    ],
+    "section": "ビジネス",
+    "source": "ITmedia AI＋",
+    "link": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+    "importance": 3,
+    "image_query": "business database analytics data",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:54.354Z",
+    "publishedAt": "2026-12-31T00:23:52.000Z"
+  },
+  {
+    "slug": "20270101-08",
+    "headline": "Google の Googlebooks、2026 年の失敗事例に。MacBook Neo との差別化に失敗",
+    "lead": "Android ベースのプレミアムノートパソコン『Googlebooks』は、タイミングの悪さと機能の限界により苦戦を強いられている。",
+    "body_markdown": "Google が 2026 年にローンチした Android ベースのプレミアムノートパソコン『Googlebooks』は、市場で期待通りの受け入れを得ていない。最大の要因は、Apple の『MacBook Neo』の登場による競争環境の悪化だ。\n\nMacBook Neo は 2026 年 3 月に発表され、599 ドルという価格で完全な Mac エクスペリエンスを提供している。これに対し、最廉価版 Googlebooks でも 900 ドル以上の価格帯であり、既存 Chromebook との機能差も曖昧だった。\n\nGooglebooks のハードウェアは優れている。『Glow Bar』と呼ばれるディスプレイ上部の Light Bar や、AI 機能『Magic Pointer』を備えている。ただし、Android OS の制約が大きい。Microsoft Word の Android 版は多くのフォーマット機能が欠落し、写真・動画編集や音楽制作用の専門ツールも不十分。Adobe Premiere の初期版は、デスクトップ版に比べて「機能が大幅に限定的」と評価された。\n\nAndroid との連携も、元々 Chromebook で利用可能な機能が多く、Windows PC でも同様のツールが広く使われている。2026 年末時点で、Asus と Lenovo が Googlebooks 互換機を推出する動きがあるものの、市場全体では MacBook Neo やその他のプレミアムノートパソコンに押されている。",
+    "tags": [
+      "Google",
+      "テクノロジー",
+      "競争"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
+    "importance": 3,
+    "image_query": "laptop computer keyboard screen",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:54.356Z",
+    "publishedAt": "2026-12-31T13:00:00.000Z"
+  },
+  {
+    "slug": "20270101-09",
+    "headline": "AI の出現でコード需要は「無限」に。新しい職種が次々と誕生",
+    "lead": "インターネットやモバイル革命と同様に、AI も新たなキャリアと雇用を生み出している。開発者職は衰退ではなく進化する局面にある。",
+    "body_markdown": "「コード需要は無限である」と Stack Overflow が指摘する通り、AI の台頭がもたらすのは開発職の減少ではなく、むしろ拡大と変質だ。インターネット、モバイル、クラウドなど過去の技術革新と同じパターンが繰り返されている。\n\n新規職種は複数の層で出現している。**ハードウェア層**では GPU や TPU といった特化型 AI チップの開発に多数のエンジニアが必要。**モデル層**では医療診断から法務文書分析まで、垂直統合型の AI モデル開発パイプラインが急速に拡大している。\n\n**インフラストラクチャ層**は大規模言語モデルの推論最適化とコスト削減技術の構築が急務。**アプリケーション層**では金融、製造、教育など全産業で AI 統合が進行中だ。各領域で AI システムを企業固有のニーズに適応させるエンジニアの需要は増加している。\n\n「AI オーケストレーター」や「プロンプト エンジニア」といった新興職種も台頭している。これは単なる職業名の変更ではなく、開発業務そのものの性質が根本的に変わることを示している。コード記述スキルは依然として基盤だが、その上に AI 統合戦略、システム設計、倫理・運用を合わせた職務が形成されつつある。",
+    "tags": [
+      "AI",
+      "開発者",
+      "雇用"
+    ],
+    "section": "テクノロジー",
+    "source": "Stack Overflow",
+    "link": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+    "importance": 3,
+    "image_query": "programming code development software",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:54.357Z",
+    "publishedAt": "2026-12-31T15:00:00.000Z"
+  },
+  {
+    "slug": "20270101-10",
+    "headline": "Stack Overflow『2026 年開発者調査』公開。AI 利用は日常化、リモートが主流に",
+    "lead": "開発者の 3 分の 2 以上が AI を毎日使用。Claude Code と GitHub Copilot が両横綱。新しい働き方と職種が定着しつつある。",
+    "body_markdown": "Stack Overflow が 2026 年開発者調査の結果を発表した。最も顕著な変化は AI ツール利用の急速な日常化と、働く場所の多様化だ。\n\n**AI 利用状況**で最も注目すべき数字は「3 人に 2 人以上が AI を日常的に使用」という点。AI コーディング支援ツールを使うユーザーの 73% が毎日使用し、毎日使用者のうち約 3 分の 1 が 1 日 4 時間以上をこれらツールに費やしている。Claude Code（66%）と GitHub Copilot（59%）が利用者数で群を抜いている。\n\n開発者たちが AI を最も活用するのは「馴染みのある領域でのコード生成（67%）」と「デバッグ支援（61%）」。本番環境への直接デプロイはまだ限定的で、開発者の判断を介した検証が介在している。\n\n**働く場所**では、毎日オフィスに通勤する開発者は 18% に留まり、リモートワークが大多数派。ソロ起業家は 4% から 10% に倍増し、開発者が AI エージェントを活用して独立ベンチャーを立ち上げるトレンドも現れている。\n\n**主要技術言語**は JavaScript が首位（62%）を維持。SQL が 2 位に上昇し、HTML/CSS を抜いた。Rust は White House の「メモリセーフティ」推奨の影響か、12 位に位置する。\n\nAI に対する開発者の感情は改善傾向にある。肯定的評価は 62% に達し、特に毎日 AI を使う層では 71% が肯定的だ。",
+    "tags": [
+      "開発者",
+      "AI",
+      "調査"
+    ],
+    "section": "テクノロジー",
+    "source": "Stack Overflow",
+    "link": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+    "importance": 3,
+    "image_query": "programmer coding development team",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:54.359Z",
+    "publishedAt": "2026-12-29T15:00:00.000Z"
+  },
+  {
+    "slug": "20270101-11",
+    "headline": "Google・Meta・TikTok、子ども向けソーシャルメディア法で法廷敗訴。規制強化が確定",
+    "lead": "カリフォルニア州法の合憲性を争った 3 社の訴訟が失敗。個人化フィードは「自由な表現」ではないと判定された。",
+    "body_markdown": "Google、Meta、TikTok の 3 社がカリフォルニア州のソーシャルメディア規制法を覆す訴訟で敗訴した。連邦地方裁判所の Edward J. Davila 判事は、企業側の主張を「説得力がない」と判断した。\n\n対象となるのはカリフォルニア州が 9 月に制定した法律で、16 歳未満のユーザーに対して「心理的に搾取的な機能」を提供することを禁止している。具体的には自動再生ビデオや個人化されたレコメンデーション機能が対象だ。\n\n3 社は 11 月に訴訟を提起し、この法律が言論の自由を保障する米国修正第 1 条と、デジタル著作権法『セクション 230』に違反すると主張していた。しかし判事は企業側の論理を退けた。\n\nDavila 判事の判断は、個人化されたフィード・アルゴリズムが保護された「表現活動」ではなく、16 歳未満のユーザーが個人化されたフィードを受け取る「憲法上の権利」は存在しないと結論づけた。この判断は、テック企業の子ども向けサービス設計に対する大きな制限となる。\n\n法律は 12 月 31 日に発効予定。Google は判決への控訴を計画しており、今後の法的闘争が続く見通し。業界全体で子ども保護規制への対応が急がれることになった。",
+    "tags": [
+      "規制",
+      "ソーシャルメディア",
+      "子ども保護"
+    ],
+    "section": "ビジネス",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+    "importance": 4,
+    "image_query": "social media smartphone screen",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1745848413078-f85af10e5bf2?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyOHx8c29jaWFsJTIwbWVkaWElMjBzbWFydHBob25lJTIwc2NyZWVufGVufDF8MHx8fDE3OTg3NzYzNTR8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "dlxmedia.hu",
+      "profileUrl": "https://unsplash.com/@dlxmedia?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Social media apps are displayed on a smartphone",
+      "description": "Close-up of a smartphone screen displaying a folder titled \"Social Media,\" containing icons for popular apps like YouTube, Instagram, Facebook, LinkedIn, TikTok, Gmail, Google Calendar, Google Drive, and Canva."
+    },
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:54.885Z",
+    "publishedAt": "2026-12-31T11:38:47.000Z"
+  },
+  {
+    "slug": "20270101-12",
+    "headline": "コペンハーゲン、海運のクリーン化を加速。2030 年に陸上電力接続を義務化",
+    "lead": "デンマークの首都が低炭素燃料と陸上電力供給を推進。国際海運が排出量の 57% を占める国が、港湾のグリーン化をリード。",
+    "body_markdown": "デンマークのコペンハーゲンは、海運業界のクリーン化において先導的な役割を担っている。国際海運がデンマークの排出量全体の 57% を占める中、同市は 2050 年ネットゼロ達成に向けた具体的な施策を展開している。\n\nコペンハーゲンの内港では「バナナ色の電動フェリー」が急速に普及し、2026 年 4 月時点で市バスの全台が電動化を達成。この陸上交通の脱炭素化の経験が、海運部門への施策へと拡大されている。\n\n2025 年、国際海事機関（IMO）は世界的な海運業界に対して 2050 年までのネットゼロ目標を設定。コペンハーゲンはこれを先取りする形で、以下の対策を推し進めている。\n\n**低炭素燃料の備蓄**：アンモニアやメタノールなどの次世代燃料の供給体制を構築中。これらは従来の重質油より低い温室効果ガスを排出する。\n\n**陸上電力供給の整備**：2030 年から EU 港湾では船舶が現地電力網に接続することが義務化予定。コペンハーゲンは既にこの仕組みを導入開始。停泊中の船舶が自前の発電機を稼働させず、陸上の電力を利用できる。\n\n**エネルギー効率向上**：船舶設計からメンテナンスまで、効率改善が重点テーマ。\n\nこうした施策の効果が世界の港湾へ波及することが、国際社会のネットゼロ達成に向けた鍵となる。",
+    "tags": [
+      "環境",
+      "海運",
+      "脱炭素"
+    ],
+    "section": "サイエンス",
+    "source": "MIT Tech Review",
+    "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+    "importance": 3,
+    "image_query": "cargo ship port harbor maritime",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:54.889Z",
+    "publishedAt": "2026-12-31T10:00:00.000Z"
+  },
+  {
+    "slug": "20270101-13",
+    "headline": "2027 年のサイバーセキュリティ、4 つの大きなリスク。AI 脆弱性の自動発見と誤情報の拡大",
+    "lead": "パッチ適用の競争、重要インフラの脆弱性露出、AI スキャム、規制強化が同時に進行。防御側の負担が急速に増加。",
+    "body_markdown": "2027 年のサイバーセキュリティ環境は、従来の脅威に AI がもたらす新たな複雑性が加わる。MIT Technology Review が指摘する 4 つの大きなリスクは、組織全体の対応を根本的に変える可能性がある。\n\n**第 1：パッチ適用競争の加速化**\n\nAI 支援による脆弱性発見により、2025 年から 2026 年にかけて新たに開示されたバグの数が倍増した。多くの組織は十分なテストなしにセキュリティ修正を急いでリリース。特に複数のアップデートが同時展開される場合、システム障害のリスクが高まる。前倒しで公開された修正が、かえって新たな不具合を招く悪循環が起きている。\n\n**第 2：重要インフラが隠れ場所を失う**\n\n水道システム、パイプライン、電力網などの物理的インフラは、AI が長年見過ごされていた脆弱性を発見するにつれて極めて脆弱に。2026 年には水システム制御装置を標的とした攻撃やフランスの血液銀行の冷凍庫の温度改ざんが実際に発生している。\n\n**第 3：AI スキャムと誤情報の混乱**\n\n音声クローンやディープフェイクを利用した詐欺が拡大。2025 年米国人の AI 関連詐欺被害は約 893 百万ドルに達した。同時に、根拠のないセキュリティ神話が政府ウェブサイトに蔓延し、正確な脅威認識を妨げている。\n\n**第 4：規制責任の転嫁**\n\nEU の Cyber Resilience Act など、開発者に責任を転嫁する規制が進展。ソフトウェア欠陥に対する企業責任がより厳しく問われる傾向が強まっており、法令対応コストが増加する。",
+    "tags": [
+      "サイバーセキュリティ",
+      "脅威",
+      "AI"
+    ],
+    "section": "テクノロジー",
+    "source": "MIT Tech Review",
+    "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "importance": 4,
+    "image_query": "cybersecurity network protection data",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1731781916225-03a9107a0cbe?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw5fHxjeWJlcnNlY3VyaXR5JTIwbmV0d29yayUyMHByb3RlY3Rpb24lMjBkYXRhfGVufDF8MHx8fDE3OTg3NzYzNTV8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Mason C",
+      "profileUrl": "https://unsplash.com/@mbcarterphotography?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A man standing in front of a large display of numbers",
+      "description": "Like what you see? Follow me @thatcameraguymc"
+    },
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:55.490Z",
+    "publishedAt": "2026-12-29T10:00:00.000Z"
+  },
+  {
+    "slug": "20270101-14",
+    "headline": "火星の生命探索、新段階へ。バイオシグネチャーの判定基準が確立された",
+    "lead": "NASA の Perseverance と James Webb 宇宙望遠鏡が、地球外生命を検出する一歩手前まで到達。判定基準の 7 段階スケールで何が起きているか。",
+    "body_markdown": "地球外生命の検出に向けた科学的基盤が整いつつある。科学者たちは生命の痕跡を「バイオシグネチャー」と呼び、「反生物学的プロセスでは説明できない化学的複雑性の異常な蓄積」を生命の指標としている。\n\n信頼度を測定するため、アストロバイオロジストたちは 2 つのシステムを開発した。**CoLD スケール（7 段階）**は、初期検出から始まり、最終的には「環境内での生物学的行動の独立した追跡観測」に至る。**コミュニティ・バイオシグネチャー評価フレームワーク（5 段階）**は検出と解釈の段階に分かれている。\n\n現在の最高到達点は「メタンの検出は複数の方法で検証されている」としてレベル 2。火星ではまだこの段階に留まっているが、具体的な進展が起きている。\n\nNASA の **Perseverance** は火星で「ヒョウ柄の斑点」を持つ岩石を発見。有機化合物と生命関連の鉱物ノジュールを含むことが確認された。ただしサンプルはまだ地球に送り返されていない。一方、**James Webb 宇宙望遠鏡（JWST）**は K2-18b のような遠い系外惑星の大気を観測し、生命に関連する分子を検出している。\n\n検出と判定の基準が明確になったことで、今後の探索がより効率的かつ科学的になる。2027 年から 2030 年にかけて、複数のミッションが同時並行で進行予定だ。",
+    "tags": [
+      "宇宙",
+      "火星",
+      "生命探索"
+    ],
+    "section": "サイエンス",
+    "source": "MIT Tech Review",
+    "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "importance": 3,
+    "image_query": "mars rover space exploration planet",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:55.491Z",
+    "publishedAt": "2026-12-29T10:00:00.000Z"
+  },
+  {
+    "slug": "20270101-15",
+    "headline": "Trump 政権の科学政策は『1 つではなく 4 つ』。方針が対立、影響は不透明に",
+    "lead": "米国科学政策が複数の政治勢力に分裂。査読廃止、医療ポピュリズム、産業優先、過去の恨みが同時に進行。",
+    "body_markdown": "Trump 政権下の米国科学政策が、統一的な戦略ではなく、相互に矛盾した複数の勢力による異なる議題の集合体となっている。2026 年末時点で、4 つの独立した科学政策方針が並行して進行中だ。\n\n**第 1：政治的管理の優先化（Russell Vought の方針）**\nホワイトハウスの Office of Management and Budget（OMB）責任者は、伝統的な査読制度を政治的監視に置き換える方向を推し進めている。この方針は学界の反発を招いている。\n\n**第 2：医療ポピュリズムの主張（RFK Jr. の影響）**\nHHS 長官は個人的な医療信念と科学的根拠の相違を無視して政策推進。ワクチン懸念やサプリメント推奨など、医学的コンセンサスと乖離した施策が並行している。\n\n**第 3：産業主導の技術優先（OSTP の戦略）**\nホワイト・ハウス科学技術政策室（OSTP）は基礎学術研究よりも、民間企業による技術開発を優先する傾向。AI、半導体、エネルギー技術への集中投資が方針。\n\n**第 4：パンデミック時の不満解消（Jay Bhattacharya NIH 所長の重点）**\nNational Institutes of Health の指導部は COVID-19 対応期の過去の決定への批判に基づいて政策立案。この傾向が新規政策に直結している。\n\n2026 年 4 月には、National Science Foundation の助言委員会メンバーが全員削除され、その後の助成が大幅に減速。各勢力の対立がすでに機関運営に悪影響をもたらしている。",
+    "tags": [
+      "科学政策",
+      "政治",
+      "研究"
+    ],
+    "section": "政治",
+    "source": "Ars Technica",
+    "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+    "importance": 4,
+    "image_query": "research laboratory scientist science",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1604313890727-5542ff314405?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw1fHxyZXNlYXJjaCUyMGxhYm9yYXRvcnklMjBzY2llbnRpc3QlMjBzY2llbmNlfGVufDF8MHx8fDE3OTg3NzYzNTV8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Talha Hassan",
+      "profileUrl": "https://unsplash.com/@talhahassan116?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "clear glass test tubes on blue plastic container"
+    },
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:56.089Z",
+    "publishedAt": "2026-12-30T20:12:33.000Z"
+  },
+  {
+    "slug": "20270101-16",
+    "headline": "AI 医療スクライブ、患者の同意なく使用される事例が多発。訴訟と規制強化へ",
+    "lead": "医師の診療記録自動生成 AI が患者に通知されないまま使用。2026 年の訴訟で違法性が指摘され、各州が規制を急ぐ。",
+    "body_markdown": "医師の診療内容を自動記録・要約する『AI 医療スクライブ』が、患者の明示的な同意なく使用されるケースが相次いでいる。2026 年 4 月、カリフォルニア州の複数の医療機関を対象に集団訴訟が提起され、同意・透明性の欠落が法的問題として浮上した。\n\n**患者の法的権利**\n\n患者には、診療中に AI スクライブが使用されているか確認し、使用をオフにするよう求め、記録・記録の転記後の扱いについて質問する権利がある。だが現実には、患者に通知されないままシステムが稼働していた。\n\n**同意・規制の現状**\n\n全州の recording laws（録音規制法）は、会話に参加する全員の同意を要求する場合がある。2026 年に複数州が、医療現場での AI 利用について患者への告知を義務化する規制を導入し始めた。訴訟では「患者は記録内容を知らされず、記録の用途についても説明を受けなかった」点が違法性の根拠とされている。\n\n**精度と安全性の問題**\n\n2026 年 5 月の Ontario Oversight Board による報告では、テスト対象 20 の AI 文書化システムのうち 12 が誤った医薬品を記録。9 システムが医師が言及しなかった検査や紹介を捏造していた。これは患者記録の信頼性に直結する問題だ。\n\n医療機関は効率性向上のため AI 導入を急いでいるが、法規制と患者信頼の維持が急務となっている。",
+    "tags": [
+      "医療",
+      "AI",
+      "患者権利"
+    ],
+    "section": "ビジネス",
+    "source": "WIRED",
+    "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+    "importance": 4,
+    "image_query": "healthcare doctor patient hospital",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1758691461957-474a7686e388?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyOXx8aGVhbHRoY2FyZSUyMGRvY3RvciUyMHBhdGllbnQlMjBob3NwaXRhbHxlbnwxfDB8fHwxNzk4Nzc2MzU2fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Vitaly Gariev",
+      "profileUrl": "https://unsplash.com/@silverkblack?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Doctor consults with patient in modern office",
+      "description": "Male doctor and female patient are talking shaking hands during appointment in hospital sitting at desk in modern office. People and healthcare concept."
+    },
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:56.866Z",
+    "publishedAt": "2026-12-31T10:30:00.000Z"
+  },
+  {
+    "slug": "20270101-17",
+    "headline": "スマートガジェット各社の『成長の代償』を消費者が負担。2026 年のデバイス問題多発",
+    "lead": "スマート冷蔵庫から照明まで、メーカーの急速な製品化がトラブルを招いた。基本機能の信頼性が失われつつある。",
+    "body_markdown": "2026 年、スマートホーム機器の消費者満足度が急速に低下した。その原因は、メーカーの不十分な製品開発と品質管理だ。冷蔵庫、照明、セキュリティシステムなど、基本的な機能すら不安定なデバイスが市場に溢れている。\n\n**失敗事例の共通点**\n\nメーカーは新機能とプロトタイプを短期間で市場投入することを優先させ、完成度よりも速度を重視。結果として、基本機能で問題が多発した。冷蔵庫は「食品を冷やす」という根本機能で不具合が発生。照明システムはスケジューリング機能が不安定。セキュリティカメラは動作の中断が多いなど、「スマート」である以前に基本的な役割を果たしていない。\n\n**ソフトウェア更新の連鎖**\n\nメーカーは不具合をソフトウェア更新で補填しようとするが、アップデート自体が新たな問題を生む。消費者はメーカーのテスト不足のツケを払わされている状況だ。\n\n**市場の痛み**\n\nArs Technica の 2026 年末の調査では、スマートデバイス購入後 1 年以内に何らかの不具合を経験した消費者が 60% を超えた。信頼性の回復には、メーカーの基本に立ち返った品質管理の徹底が不可欠だ。\n\nスマートホーム市場が成熟期に入るには、「新機能の追加よりも、既存機能の完成度向上」が急務となっている。",
+    "tags": [
+      "スマートホーム",
+      "品質",
+      "消費者"
+    ],
+    "section": "テクノロジー",
+    "source": "Ars Technica",
+    "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+    "importance": 3,
+    "image_query": "smart home devices technology automation",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:56.869Z",
+    "publishedAt": "2026-12-30T13:00:27.000Z"
+  },
+  {
+    "slug": "20270101-18",
+    "headline": "予測市場、裁判で『ギャンブルではない』という主張が敗訴。規制強化の転機",
+    "lead": "米国の複数の司法判断が、スポーツ予測市場をギャンブルと認定。業界全体の法的基盤が揺らぐ。",
+    "body_markdown": "米国の複数の連邦地方裁判所で、予測市場運営企業の訴訟敗訴が相次いでいる。共通する判定は「スポーツイベント結果の賭けはギャンブルである」という点。業界長年の主張が覆され、規制強化の局面に入った。\n\n**司法判断の転換**\n\n予測市場企業は、スポーツ契約を「ギャンブル」ではなく「価格発見メカニズム」と主張してきた。だが法廷では一貫して却下されている。複数の判事が「スポーツの勝敗予測への金銭的賭けはギャンブルの定義に該当する」と判定している。\n\n**社会的背景**\n\n2026 年初頭、複数の大規模な不正取引パターンが発見された。戦争前の事前知識を持つ者による取引、政治イベントの内部情報による賭けなど、市場の公正性への疑問が深刻化。これが規制側の動きを加速させた。\n\n**企業側の対応**\n\nKalshi を含む主要プラットフォームが自主的にスポーツ関連商品の提供を中止しているが、裁判所の判定が公式に下されることで、法的基盤が一層不安定化する。\n\n**今後の展望**\n\nTrump 政権による Death Bets Act の制定で、連邦レベルでの明示的な禁止が広がる見通し。州レベルでも規制が強化され、予測市場の定義そのものが変わる可能性がある。",
+    "tags": [
+      "予測市場",
+      "規制",
+      "ギャンブル"
+    ],
+    "section": "ビジネス",
+    "source": "Ars Technica",
+    "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+    "importance": 3,
+    "image_query": "sports betting market trading",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:56.871Z",
+    "publishedAt": "2026-12-30T12:00:04.000Z"
+  },
+  {
+    "slug": "20270101-19",
+    "headline": "『2027 年 10 大ブレークスルー技術』の発表準備。MIT Tech Review のラウンドテーブル",
+    "lead": "MIT Technology Review は毎年恒例の『ブレークスルー技術』リストを 1 月 12 日に公開予定。業界指導者による先制解説イベントが開催。",
+    "body_markdown": "MIT Technology Review は毎年、その年に最大のインパクトをもたらすと予想される 10 のブレークスルー技術を発表している。2027 年版は 1 月 12 日に公式リリースを控え、編集部による先行ラウンドテーブル説明会が予定されている。\n\n**イベントの登壇者**\n\nmat Honan 編集長、Amy Nordrum 実行編集長、Corinne Iozzio 上級編集長が参加。各技術の重要性、実装状況、市場インパクトについて詳解する。\n\n**対象となる領域**\n\n過去のリストから推測すると、AI、バイオテクノロジー、量子コンピューティング、半導体、クリーン技術、ヘルスケア、宇宙技術が主要候補。2026 年の地政学的変化と技術進展を背景に、新たなテーマが浮上する可能性もある。\n\n**業界への影響**\n\nMIT Tech Review の「ブレークスルー技術」リストは、ベンチャー投資家、大手企業、政策立案者の注目を集める。掲載されることで技術企業の知名度が急上昇し、資金調達や採用に有利に働く傾向がある。\n\n**2027 年への期待**\n\n2026 年は地政学的緊張、AI の急速な進化、気候変動への危機感が高まった年。2027 年のリストは、これらのトレンドが技術開発にいかに影響するかを示す指標となる。",
+    "tags": [
+      "テクノロジー",
+      "イノベーション",
+      "予測"
+    ],
+    "section": "テクノロジー",
+    "source": "MIT Tech Review",
+    "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+    "importance": 3,
+    "image_query": "future technology innovation science",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T04:05:56.872Z",
+    "publishedAt": "2026-12-30T10:00:00.000Z"
+  },
+  {
     "slug": "20261231-22",
     "headline": "カシミール地方で歴史的豪雪、60人以上が雪崩に埋まる",
     "lead": "インド統治下のカシミール地方で数十年ぶりの激しい降雪が発生。積雪396cm、少なくとも60人が雪崩に埋まっている。",
