@@ -1,5 +1,525 @@
 [
   {
+    "slug": "20270102-01",
+    "headline": "ニューヨーク州がAI企業に72時間の安全報告義務を実施開始",
+    "lead": "ニューヨークのRAISE法が1月1日に発効。OpenAI、Anthropic、Googleなど6社の大規模AI企業に重大インシデント報告義務を課す。",
+    "body_markdown": "ニューヨーク州の責任あるAI安全教育法（RAISE Act）が2027年1月1日に発効した。同州の知事は「最も強力なテクノロジーを構築する者には、人々の安全を守る責任がある」と述べている。\n\n本法はOpenAI、Anthropic、Google、Meta、Microsoft、SpaceXの6社を規制対象とし、AI関連の重大な安全インシデント発見から72時間以内に州に報告することを義務付けた。これはカリフォルニア州の15日間の期限より大幅に短い。\n\nOpenAIとAnthropicは本法を支持する姿勢を示している一方、両社は連邦レベルでの基準設定を継続して求めている。業界の一部は初期段階で反対キャンペーンを実施していたが、最終的に規制は成立した。同日、イリノイ州も類似の法律を発効させており、両州がカリフォルニアに続く厳格なAI安全規制の先例となっている。",
+    "tags": [
+      "AI規制",
+      "ニューヨーク州",
+      "生成AI",
+      "テクノロジー"
+    ],
+    "section": "テクノロジー",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+    "importance": 4,
+    "image_query": "technology regulation policy",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1654588833369-5174f4640cd2?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw3fHx0ZWNobm9sb2d5JTIwcmVndWxhdGlvbiUyMHBvbGljeXxlbnwxfDB8fHwxNzk4ODM4Mjg4fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Sasun Bughdaryan",
+      "profileUrl": "https://unsplash.com/@sasun1990?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a wooden gaven sitting on top of a computer keyboard"
+    },
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:08.774Z",
+    "publishedAt": "2027-01-01T17:22:10.000Z"
+  },
+  {
+    "slug": "20270102-02",
+    "headline": "Anthropic、2年以上にわたりチャットと位置情報を無断送信",
+    "lead": "Anthropicが不正防止企業Siftに対しClaudeのチャット情報と位置情報を2年以上送信していたことを認めた。",
+    "body_markdown": "Anthropicは1月1日、不正防止プラットフォーム「Sift」にClaudeのチャットタイトルと位置情報を2年以上にわたり無断で送信していたことを認めた。\n\n同社は「Siftにはこのデータは不要であり、我々が送信すべきではなかった」とコメント。この問題はAxiosとBusiness Insiderの報道により明るみに出た。ユーザーの位置情報やチャット内容といったセンシティブなデータが外部企業に共有されていたことになる。\n\n更に、Anthropicはつい数日前、Claudeのデスクトップアプリから「Umber Finch」というモジュールを削除しており、このモジュールはバックグラウンドでユーザーのデバイス情報を収集していた。同社は今後、データ送信の透明性と利用者の同意取得を強化する方針を示している。",
+    "tags": [
+      "プライバシー",
+      "生成AI",
+      "データセキュリティ"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "importance": 4,
+    "image_query": "data privacy security",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1751448555253-f39c06e29d82?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxNHx8ZGF0YSUyMHByaXZhY3klMjBzZWN1cml0eXxlbnwxfDB8fHwxNzk4ODM4Mjg5fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Zulfugar Karimov",
+      "profileUrl": "https://unsplash.com/@zulfugarkarimov?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A security and privacy dashboard with its status",
+      "description": "Antivirus software screen"
+    },
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:09.514Z",
+    "publishedAt": "2027-01-01T16:56:47.000Z"
+  },
+  {
+    "slug": "20270102-03",
+    "headline": "英国、イラン危機で大使館スタッフを一時撤退",
+    "lead": "英国外務省がイランの不安定化を理由に大使館職員を一時撤退。トランプが対イラン軍事作戦を検討する情勢が背景。",
+    "body_markdown": "英国外務省は、地域の悪化する安全保障状況を理由に、イランから職員を一時的に撤退させた。同省は「予防措置として」職員を引き揚げたと述べており、「大使館は遠隔で業務を継続している」としている。\n\n撤退のタイミングは、米国のトランプ大統領がイランに対する大規模な軍事作戦の再開を検討している時期と一致。ニューヨーク・タイムズによると、米国とイスラエルの高官がトランプが本格的な戦闘作戦の復帰を考慮していると述べた。ただしトランプ本人は「差し迫ったものはない」と述べている。\n\n紛争激化の懸念を背景に、ブレント原油が7%上昇して1バレル90ドルを超えた。イラン外相は米国による攻撃には「即座で決定的な対応」があると警告。ペルシャ湾での商船への攻撃も12月に過去最高を記録している。",
+    "tags": [
+      "地政学",
+      "エネルギー",
+      "国際紛争"
+    ],
+    "section": "国際・地政学",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+    "importance": 4,
+    "image_query": "diplomatic crisis middle east",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1794357002026-4e24ee9412cc?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHw1fHxkaXBsb21hdGljJTIwY3Jpc2lzJTIwbWlkZGxlJTIwZWFzdHxlbnwxfDB8fHwxNzk4ODM4Mjg5fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Mehrpouya H",
+      "profileUrl": "https://unsplash.com/@mehrpouya?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A woman in a black chador holding an Iranian flag during a public gathering"
+    },
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.055Z",
+    "publishedAt": "2027-01-01T20:58:33.000Z"
+  },
+  {
+    "slug": "20270102-04",
+    "headline": "Google、Pixel 11の価格を最大350ドル値上げ",
+    "lead": "GoogleがPixel 11シリーズ全モデルを値上げ。1TBモデルは1449ドルから1799ドルへ。",
+    "body_markdown": "Googleはスマートフォン「Pixel 11」シリーズの価格を引き上げた。512GBモデルは1019ドルから1099ドルへ、Pixel 11 Proの256GBモデルは1099ドルから1199ドルへそれぞれ上昇。最も大きな値上げは1TBモデルで、1449ドルから1799ドルと350ドル（約24%）の値上がりとなった。\n\n価格上昇の背景には、AI需要に伴う半導体・メモリ市場の急騰がある。メモリチップとストレージコストが上昇し、業界全体で価格引き上げが相次いでいる状況だ。\n\nPixel 11はすでに発売時から高価格帯での販売を展開していたが、今回の値上げでさらに価格競争力が低下する可能性がある。Tom's GuideやDroid Lifeなども同時期の値上げを報道しており、スマートフォン市場全体で価格上昇圧力が強まっている。",
+    "tags": [
+      "スマートフォン",
+      "Google",
+      "テクノロジー"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge",
+    "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+    "importance": 3,
+    "image_query": "smartphone technology",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.058Z",
+    "publishedAt": "2027-01-01T18:03:32.000Z"
+  },
+  {
+    "slug": "20270102-05",
+    "headline": "2027年がAI実装元年の分かれ道に。企業に本格運用への転換を要求",
+    "lead": "2026年の試験的導入から2027年は企業のAI実装が本格化の時。データ管理と経営戦略の統合が成否を分ける。",
+    "body_markdown": "2027年は「AI実装元年」となるか否かの分岐点になるとの指摘が出ている。2026年はAI導入が急速に進んだが、多くの企業が「概念実証（PoC）で終わった」「成果が出ない」という課題に直面している。\n\n成功の鍵は、試験的プロジェクトから本格的な運用への移行にある。記事は「新しい変化は自ら起こさない」と強調し、AIの実装には「デジタル人材」「ビジネス部門」「IT部門」の連携が不可欠だと指摘。単なる技術導入ではなく、経営戦略レベルでの統合が求められている。\n\nデータ管理、セキュリティ、規制対応（GDPR・CLOUD Act等）の課題解決が前提条件。さらに「どの業務にどれだけの時間・コストをかけ、どのような成果を得るのか」という実測的検証が経営層の理解を得るために重要となる。",
+    "tags": [
+      "AI",
+      "デジタル変革",
+      "ビジネス"
+    ],
+    "section": "テクノロジー",
+    "source": "ITmedia AI＋",
+    "link": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+    "importance": 3,
+    "image_query": "artificial intelligence business",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.060Z",
+    "publishedAt": "2027-01-01T20:00:00.000Z"
+  },
+  {
+    "slug": "20270102-06",
+    "headline": "米国、2027年の新テクノロジー規制が発効。AI・SNS・暗号資産に規制強化",
+    "lead": "2027年1月1日から米国複数州でAIとSNS、暗号資産に関する新たな規制法が一斉発効。",
+    "body_markdown": "2027年1月1日、米国複数の州でテクノロジー関連の新規制が発効した。その規模と範囲は前年を上回る。\n\n新しい法律には、未成年者向けSNSのアルゴリズムフィード禁止、フロンティアAIモデル企業への透明性要求、AIチャットボットと子どもの相互作用制限などが含まれる。ニューヨーク州のアルゴリズムフィード規制は1月25日に発効予定。\n\nこれらの施策は、オンラインでの精神保健被害の軽減、エネルギーコスト上昇への対応、未確認AI合成動画（ディープフェイク）の規制、適切でない自動化からの保護を目的としている。各州の規制が異なるため、テクノロジー企業は州ごとの対応を強いられ、複雑な環境への適応が課題となる。",
+    "tags": [
+      "規制",
+      "AI",
+      "SNS"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge AI",
+    "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "importance": 3,
+    "image_query": "technology regulation",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.061Z",
+    "publishedAt": "2027-01-01T13:00:00.000Z"
+  },
+  {
+    "slug": "20270102-07",
+    "headline": "バクテリアが体内時計を支配。新研究で細菌が概日リズムをシフトさせることが判明",
+    "lead": "カリフォルニア大学の研究チームが、一般的なバクテリアが哺乳類の生物時計を数時間ずらせることを発見。",
+    "body_markdown": "カリフォルニア大学サンタクルーズ校の研究チームは、一般的なバクテリアが哺乳類の概日リズム（生物時計）を直接変化させることを明らかにした。1月1日付けで『Science Advances』に発表される。\n\n実験で検証された細菌は、肺炎球菌（Streptococcus pneumoniae）や大腸菌（Escherichia coli）を含む複数種。「すべてのテスト対象菌が細胞のタイミングに著しい変化をもたらした」と報告されている。\n\nメカニズムは、細菌への暴露によって「PERIOD2（PER2）」というコアな抑制タンパク質が急速に増加することにより起こる。興味深いことに、生きた細菌でなく、死滅した細菌でも同じ効果があるという。マウスの肺線維芽細胞で実験した結果、細菌成分が数時間にわたって細胞の内部時計をシフトさせることが確認された。\n\nこれまで概日リズムは光と温度が支配的と考えられてきたが、微生物信号が同等の役割を果たす可能性が示唆された。",
+    "tags": [
+      "バイオロジー",
+      "サイエンス",
+      "生物時計"
+    ],
+    "section": "サイエンス",
+    "source": "Phys.org",
+    "link": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+    "importance": 3,
+    "image_query": "biology research microscope",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.063Z",
+    "publishedAt": "2027-01-01T19:00:06.000Z"
+  },
+  {
+    "slug": "20270102-08",
+    "headline": "シャボン玉が量子渦を実証。物理学の謎解き新手法が登場",
+    "lead": "Ars Technicaが報道。数学的モデルがシャボン玉の流体現象と量子の渦挙動の関係を示す。",
+    "body_markdown": "障害物を通り抜ける流体の現象を記述する数学が、量子の複雑な渦挙動と一致することが明らかになった。この発見は、不可視の量子世界を目に見える形で視覚化・実験する新たな手法を開く。\n\nシャボン玉の流れを研究することで、量子系の特異な渦構造（量子渦）を物理的にモデル化できるという。これは物理学における基礎研究と応用研究の境界を曖昧にする重要な例となる。\n\n異なるスケール間の数学的対応は、量子コンピュータや新しい材料開発の理論基礎を強化する可能性を秘めている。日常的な現象の中に隠された量子的性質の探索は、物理学の新しい研究戦略として注目されている。",
+    "tags": [
+      "量子物理",
+      "サイエンス",
+      "数学"
+    ],
+    "section": "サイエンス",
+    "source": "Ars Technica",
+    "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+    "importance": 3,
+    "image_query": "physics quantum research",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.065Z",
+    "publishedAt": "2027-01-01T19:01:50.000Z"
+  },
+  {
+    "slug": "20270102-09",
+    "headline": "英国のエネルギー価格上限が26%上昇。4月の減税で対抗も焼け石に水か",
+    "lead": "英国で1月1日、ガス・電気の価格上限が26%引き上げされ、標準家庭で年間£440上昇。政府の£100補助で相殺されず。",
+    "body_markdown": "英国で1月1日、Ofgemのエネルギー価格上限が26%引き上げられ、標準的な家庭の年間ガス・電気代が約£440上昇した。この上昇は政府の£100エネルギー支援補助を相殺し、実質的な負担増となる。\n\nエネルギー価格上昇の背景には、イラン戦争による原油・天然ガス価格の高騰がある。約12ヶ月間、紛争が各家庭の暖房と輸送コストを押し上げてきた。さらに金利上昇も住宅ローン金利に波及し、家計全体への圧迫が続く。\n\nエネルギー部門の責任者Miatta Fahnbulleは「より強力な施策で市場を修正し、欧州並みの価格水準を実現する」と述べたが、現状では多くの家庭が「耐えられない」状況に直面している。記録的な人数がエネルギー債務支援を求めており、市民団体Citizen's Adviceは一層の支援が必要と警告している。",
+    "tags": [
+      "エネルギー危機",
+      "生活費",
+      "英国"
+    ],
+    "section": "経済・マネー",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2027/jan/01/energy-bills-shock-savings-tax-changes-uk-households-2027",
+    "importance": 3,
+    "image_query": "energy crisis utilities",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.067Z",
+    "publishedAt": "2027-01-01T10:00:17.000Z"
+  },
+  {
+    "slug": "20270102-10",
+    "headline": "Reform UK、£72m寄付で広告戦を強化。暗号資産富豪から資金獲得",
+    "lead": "ニジェル・ファラージ党首率いるReform UKが7月、暗号資産富豪2人から各£36m獲得。",
+    "body_markdown": "ニジェル・ファラージ党首率いるReform UKは、暗号資産富豪2人（クリストファー・ハーボーンとベン・デロ）から各£36m（計£72m）を獲得した後、オンライン広告支出を急増させ、採用活動を大幅に強化した。ガーディアンの分析によると、同党は7月の大型寄付を受けて以来、組織体制を「信じられないほど拡張した」と内部者が述べている。\n\nニジェル・ファラージ率いるReform UKは、世論調査での下落傾向を反転させるため、デジタル広告戦を展開。労働党に後塵を拝する中での起死回生の施策だ。\n\n暗号資産関連の大口寄付を政治団体が受け取ることの是非については、英国内で議論が続いている。大規模寄付と政治的影響力の関係が問われる中、Reform UKの拡張戦略は資金力による政治戦の一例として注視されている。",
+    "tags": [
+      "政治資金",
+      "選挙",
+      "英国"
+    ],
+    "section": "政治",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+    "importance": 3,
+    "image_query": "political campaign advertising",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.068Z",
+    "publishedAt": "2027-01-01T17:06:05.000Z"
+  },
+  {
+    "slug": "20270102-11",
+    "headline": "Pimlico Plumers、労働者の地位を回避し続けた。判事が「法の抜け穴」認定",
+    "lead": "英国最大手配管業者が、最高裁判決を無視し法的な抜け穴を設計してエンジニアの労働者分類を回避。",
+    "body_markdown": "Pimlico Plumbersが、労働者の权利を回避するために法的な策略を使い続けていたことが雇用裁判所の判決で判明した。同社は2018年の最高裁判決で、一人のエンジニアが法的に「労働者」であると確定されたにもかかわらず、新たな契約構造を導入して同じ判決を回避しようとした。\n\n判事は同社が「意図的に」法の抜け穴を設計したと指摘。数百人のPlaumbing Plumersエンジニアが、最高裁判決後も有給休暇や病気休暇など基本的な労働者権から除外され続けた可能性がある。\n\n2018年の最高裁判決は、ギグエコノミーの労働分類に関する画期的な判例となったが、Pimlico Plumbersの事例は企業が法判決の精神を無視しながら形式的には「自営業」分類を維持できる現状を露呈している。数百人の労働者に対する追溯的な権利供与や補償について、進行中の法的紛争が続いている。",
+    "tags": [
+      "労働法",
+      "ビジネス",
+      "英国"
+    ],
+    "section": "ビジネス",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
+    "importance": 3,
+    "image_query": "workers rights labor law",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.070Z",
+    "publishedAt": "2027-01-01T11:00:17.000Z"
+  },
+  {
+    "slug": "20270102-12",
+    "headline": "英国、不当解雇の保護強化。600万人の労働者が6ヶ月で権利獲得",
+    "lead": "1月1日、英国で不当解雇の保護が強化され、2年待つ必要がなく6ヶ月で権利を行使可能に。",
+    "body_markdown": "英国で1月1日、雇用権法が段階的に実施され、約600万人の労働者が不当解雇からの保護強化を得た。これまでは2年の雇用期間が必要だったが、今後は6ヶ月で不当解雇の請求が可能になる。\n\n生成のこの改革は「一世代で最も大規模な雇用法改革」とも称される。労働規則の劇的な転換は、特に季節労働者や短期契約労働者にとって重大な権利保護となる。\n\n英国の労働市場における権利バランスの転換は、企業の採用・解雇判断に直接影響を与える。雇用主側からは法的リスク増加への懸念の声も上がっており、人事戦略の再構築が業界全体で求められている。政府は労働者保護を優先する方針を明確にしており、2027年を通じて段階的に追加の措置が実施予定。",
+    "tags": [
+      "労働法",
+      "労働者権",
+      "英国"
+    ],
+    "section": "経済・マネー",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+    "importance": 3,
+    "image_query": "workers employment law",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.071Z",
+    "publishedAt": "2026-12-31T00:01:34.000Z"
+  },
+  {
+    "slug": "20270102-13",
+    "headline": "英国、タバコ販売禁止法が発効。2009年1月1日生まれから購入不可に",
+    "lead": "英国が2009年1月1日以降生まれの全国民に対し、タバコ・関連製品の販売・供給を違法化。世界2番目の世代禁止。",
+    "body_markdown": "英国で1月1日、世代別のタバコ販売禁止法が発効した。2009年1月1日以降に生まれた者（現在18歳未満）に対し、タバコ・葉巻・喫煙用ハーブ・喫煙紙の販売・供給を完全に禁止した。\n\n英国はこの施策で、世界でタバコの世代禁止を実施した第2の国となった。目標は「喫煙しない世代」を創出し、タバコ関連疾患を劇的に削減することにある。\n\n公衆衛生指導者と政治家は本施策を歓迎。タバコ産業による長期的な利益喪失が確実になる一方、国家衛生予算の削減に貢献する。4月からの食料品消費税減税など、別の生活コスト支援と並行して実施される。本法は前年4月の議会承認を経て今月発効となった。",
+    "tags": [
+      "公衆衛生",
+      "政策",
+      "禁止令"
+    ],
+    "section": "政治",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+    "importance": 3,
+    "image_query": "public health smoking",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.073Z",
+    "publishedAt": "2027-01-01T05:00:10.000Z"
+  },
+  {
+    "slug": "20270102-14",
+    "headline": "英国、高炭素輸入品に初の環境関税を導入。国内企業の競争力維持へ",
+    "lead": "英国が初めて高炭素商品に対する「グリーン関税」を導入。アルミ・セメント・肥料等が対象。",
+    "body_markdown": "英国は1月1日、高炭素輸入品に対する初の環境関税（グリーン・レビー）を導入した。対象商品はアルミニウム、セメント、肥料、水素、鉄、鋼鉄など、エネルギー集約産業の主要製品。\n\n本施策は、国内で低炭素製造基準を維持する企業との国際競争の「公正な土俵」を作ることが目的。気候変動対策と経済競争力を両立させるための施策だ。\n\nただし一部の専門家は、発展途上国が不利になる可能性を警告。低コスト製造国からの輸入品に対する実質的な保護主義と批判する声もあり、国際的な調整が課題として残る。グリーン関税の有効性と国際貿易への影響について、今年を通じた検証が続く。",
+    "tags": [
+      "環境政策",
+      "関税",
+      "気候変動"
+    ],
+    "section": "政治",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+    "importance": 3,
+    "image_query": "carbon emissions climate policy",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.074Z",
+    "publishedAt": "2027-01-01T08:00:13.000Z"
+  },
+  {
+    "slug": "20270102-15",
+    "headline": "CES 2027で何が来るか。ノートPC・TV・スマートホーム・ヘルスケア一挙に",
+    "lead": "次週開催のCES 2027。ノート、TV、スマートホーム、ウェアラブル、ロボット、ヘルスケアが注目分野。",
+    "body_markdown": "テクノロジー業界最大の展示会CES 2027がラスベガスで開幕間近。今年の主要な関心は、ノートパソコン、テレビ、スマートホームデバイス、ウェアラブル、ヘルスケアテクノロジーに集中する。\n\n特にAIデバイスが再度の出展ラッシュが見込まれており、2026年の「常時リスニング」デバイスの失敗から教訓を得た実用的なAIソリューションが登場するはずだ。ロボット関連企業も数多く出展予定。去年以上のロボット提案が予想される。\n\nThe Vergeの現地チームが現地に入り、最新のプロダクト・デモ・トレンドをリアルタイムで伝える予定。業界のトップ企業が来年のテクノロジートレンドを示す重要なショーとして位置付けられている。",
+    "tags": [
+      "テクノロジー",
+      "イベント",
+      "AI"
+    ],
+    "section": "テクノロジー",
+    "source": "The Verge",
+    "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+    "importance": 3,
+    "image_query": "technology conference exhibition",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.075Z",
+    "publishedAt": "2027-01-01T13:00:00.000Z"
+  },
+  {
+    "slug": "20270102-16",
+    "headline": "Lana Del Rey、新作アルバム2枚の発売日を発表。4月16日リリース",
+    "lead": "Lana Del Reyが新作『Stove』『You've Got a Friend』を4月16日に同時発売。2023年以来の新作。",
+    "body_markdown": "シンガーソングライター Lana Del Reyが、2023年以来となる新作アルバム2枚の発売日を発表した。『Stove』と『You've Got a Friend』は4月16日に同時リリースされる。\n\nこれまで del Reyが同時期に2アルバムを発表するのは極めて稀。新作発表は、2026年中に複数の新曲を段階的にリリースしてきた同アーティストのプロジェクトの集大成となる。\n\nファンの間では長期の新作待望が続いていた。本発表により、2027年春のポップ・ミュージックシーンに彼女の新たな音世界がもたらされることになる。",
+    "tags": [
+      "音楽",
+      "新作発表",
+      "アルバム"
+    ],
+    "section": "カルチャー",
+    "source": "Pitchfork",
+    "link": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
+    "importance": 3,
+    "image_query": "music album artist",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.076Z",
+    "publishedAt": "2026-12-31T18:17:27.000Z"
+  },
+  {
+    "slug": "20270102-17",
+    "headline": "国連、レバノンでの平和維持活動を1978年以来初の本格撤退",
+    "lead": "UNIFILがレバノンからの段階的撤収を開始。49年の任務で初の撤退。イスラエル・ヒズボラの緊張緩和後。",
+    "body_markdown": "国連平和維持部隊（UNIFIL）がレバノンからの撤退を開始した。同部隊は1978年以来、イスラエルとレバノン（ヒズボラ）間の緩衝地帯として48年間活動を続けてきた。\n\n撤退はイスラエルとヒズボラの紛争が局所的に緩和されたタイミングで実施される。ただし中東全域の情勢不安定性は継続しており、撤退後の北イスラエル国境の安定性について懸念の声も上がっている。\n\n49年に及ぶUNIFILの活動は、中東紛争における国連平和維持活動の象徴的存在だった。撤退の完了により、イスラエル・レバノン国境の自主的な安定メカニズムがより重要になる。",
+    "tags": [
+      "国連",
+      "中東",
+      "紛争"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends",
+    "importance": 3,
+    "image_query": "peacekeeping united nations",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.078Z",
+    "publishedAt": "2027-01-01T20:18:34.000Z"
+  },
+  {
+    "slug": "20270102-18",
+    "headline": "コンゴ民主共和国、反政府勢力と1ヶ月の「人道的」停戦に合意",
+    "lead": "DR Congoがエボラ拡大を受け、反政府勢力と1ヶ月の停戦。キブ州東部の紛争地帯が対象。",
+    "body_markdown": "コンゴ民主共和国（DR Congo）政府と反政府勢力「民族再建戦線」（FRN）が、東部地域での1ヶ月の停戦に合意した。同停戦は「人道的一時休止」と称され、ノースキブ・サウスキブ州に適用される。\n\n停戦の背景には、東部での紛争がエボラ出血熱の感染拡大を加速させている事実がある。戦闘による人口移動と医療体制の混乱が、感染者数を激増させている。停戦によるエボラ対策の強化が国際社会の関心を集めている。\n\nただし停戦の履行には課題が多い。過去の停戦合意も何度も破棄されており、今回の合意の実効性については慎重な見方もある。",
+    "tags": [
+      "紛争",
+      "エボラ",
+      "人道危機"
+    ],
+    "section": "国際・地政学",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+    "importance": 3,
+    "image_query": "conflict humanitarian crisis",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.080Z",
+    "publishedAt": "2027-01-01T15:49:49.000Z"
+  },
+  {
+    "slug": "20270102-19",
+    "headline": "ウクライナ・ロシアの年末年始停戦、相互の違反主張で終了へ",
+    "lead": "ロシア・ウクライナが設定した48時間の停戦が終了。双方が相手の違反を主張し、激しい戦闘が再開予定。",
+    "body_markdown": "ロシアとウクライナが合意した年末年始の48時間停戦がまもなく終了する。日本時間1月2日午前6時すぎに停戦期限を迎える。\n\n双方は相手による停戦違反を主張。ロシア側はウクライナによる攻撃を、ウクライナ側はロシアによる攻撃を報告。停戦終了後は激しい戦闘の再開が確実と見られている。\n\n年末年始の「人道的」停戦が失敗に終わったことは、紛争の激しさと信頼醸成の困難さを示す。戦線の膠着と消耗戦の長期化が懸念される。",
+    "tags": [
+      "ウクライナ",
+      "ロシア",
+      "戦闘"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20270102de00205",
+    "importance": 3,
+    "image_query": "war conflict",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.081Z",
+    "publishedAt": "2027-01-01T20:21:00.000Z"
+  },
+  {
+    "slug": "20270102-20",
+    "headline": "ニジェル・ファラージ、秘密裏に結婚式を挙行。新年前夜に式典",
+    "lead": "Reform UK党首ニジェル・ファラージが大晦日にパートナーとの結婚式を挙行。60人の招待客で密かに。",
+    "body_markdown": "Reform UKの党首ニジェル・ファラージが、12月31日の大晦日にパートナー Laure Ferrariと結婚式を挙げた。式典はエセックス州の由緒あるSt Osyth Priory庭園で開催され、約60人が招待された。\n\nファラージは青いタキシードとユニオンフラッグデザインの靴を着用。本来、参列者には事前に結婚式であることが告知されていなかったという。Reform UKの名誉財務責任者ニック・キャンディーも出席者に名を連ねた。\n\n英国の右派政治の象徴的人物であるファラージにとって個人的なマイルストーン。党の勢力拡張とは別に、新年を家族と共に始めることを選択した。",
+    "tags": [
+      "政治",
+      "英国",
+      "人事"
+    ],
+    "section": "政治",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+    "importance": 3,
+    "image_query": "political figure event",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.082Z",
+    "publishedAt": "2027-01-01T16:54:55.000Z"
+  },
+  {
+    "slug": "20270102-21",
+    "headline": "トランプ、カナダ自動車関税を25%から35%に引き上げ。貿易戦争再燃",
+    "lead": "トランプ大統領がカナダの乗用車とコア自動車部品に対する関税を35%に引き上げ。脅迫から実行段階へ。",
+    "body_markdown": "トランプ大統領は、カナダの乗用車およびコア自動車部品に対する関税を25%から35%に引き上げた。ホワイトハウスは「米国の国家安全保障」を理由に挙げている。\n\nこの措置は、さらなる関税倍増の脅迫を受けていたカナダにとって一定の「妥協」となる。ただし依然として大幅な関税引き上げは、北米自動車産業に深刻な影響をもたらす。業界専門家は、世界第2位の自動車製造地域の混乱を警告している。\n\nメキシコも同様に脅迫を受けており、北米の自動車産業全体が再編圧力に晒されている。FTAルールの下での優遇措置の部分的適用により、米国内容のみが優遇対象となる構造も示されている。",
+    "tags": [
+      "貿易戦争",
+      "関税",
+      "自動車産業"
+    ],
+    "section": "ビジネス",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+    "importance": 3,
+    "image_query": "trade tariffs vehicles",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.083Z",
+    "publishedAt": "2026-12-31T23:20:27.000Z"
+  },
+  {
+    "slug": "20270102-22",
+    "headline": "日本、4月に統一地方選を控え与野党が準備を加速",
+    "lead": "2027年は4年ごとの統一地方選挙の年。与野党ともに2028年参議院選を見据えた組織強化に本腰。",
+    "body_markdown": "日本では、2027年4月に4年ごとの統一地方選挙が行われる。与野党ともに、翌2028年の参議院選挙を見据えた準備を本格化させている。\n\n地方議員の数と組織力は参議院選での党派別の動員力を直結する。特に野党側は、地方での議席確保を通じた組織基盤の拡大に重点を置いている。与党側も同様に、現有勢力の維持・拡大に全力を注ぎ込む。\n\n統一地方選は地方ガバナンスの方向を決めるとともに、全国政治の構図をも大きく左右する重要な投票となる。",
+    "tags": [
+      "選挙",
+      "日本",
+      "政治"
+    ],
+    "section": "政治",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20270101de00192",
+    "importance": 3,
+    "image_query": "election politics japan",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.084Z",
+    "publishedAt": "2027-01-01T20:28:00.000Z"
+  },
+  {
+    "slug": "20270102-23",
+    "headline": "米国のAIスクール、ロンドン進出へ。速度重視の教育モデル展開",
+    "lead": "米国のAlpha Schoolがロンドン支店を2027年開設。画面ベース学習と「ガイド」による高速教育。",
+    "body_markdown": "米国の私立学校グループ Alpha Schoolが、ロンドンに新しい分校を開設する。同校はAIを活用した画面ベースの学習システムを特徴とし、従来の教師制度を「ガイド」制度に置き換えている。\n\nAlpha Schoolは米国で年額£55,000に達する高額授業料を設定しながらも、「2倍速での教育」を謳っている。ロンドン進出に向けて、富裕層向けのスカウティングを展開。アップマーケット・レストランでの説明会や積極的な採用を行っている。\n\nAI教育の商業化と教育格差拡大への懸念の一方で、テクノロジー重視の教育モデルへの関心も高い。ロンドンでの展開が英国内の教育トレンドに与える影響が注視されている。",
+    "tags": [
+      "教育",
+      "AI",
+      "ロンドン"
+    ],
+    "section": "ライフ・キャリア",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+    "importance": 3,
+    "image_query": "education technology school",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.085Z",
+    "publishedAt": "2027-01-01T12:00:19.000Z"
+  },
+  {
+    "slug": "20270102-24",
+    "headline": "Plaud、ユーザーの音声録音と要約データが流出",
+    "lead": "Plaud のデータ流出でユーザーの音声録音、文字起こし、AI要約が外部アクセス。2026年12月15日に発見。",
+    "body_markdown": "音声記録デバイス企業 Plaud がセキュリティ侵害を明かした。同社ユーザーの音声録音、文字起こし、AI要約データが無断でアクセスされた。流出は12月15日に発見された。\n\nプライベートな音声記録がセンシティブなデータであり、テキスト化と要約機能を通じた内容解析も懸念される。\n\nセキュリティ侵害の詳細な原因究明と、ユーザー補償体制の構築が急務。AI音声記録デバイスの市場成長と並行してセキュリティリスクが高まる中での重大な流出事件。",
+    "tags": [
+      "セキュリティ",
+      "プライバシー",
+      "テクノロジー"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-a-cybersecurity-incident/",
+    "importance": 3,
+    "image_query": "data security privacy",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.086Z",
+    "publishedAt": "2027-01-01T16:50:29.000Z"
+  },
+  {
+    "slug": "20270102-25",
+    "headline": "Los Lobosの共同創設者ルイ・ペレス、73歳で逝去",
+    "lead": "ラテン・ロック伝説 Los Lobos の ギタリスト・作詞家ルイ・ペレスが73歳で死去。",
+    "body_markdown": "メキシコ系米国人ロックバンド Los Lobos の共同創設者で、ギタリスト・作詞家のルイ・ペレスが73歳で亡くなった。バンドメイトは「深い喪失を表現する言葉がない」とコメント。\n\nペレスはロサンゼルス出身で、1970年代から Los Lobos を率いてメキシコ文化とアメリカンロックを融合させた音楽を展開。1987年の『La Bamba』はラテン・ロック史上の傑作として知られる。\n\n初めはパーカッショニストだったペレスは、後にギタリスト・メインボーカルへと転換。デビッド・イダルゴと共にバンドを引率し、メキシコ系米国人文化のアイデンティティをロックンロールで表現し続けた。彼の遺産はラテン・ロックの歴史に永遠に刻まれる。",
+    "tags": [
+      "訃報",
+      "音楽",
+      "ロック"
+    ],
+    "section": "カルチャー",
+    "source": "Pitchfork",
+    "link": "https://pitchfork.com/story/louie-perez-guitarist-and-lyricist-of-los-lobos-dies-at-73/",
+    "importance": 3,
+    "image_query": "music musician",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-01T21:18:10.087Z",
+    "publishedAt": "2027-01-01T18:54:16.000Z"
+  },
+  {
     "slug": "20270101-20",
     "headline": "スーダン紛争、エチオピア国境で地域化懸念",
     "lead": "スーダン東部でRSF無人機攻撃で3人が殺害。エジプト・UAE など地域大国が支援関係で、紛争が地域化の懸念。",

@@ -440,3 +440,4 @@
 {"ts":"2026-12-31T22:16:35.035Z","type":"candidates","total":88,"pool":53,"skippedWeak":0,"skippedIrrelevant":1,"enriched":0}
 {"ts":"2027-01-01T03:54:07Z","type":"draft_lint","flagged":6,"drafts":20}
 {"ts":"2027-01-01T09:00:16.675Z","type":"candidates","total":349,"pool":140,"skippedWeak":5,"skippedIrrelevant":5,"enriched":0}
+{"ts":"2027-01-01T21:00:16.298Z","type":"candidates","total":349,"pool":140,"skippedWeak":7,"skippedIrrelevant":5,"enriched":0}
