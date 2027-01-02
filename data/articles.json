@@ -1,5 +1,360 @@
 [
   {
+    "slug": "20270102-26",
+    "headline": "AI投資、「4つの問い」で判断軸を整理",
+    "lead": "企業のAI導入コストが膨らむ中、投資判断の根本軸を体系化する必要がある",
+    "body_markdown": "AIコストの急速な増加に直面する企業は、根本的な投資判断軸を整理する段階にある。ITメディアが解説する「4つの問い」によると、AI導入の検討を進める際は、①必要性（なぜAIを導入するのか）、②配置方法（どのように配置するか）、③適用範囲（どこに適用するか）、④活用程度（どの程度活用するか）という視点から判断する必要があるという。\n\n記事では、経営層が直面する3つの主要課題も指摘している。1つ目は重複投資の回避。各部門が個別にAI導入を進めると、重複したツール導入やスキルセット構築が生じ、リソースが浪費されるリスクがある。2つ目は事前のナレッジ共有で、導入事例を組織全体で記録・共有し、蓄積する仕組みが求められる。3つ目はリソース集約化で、AI導入のツールやスキルを一元管理し、セキュリティと効率を確保することが重要だという。\n\nこれらの対策により、組織的かつ機能的にAI活用を進められると述べられている。AIそのものの急速な進化の中で、投資判断の規律を持つ企業と持たない企業の差が広がる時期に入っているといえる。",
+    "tags": [
+      "AI投資",
+      "デジタル化",
+      "経営戦略"
+    ],
+    "section": "AI",
+    "source": "ITmedia AI＋",
+    "link": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+    "importance": 4,
+    "image_query": "business meeting discussion",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMG1lZXRpbmclMjBkaXNjdXNzaW9ufGVufDF8MHx8fDE3OTg4ODE2OTJ8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Headway",
+      "profileUrl": "https://unsplash.com/@headwayio?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "person gesturing during meeting with laptop",
+      "description": "Gaining a deep understanding the problems that customers face is how you build products that provide value and grow. It all starts with a conversation. You have to let go of your assumptions so you can listen with an open mind and understand what’s actually important to them. That way you can build something that makes their life better. Something they actually want to buy."
+    },
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:32.453Z",
+    "publishedAt": "2027-01-01T23:00:00.000Z"
+  },
+  {
+    "slug": "20270102-27",
+    "headline": "テスラ、トヨタを上回る時価総額—販売台数は1/6",
+    "lead": "テスラは販売台数でトヨタに大幅に劣るにもかかわらず、市場評価で約5倍に達する逆転現象が起きている",
+    "body_markdown": "販売台数で大きく劣るテスラが、トヨタを大幅に上回る時価総額で評価される現象が続いている。ITメディアのビジネス分析によると、テスラの年間販売台数は約200万台であるのに対し、トヨタは年間1000万台以上を生産している。利益で見ても、トヨタは年間40～50億ドルの利益を上げている。\n\nそれにもかかわらず、テスラの時価総額がトヨタの約5倍に達するという逆転現象が生じている。この乖離の背景には、市場がテスラを単なる自動車メーカーではなく、ソフトウェア・AI企業として評価しているという根本的な企業評価の違いがある。\n\nテスラが注力するのは、SDV（ソフトウェア定義車両）技術の開発、AI・データ・ソフトウェア開発能力、エコシステム構築である。一方、トヨタなどの伝統的メーカーはハードウェア中心の評価にとどまっている。投資家がテスラの将来的な技術革新と複合的なエコシステムの可能性に高い価値を見出していることが、この評価差を生み出しているのである。",
+    "tags": [
+      "テスラ",
+      "時価総額",
+      "デジタルトランスフォーメーション"
+    ],
+    "section": "ビジネス",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2701/02/news001.html",
+    "importance": 4,
+    "image_query": "tesla car factory",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1707002752724-8bc74db5360f?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxM3x8dGVzbGElMjBjYXIlMjBmYWN0b3J5fGVufDF8MHx8fDE3OTg4ODE2OTJ8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Robbie",
+      "profileUrl": "https://unsplash.com/@rschweidler?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "a man standing next to a car in a parking lot",
+      "description": "Stood at the Tesla Service Center with a 2024 Tesla Model 3. Bright sunny day at an electric car dealership."
+    },
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:33.029Z",
+    "publishedAt": "2027-01-01T22:00:00.000Z"
+  },
+  {
+    "slug": "20270102-28",
+    "headline": "音声記録デバイスPlaud、ユーザー録音・会話データが漏洩",
+    "lead": "AI音声記録デバイスのPlaundのシステムが侵害され、ユーザーの録音・文字起こし・AI要約が流出した可能性",
+    "body_markdown": "AI音声記録・メモアプリを手がける企業Plaudが、12月15日にサイバーセキュリティインシデントを検出・公表した。ハッカーがシステムにアクセスし、ユーザーの録音音声、文字起こし、AI生成の要約といったデータが流出した可能性があるという。\n\nPlaudは、AIピンやクレジットカード型の記録デバイス、AI対応イヤフォンなどを販売している。同社によると、全世界で300万以上のユーザーを持ち、総売上高は約5億ドルに達しているとThe Vergeが報じている。今回の漏洩により、これらのユーザーの機密性の高い音声・テキストデータが外部に流出した可能性があり、プライバシーに関わる重大インシデントとされている。\n\n企業が音声データを活用したサービス展開を加速させている一方で、こうした高度なプライバシーリスクへの対応体制がまだ発展途上にある実態が浮き彫りになった。",
+    "tags": [
+      "データ漏洩",
+      "AI音声",
+      "プライバシー"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+    "sources": [
+      {
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "name": "The Verge"
+      }
+    ],
+    "importance": 4,
+    "image_query": "security data breach",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1614064745737-b70184a320d8?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyOXx8c2VjdXJpdHklMjBkYXRhJTIwYnJlYWNofGVufDF8MHx8fDE3OTg4ODE2OTN8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "FlyD",
+      "profileUrl": "https://unsplash.com/@flyd2069?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "green padlock on pink surface",
+      "description": "Cyber security image"
+    },
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:33.766Z",
+    "publishedAt": "2027-01-01T21:08:31.000Z"
+  },
+  {
+    "slug": "20270102-29",
+    "headline": "米イスラエル、イランへの大規模攻撃を再開—最強兵器を使用",
+    "lead": "米国は最強の非核兵器『爆弾の母』を含む大規模攻撃を実施。中東地域の緊張が急速に高まった",
+    "body_markdown": "米国とイスラエルは1月2日（ユーロ時間）、イランへの大規模な攻撃を再び開始した。BBCが報じたところによると、米国は『爆弾の母』（MOAB）と呼ばれる最強の非核兵器を使用したとのこと。イランの最高指導者・ハメネイ師が退避していたとみられる地下施設が攻撃対象となったとも伝えられている。\n\nこの攻撃により、中東地域における米国の軍事行動が急速にエスカレートしている。報道によれば、イランは報復を示唆しており、さらなる報復の応酬に発展する可能性が指摘されている。\n\n攻撃の影響は軍事的な側面のみにとどまらない。中東域内の航空運行も混乱を生じており、エミレーツ航空がドバイ発の便のチェックインを一時中止するなど、航空業界への波及も出ている。今後のエネルギー価格や地政学的リスクへの影響も懸念されている。",
+    "tags": [
+      "イラン",
+      "米国",
+      "中東情勢"
+    ],
+    "section": "国際・地政学",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+    "importance": 5,
+    "image_query": "military conflict aircraft",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1726168166993-105add596831?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxOHx8bWlsaXRhcnklMjBjb25mbGljdCUyMGFpcmNyYWZ0fGVufDF8MHx8fDE3OTg4ODE2OTR8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Edoardo Bortoli",
+      "profileUrl": "https://unsplash.com/@edo_bor?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A large air plane flying through a cloudy sky",
+      "description": "Zeltweg, Austria, German Air Force Airbus A400M military transport aircraft climbing through cloudy sky."
+    },
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:34.384Z",
+    "publishedAt": "2027-01-02T08:23:17.000Z"
+  },
+  {
+    "slug": "20270102-30",
+    "headline": "イラク・レバノン、イランの地域影響力が転換点を迎えた可能性",
+    "lead": "米イスラエル攻撃の一方で、イラクとレバノンはイランの支配下から国家権力を取り戻そうとしている",
+    "body_markdown": "中東地域の緊張が高まる中、イラクとレバノンではイランからの影響力削減に向けた動きが進展している。Al Jazeeraの報道によれば、両国が国家の武装勢力を国家支配下に置く取り組みを加速させている。\n\nイランは長年にわたって、シーア派民兵組織や代理勢力を通じてイラク・レバノンに強い影響力を保有してきた。ただし、これまでのイスラエルとの紛争において、武装勢力による被害や経済的疲弊が両国の国民生活に悪影響を与えてきたことから、国家主権の回復を求める圧力が高まっている。\n\n今回の米イスラエル攻撃は、イランが地域における主導権を失い始めていることを象徴するものとも見られている。イラク・レバノンが真の独立を取り戻すのか、あるいはイランが再び支配を回復するのかは、今後の地政学的緊張の鍵となろう。",
+    "tags": [
+      "イラク",
+      "レバノン",
+      "地政学"
+    ],
+    "section": "国際・地政学",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point",
+    "importance": 3,
+    "image_query": "middle east politics conflict",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:34.385Z",
+    "publishedAt": "2027-01-02T08:09:05.000Z"
+  },
+  {
+    "slug": "20270102-31",
+    "headline": "トランプ大統領、カナダ自動車関税を35%に引き上げ",
+    "lead": "トランプ米大統領がカナダ産自動車への関税を大幅に上げ、貿易戦争をさらに加速させた",
+    "body_markdown": "トランプ米大統領は、カナダ産自動車に対する関税を35%に引き上げることを発表した。この関税引き上げは、トランプ政権による保護主義的な貿易政策をさらに推し進めるものとなっている。\n\n北米自動車産業は、米国・カナダ・メキシコの3国間で複雑なサプライチェーンを形成しており、この地域は世界有数の自動車生産基地である。BBCビジネスが指摘するところによれば、このような高率の関税導入は、北米自動車産業全体に大きな混乱をもたらす可能性があるという。部品調達の最適化が失われ、製造コストが急速に上昇し、最終的には消費者への価格転嫁につながるおそれがある。\n\nカナダ政府はこの措置に強く反発しており、報復関税を検討するなど、両国間の貿易摩擦が一層深刻化する見通しである。",
+    "tags": [
+      "トランプ",
+      "関税",
+      "貿易戦争"
+    ],
+    "section": "ビジネス",
+    "source": "BBC Business",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+    "importance": 4,
+    "image_query": "trade policy tariff",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1784911544794-3e30fa3a8901?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyMHx8dHJhZGUlMjBwb2xpY3klMjB0YXJpZmZ8ZW58MXwwfHx8MTc5ODg4MTY5NHww&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Julia Taubitz",
+      "profileUrl": "https://unsplash.com/@justmejuliee?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Large container ships and cranes at a commercial shipping port",
+      "description": "Large container ships and cranes at a commercial shipping port, port, logistics, shipping, maritime, global trade. Maasvlakte 2, Netherlands. Rotterdam, Netherlands travel, Dutch city, Europe."
+    },
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:34.952Z",
+    "publishedAt": "2027-01-01T04:10:27.000Z"
+  },
+  {
+    "slug": "20270102-32",
+    "headline": "英国、エネルギー危機が深刻化—債務相談が記録的増加",
+    "lead": "英国でエネルギー代金未納者が急増。2026年の記録的な増加は2027年もさらに悪化する見通し",
+    "body_markdown": "英国でエネルギー危機が深刻化している。慈善団体Citizens Adviceの報告によると、2026年にエネルギー料金の未納相談に訪れた人は記録的な水準に達したという。前年比で15.7%の増加となり、2024年の過去最高記録をさらに11%上回るレベルに達している。\n\n英国では1月2日（日本時間1月3日）にエネルギー価格の上限制度が更新され、消費者負担は26%上昇する。これにより、特に給与振込で電力量を制限される前払い式メーター利用者にとって、エネルギー購入がますます困難になることが予想されている。慈善団体は相談者数の増加に「身構えている」と述べており、さらなる相談増加の見通しを示唆している。\n\n英国経済全体への波及も懸念されており、低所得層の生活基盤が急速に悪化していることが伝わってくる。",
+    "tags": [
+      "エネルギー危機",
+      "物価上昇",
+      "英国経済"
+    ],
+    "section": "経済・マネー",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+    "importance": 3,
+    "image_query": "energy bill payment worry",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:34.954Z",
+    "publishedAt": "2027-01-01T07:00:14.000Z"
+  },
+  {
+    "slug": "20270102-33",
+    "headline": "ストロベリーの葉がパーキンソン病対策に—廃棄物の再利用",
+    "lead": "ストロベリー葉に含まれるポリフェノールが神経細胞を保護。廃棄物活用で疾患治療の新道が拓ける",
+    "body_markdown": "ストロベリー（苺）の葉がパーキンソン病の治療に役立つ可能性が、科学的に示されたという。ScienceDailyが報じたところによれば、ストロベリー葉は果実そのものより多くの抗酸化ポリフェノールを含んでおり、脳神経細胞の損傷から守る可能性があるとのこと。\n\n研究者たちが行った実験では、ストロベリー葉の抽出液がパーキンソン病様の症状を示すマウスの運動機能を改善し、神経細胞の損傷を減少させたという。パーキンソン病は高齢者に特に多い神経変性疾患で、現在のところ根本的な治療法が限定的である。\n\nこの発見は単なる医学的な進展にとどまらない。ストロベリー生産時に大量の葉が廃棄物として処理されており、これを医療用途に転用することで資源利用の効率化と廃棄物削減が同時に実現する可能性がある。食農バイオテクノロジーの新たなアプローチとして注目される。",
+    "tags": [
+      "神経疾患",
+      "抗酸化",
+      "廃棄物活用"
+    ],
+    "section": "サイエンス",
+    "source": "ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+    "importance": 3,
+    "image_query": "strawberry research laboratory",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:34.956Z",
+    "publishedAt": "2026-12-30T13:40:21.000Z"
+  },
+  {
+    "slug": "20270102-34",
+    "headline": "中国が台湾紛争で米軍排除の演習—ペンタゴンが確認",
+    "lead": "中国人民解放軍が米軍を台湾問題から遠ざけるシナリオの軍事演習を実施。米国防総省が警戒を強める",
+    "body_markdown": "中国がアメリカ軍を台湾紛争から排除するためのシナリオに基づく軍事演習を実施していることが、米国防総省（ペンタゴン）の報告で明らかになった。CNBCの報道によれば、中国人民解放軍は台湾への軍事的な包囲・攻撃・占領といった複数のシナリオに対応するための訓練を拡大・精緻化させているという。\n\nこの演習拡大は、中国による武力統一の準備が進んでいることを示唆するものとして受け取られている。同時に、米国は台湾防衛におけるコミットメント強化の必要性を改めて認識させられることになった。\n\n台湾問題は米中の重要な対立軸であり、今後の地政学的リスクを左右する要素となっている。中国側の軍事能力向上と米国の台湾防衛体制のバランスが、アジア太平洋地域全体の安定性に大きな影響を与えるものとして注視される。",
+    "tags": [
+      "中国",
+      "台湾",
+      "地政学"
+    ],
+    "section": "国際・地政学",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+    "importance": 4,
+    "image_query": "military drills training",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1767385205881-81ec6780366e?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwxMnx8bWlsaXRhcnklMjBkcmlsbHMlMjB0cmFpbmluZ3xlbnwxfDB8fHwxNzk4ODgxNjk1fDA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Navy Medicine",
+      "profileUrl": "https://unsplash.com/@navymedicine?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "Soldiers reflected in a puddle at dawn",
+      "description": "U.S. Navy Hospital Corpsmen assigned throughout III Marine Expeditionary Force participate in a mass casualty drill during the Jungle Medicine course at the Jungle Warfare Training Center, Okinawa, Japan, Nov. 6, 2025. The 10-day medical course trains Navy medical personnel assigned to Marine forces on jungle survival skills, patient tracking, field medical care, and casualty evacuation techniques. (U.S. Marine Corps photo by Cpl. Joaquin Dela Torre)"
+    },
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:35.476Z",
+    "publishedAt": "2026-12-31T17:03:21.000Z"
+  },
+  {
+    "slug": "20270102-35",
+    "headline": "英国首相バーナム、トランプにイラン外交を提言",
+    "lead": "英国のバーナム首相がトランプ大統領に軍事行動以外の選択肢を検討するよう要請した",
+    "body_markdown": "英国の首相アンドリュー・バーナムは、アメリカのトランプ大統領との電話会談でイラン情勢について協議し、軍事行動以外の選択肢を検討するよう提言したことが伝えられた。ダウニング街（英国首相官邸）の発表によれば、バーナム首相は「軍事行動以外のあらゆる選択肢を検討するよう」トランプ大統領に要請したという。\n\n同時に、首相は「イランが意味のある外交に参加する」必要性を強調したとされている。この発言は、米国による軍事的な対応が必ずしも問題解決につながらないとの英国政府の見方を示唆するものとも受け取られている。\n\n一方、英国の軍事基地が今回の米イスラエル攻撃に使用されなかったことが確認されており、英国政府は慎重な立場を保っている模様である。",
+    "tags": [
+      "イラン",
+      "英国外交",
+      "国際関係"
+    ],
+    "section": "政治",
+    "source": "BBC Politics",
+    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+    "importance": 3,
+    "image_query": "diplomatic meeting international",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:35.478Z",
+    "publishedAt": "2027-01-02T07:31:51.000Z"
+  },
+  {
+    "slug": "20270102-36",
+    "headline": "トランプ関税追加—カナダ関税が35%に「上方修正」",
+    "lead": "トランプ大統領がカナダ関税を段階的に引き上げ、最終的に35%まで引き上げることを発表",
+    "body_markdown": "トランプ米大統領による保護主義的な関税政策がさらに加速している。CNBCが報じたところによれば、カナダ産自動車への関税が段階的に35%まで引き上げられることになったとのこと。ホワイトハウスは今回の措置を報復的性質を帯びたものと説明している。\n\nトランプ政権は関税を「報復」の手段として位置づけており、カナダの経済政策やエネルギー戦略に対する不満を表明する狙いがあると見られている。ただし、これまでの経験から、関税引き上げは報復国側のみならず、米国経済にも波及効果をもたらす可能性が指摘されている。\n\n北米のサプライチェーンの最適化が失われることで、最終的には自動車産業全体が混乱に陥る可能性がある。",
+    "tags": [
+      "トランプ",
+      "関税",
+      "米国経済"
+    ],
+    "section": "ビジネス",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+    "importance": 4,
+    "image_query": "trade negotiation policy",
+    "image": {
+      "imageUrl": "https://images.unsplash.com/photo-1788924645836-29ad860d1850?ixid=M3w5NzU5Mzd8MHwxfHNlYXJjaHwyfHx0cmFkZSUyMG5lZ290aWF0aW9uJTIwcG9saWN5fGVufDF8MHx8fDE3OTg4ODE2OTZ8MA&ixlib=rb-4.1.0&w=1280&q=80&fm=jpg",
+      "photographer": "Matthew Larsen",
+      "profileUrl": "https://unsplash.com/@matthew_larsen?utm_source=axiom_ai&utm_medium=referral",
+      "provider": "Unsplash",
+      "alt": "A crowd of people gathered in a city square before a stone monument",
+      "description": "Attendees face the Cenotaph amid a cluster of flags and placards. 9 September 2026: PSA (Public Service Association) public-service pay strike rally at Wellington Cenotaph beside the Beehive, New Zealand. Participating workplaces included MBIE (Ministry of Business, Innovation and Employment), MSD (Ministry of Social Development), DIA (Department of Internal Affairs), NEMA (National Emergency Management Agency) and MEC (Ministry for Ethnic Communities)."
+    },
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:36.417Z",
+    "publishedAt": "2026-12-31T23:22:08.000Z"
+  },
+  {
+    "slug": "20270102-37",
+    "headline": "2026年英国・アイルランド映画興行、過去4番目の好成績",
+    "lead": "スパイダーマン、オデッセイなどが牽引。2026年の興行収入は £13.3 億（約17.8億ドル）達成",
+    "body_markdown": "2026年の英国・アイルランド映画興行は £13.3 億（米ドル換算で約17.8 億ドル）に達し、前年比で24%の成長を遂げたと、Varietyが伝えた。この成績は、同地域の過去最高記録を示す £ ベースでの年間総額として、過去4番目の好成績にあたるという。\n\n好成績を牽引したのは「スパイダーマン：ブランド・ニュー・デイ」「ザ・オデッセイ」「アベンジャーズ：ドゥームズデイ」の3本の大作。特に超大作物の収益構造により、観客足が映画館に向きやすくなったことが要因の一つと考えられている。\n\nこの成績は2019年以来の最高水準であり、パンデミック後の映画産業の回復が加速していることを示している。ただし、インフレーションの影響を考慮すると、実際の観客動員数がどの程度増加したのかについては注視が必要である。",
+    "tags": [
+      "映画",
+      "興行収入",
+      "エンタメ"
+    ],
+    "section": "エンタメ",
+    "source": "Variety",
+    "link": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
+    "importance": 3,
+    "image_query": "movie cinema screen",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:36.419Z",
+    "publishedAt": "2027-01-02T08:08:08.000Z"
+  },
+  {
+    "slug": "20270102-38",
+    "headline": "Anthropic Claude、ユーザーデータが誤って第三者に送信",
+    "lead": "Anthropic の Claude で、一部のユーザーデータが不正防止ベンダーに意図しない形で送信された",
+    "body_markdown": "生成AI企業 Anthropic は、同社の Claude ユーザーデータが「意図しない形で」詐欺検知ベンダーに送信されたことを発表した。これは重大なプライバシーインシデントであり、ChatGPT や他のエンタープライズ LLM も類似リスクに直面しているとも見なされている。\n\nAnthropic によれば、送信されたのはチャットタイトル、アクセス先 URL、デバイスの位置情報といったメタデータであるという。同社は詐欺検知サービスとの連携を通じてセキュリティを強化しようとしていたが、その過程でデータセキュリティのプロトコルが欠落したことが原因と見られている。\n\nこのインシデントはユーザーの信頼を揺さぶるものであり、エンタープライズ LLM プロバイダーによるプライバシーガバナンスの重要性を改めて浮き彫りにした。",
+    "tags": [
+      "AI安全",
+      "プライバシー",
+      "Claude"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/ai/2361545/anthropic-claude-data-breach/",
+    "importance": 3,
+    "image_query": "security privacy technology",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:36.421Z",
+    "publishedAt": "2027-01-01T06:00:00.000Z"
+  },
+  {
+    "slug": "20270102-39",
+    "headline": "Snap、児童保護で3.5億ドルの合意——性的捕食者への対策強化",
+    "lead": "SNS企業 Snap が児童安全問題で3.5億ドルの和解金を支払い、オンライン捕食者対策を強化",
+    "body_markdown": "SNS企業 Snap が、児童安全問題をめぐる訴訟で3.5億ドルの和解金支払いに合意したと伝えられた。Engadget が報じたところによれば、この合意には児童に対するオンライン性的捕食者からの保護強化が含まれているという。\n\nSnapchat は特に若年層ユーザーが多いプラットフォームであり、児童保護がプラットフォーム企業の最優先課題の一つとなっている。今回の和解により、未成年ユーザーへのメッセージ送信に関する保護機能の強化、疑わしい活動の検知・報告システムの改善が進むとみられている。\n\n児童保護とプライバシーのバランスは、ソーシャルメディア企業全体が直面する根本的な課題である。業界全体で同様の対応の強化が求められる動きが広がっている。",
+    "tags": [
+      "児童安全",
+      "SNS",
+      "プラットフォーム"
+    ],
+    "section": "テクノロジー",
+    "source": "Engadget",
+    "link": "https://www.engadget.com/social-media/2361632/snap-350-million-settlement-includes-increased-protections-from-online-predators/",
+    "importance": 3,
+    "image_query": "social media safety protection",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:36.423Z",
+    "publishedAt": "2027-01-01T06:00:00.000Z"
+  },
+  {
+    "slug": "20270102-40",
+    "headline": "ロシア・ウクライナ戦争、2027年も継続—国防構想は長期化を想定",
+    "lead": "ウクライナ東部での戦闘が激化。ロシア侵攻が1月2日も継続、国防構想は長期化を想定",
+    "body_markdown": "ロシアによるウクライナへの軍事侵攻が1月2日も継続している。NHK が伝えたところによれば、ウクライナ各地でロシア軍とウクライナ軍による戦闘が続いており、両国による国防構想は今後も長期的な対立を前提としたものになっているという。\n\nウクライナ情勢は、米国によるイラン攻撃と並行して世界の地政学的緊張を高めている要因の一つとなっている。ロシア・ウクライナ戦争の出口戦略が見えないままに、両国は軍事資源の投入を続けており、人道的コストは日々増加している。\n\n国際社会による和平仲介の試みも限定的であり、2027年の展開は予断を許さない状況が続く見通しである。",
+    "tags": [
+      "ウクライナ",
+      "ロシア",
+      "国防"
+    ],
+    "section": "国際・地政学",
+    "source": "NHK",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261125de81129",
+    "importance": 3,
+    "image_query": "military conflict war zone",
+    "image": null,
+    "mode": "full",
+    "createdAt": "2027-01-02T09:21:36.436Z",
+    "publishedAt": "2027-01-01T20:23:57.000Z"
+  },
+  {
     "slug": "20270102-01",
     "headline": "ニューヨーク州がAI企業に72時間の安全報告義務を実施開始",
     "lead": "ニューヨークのRAISE法が1月1日に発効。OpenAI、Anthropic、Googleなど6社の大規模AI企業に重大インシデント報告義務を課す。",
